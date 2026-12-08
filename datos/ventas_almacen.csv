@@ -1,0 +1,5849 @@
+fecha,producto,unidades
+2024-01-01,Yerba mate 1kg,7
+2024-01-02,Yerba mate 1kg,11
+2024-01-03,Yerba mate 1kg,13
+2024-01-04,Yerba mate 1kg,17
+2024-01-05,Yerba mate 1kg,16
+2024-01-06,Yerba mate 1kg,18
+2024-01-07,Yerba mate 1kg,10
+2024-01-08,Yerba mate 1kg,3
+2024-01-09,Yerba mate 1kg,12
+2024-01-10,Yerba mate 1kg,8
+2024-01-11,Yerba mate 1kg,9
+2024-01-12,Yerba mate 1kg,17
+2024-01-13,Yerba mate 1kg,15
+2024-01-14,Yerba mate 1kg,12
+2024-01-15,Yerba mate 1kg,10
+2024-01-16,Yerba mate 1kg,16
+2024-01-17,Yerba mate 1kg,7
+2024-01-18,Yerba mate 1kg,10
+2024-01-19,Yerba mate 1kg,19
+2024-01-20,Yerba mate 1kg,10
+2024-01-21,Yerba mate 1kg,7
+2024-01-22,Yerba mate 1kg,8
+2024-01-23,Yerba mate 1kg,12
+2024-01-24,Yerba mate 1kg,10
+2024-01-25,Yerba mate 1kg,8
+2024-01-26,Yerba mate 1kg,15
+2024-01-27,Yerba mate 1kg,16
+2024-01-28,Yerba mate 1kg,8
+2024-01-29,Yerba mate 1kg,10
+2024-01-30,Yerba mate 1kg,11
+2024-01-31,Yerba mate 1kg,7
+2024-02-01,Yerba mate 1kg,8
+2024-02-02,Yerba mate 1kg,19
+2024-02-03,Yerba mate 1kg,16
+2024-02-04,Yerba mate 1kg,9
+2024-02-05,Yerba mate 1kg,11
+2024-02-06,Yerba mate 1kg,12
+2024-02-07,Yerba mate 1kg,7
+2024-02-08,Yerba mate 1kg,16
+2024-02-09,Yerba mate 1kg,15
+2024-02-10,Yerba mate 1kg,17
+2024-02-11,Yerba mate 1kg,11
+2024-02-12,Yerba mate 1kg,13
+2024-02-13,Yerba mate 1kg,10
+2024-02-14,Yerba mate 1kg,12
+2024-02-15,Yerba mate 1kg,8
+2024-02-16,Yerba mate 1kg,18
+2024-02-17,Yerba mate 1kg,17
+2024-02-18,Yerba mate 1kg,10
+2024-02-19,Yerba mate 1kg,12
+2024-02-20,Yerba mate 1kg,11
+2024-02-21,Yerba mate 1kg,13
+2024-02-22,Yerba mate 1kg,15
+2024-02-23,Yerba mate 1kg,9
+2024-02-24,Yerba mate 1kg,19
+2024-02-25,Yerba mate 1kg,4
+2024-02-26,Yerba mate 1kg,10
+2024-02-27,Yerba mate 1kg,7
+2024-02-28,Yerba mate 1kg,13
+2024-02-29,Yerba mate 1kg,11
+2024-03-01,Yerba mate 1kg,11
+2024-03-02,Yerba mate 1kg,16
+2024-03-03,Yerba mate 1kg,11
+2024-03-04,Yerba mate 1kg,8
+2024-03-05,Yerba mate 1kg,7
+2024-03-06,Yerba mate 1kg,12
+2024-03-07,Yerba mate 1kg,4
+2024-03-08,Yerba mate 1kg,12
+2024-03-09,Yerba mate 1kg,21
+2024-03-10,Yerba mate 1kg,12
+2024-03-11,Yerba mate 1kg,6
+2024-03-12,Yerba mate 1kg,7
+2024-03-13,Yerba mate 1kg,10
+2024-03-14,Yerba mate 1kg,18
+2024-03-15,Yerba mate 1kg,10
+2024-03-16,Yerba mate 1kg,14
+2024-03-17,Yerba mate 1kg,8
+2024-03-18,Yerba mate 1kg,10
+2024-03-19,Yerba mate 1kg,16
+2024-03-20,Yerba mate 1kg,10
+2024-03-21,Yerba mate 1kg,13
+2024-03-22,Yerba mate 1kg,14
+2024-03-23,Yerba mate 1kg,8
+2024-03-24,Yerba mate 1kg,10
+2024-03-25,Yerba mate 1kg,6
+2024-03-26,Yerba mate 1kg,9
+2024-03-27,Yerba mate 1kg,4
+2024-03-28,Yerba mate 1kg,9
+2024-03-29,Yerba mate 1kg,21
+2024-03-30,Yerba mate 1kg,10
+2024-03-31,Yerba mate 1kg,11
+2024-04-01,Yerba mate 1kg,17
+2024-04-02,Yerba mate 1kg,18
+2024-04-03,Yerba mate 1kg,13
+2024-04-04,Yerba mate 1kg,21
+2024-04-05,Yerba mate 1kg,19
+2024-04-06,Yerba mate 1kg,14
+2024-04-07,Yerba mate 1kg,11
+2024-04-08,Yerba mate 1kg,10
+2024-04-09,Yerba mate 1kg,7
+2024-04-10,Yerba mate 1kg,14
+2024-04-11,Yerba mate 1kg,14
+2024-04-12,Yerba mate 1kg,23
+2024-04-13,Yerba mate 1kg,17
+2024-04-14,Yerba mate 1kg,11
+2024-04-15,Yerba mate 1kg,13
+2024-04-16,Yerba mate 1kg,10
+2024-04-17,Yerba mate 1kg,12
+2024-04-18,Yerba mate 1kg,11
+2024-04-19,Yerba mate 1kg,13
+2024-04-20,Yerba mate 1kg,20
+2024-04-21,Yerba mate 1kg,9
+2024-04-22,Yerba mate 1kg,18
+2024-04-23,Yerba mate 1kg,14
+2024-04-24,Yerba mate 1kg,22
+2024-04-25,Yerba mate 1kg,19
+2024-04-26,Yerba mate 1kg,18
+2024-04-27,Yerba mate 1kg,23
+2024-04-28,Yerba mate 1kg,12
+2024-04-29,Yerba mate 1kg,15
+2024-04-30,Yerba mate 1kg,16
+2024-05-01,Yerba mate 1kg,18
+2024-05-02,Yerba mate 1kg,13
+2024-05-03,Yerba mate 1kg,22
+2024-05-04,Yerba mate 1kg,31
+2024-05-05,Yerba mate 1kg,13
+2024-05-06,Yerba mate 1kg,19
+2024-05-07,Yerba mate 1kg,14
+2024-05-08,Yerba mate 1kg,12
+2024-05-09,Yerba mate 1kg,19
+2024-05-10,Yerba mate 1kg,17
+2024-05-11,Yerba mate 1kg,13
+2024-05-12,Yerba mate 1kg,12
+2024-05-13,Yerba mate 1kg,13
+2024-05-14,Yerba mate 1kg,8
+2024-05-15,Yerba mate 1kg,12
+2024-05-16,Yerba mate 1kg,25
+2024-05-17,Yerba mate 1kg,12
+2024-05-18,Yerba mate 1kg,31
+2024-05-19,Yerba mate 1kg,15
+2024-05-20,Yerba mate 1kg,12
+2024-05-21,Yerba mate 1kg,18
+2024-05-22,Yerba mate 1kg,9
+2024-05-23,Yerba mate 1kg,24
+2024-05-24,Yerba mate 1kg,16
+2024-05-25,Yerba mate 1kg,16
+2024-05-26,Yerba mate 1kg,19
+2024-05-27,Yerba mate 1kg,16
+2024-05-28,Yerba mate 1kg,16
+2024-05-29,Yerba mate 1kg,15
+2024-05-30,Yerba mate 1kg,14
+2024-05-31,Yerba mate 1kg,15
+2024-06-01,Yerba mate 1kg,14
+2024-06-02,Yerba mate 1kg,14
+2024-06-03,Yerba mate 1kg,18
+2024-06-04,Yerba mate 1kg,15
+2024-06-05,Yerba mate 1kg,9
+2024-06-06,Yerba mate 1kg,10
+2024-06-07,Yerba mate 1kg,19
+2024-06-08,Yerba mate 1kg,21
+2024-06-09,Yerba mate 1kg,9
+2024-06-10,Yerba mate 1kg,15
+2024-06-11,Yerba mate 1kg,28
+2024-06-12,Yerba mate 1kg,9
+2024-06-13,Yerba mate 1kg,18
+2024-06-14,Yerba mate 1kg,16
+2024-06-15,Yerba mate 1kg,25
+2024-06-16,Yerba mate 1kg,12
+2024-06-17,Yerba mate 1kg,17
+2024-06-18,Yerba mate 1kg,14
+2024-06-19,Yerba mate 1kg,13
+2024-06-20,Yerba mate 1kg,20
+2024-06-21,Yerba mate 1kg,21
+2024-06-22,Yerba mate 1kg,22
+2024-06-23,Yerba mate 1kg,7
+2024-06-24,Yerba mate 1kg,13
+2024-06-25,Yerba mate 1kg,18
+2024-06-26,Yerba mate 1kg,17
+2024-06-27,Yerba mate 1kg,22
+2024-06-28,Yerba mate 1kg,25
+2024-06-29,Yerba mate 1kg,28
+2024-06-30,Yerba mate 1kg,16
+2024-07-01,Yerba mate 1kg,19
+2024-07-02,Yerba mate 1kg,32
+2024-07-03,Yerba mate 1kg,19
+2024-07-04,Yerba mate 1kg,23
+2024-07-05,Yerba mate 1kg,23
+2024-07-06,Yerba mate 1kg,24
+2024-07-07,Yerba mate 1kg,9
+2024-07-08,Yerba mate 1kg,14
+2024-07-09,Yerba mate 1kg,29
+2024-07-10,Yerba mate 1kg,13
+2024-07-11,Yerba mate 1kg,18
+2024-07-12,Yerba mate 1kg,26
+2024-07-13,Yerba mate 1kg,16
+2024-07-14,Yerba mate 1kg,13
+2024-07-15,Yerba mate 1kg,13
+2024-07-16,Yerba mate 1kg,11
+2024-07-17,Yerba mate 1kg,20
+2024-07-18,Yerba mate 1kg,17
+2024-07-19,Yerba mate 1kg,24
+2024-07-20,Yerba mate 1kg,25
+2024-07-21,Yerba mate 1kg,11
+2024-07-22,Yerba mate 1kg,12
+2024-07-23,Yerba mate 1kg,13
+2024-07-24,Yerba mate 1kg,20
+2024-07-25,Yerba mate 1kg,13
+2024-07-26,Yerba mate 1kg,16
+2024-07-27,Yerba mate 1kg,18
+2024-07-28,Yerba mate 1kg,13
+2024-07-29,Yerba mate 1kg,16
+2024-07-30,Yerba mate 1kg,19
+2024-07-31,Yerba mate 1kg,15
+2024-08-01,Yerba mate 1kg,20
+2024-08-02,Yerba mate 1kg,23
+2024-08-03,Yerba mate 1kg,35
+2024-08-04,Yerba mate 1kg,13
+2024-08-05,Yerba mate 1kg,17
+2024-08-06,Yerba mate 1kg,13
+2024-08-07,Yerba mate 1kg,24
+2024-08-08,Yerba mate 1kg,18
+2024-08-09,Yerba mate 1kg,15
+2024-08-10,Yerba mate 1kg,22
+2024-08-11,Yerba mate 1kg,15
+2024-08-12,Yerba mate 1kg,11
+2024-08-13,Yerba mate 1kg,11
+2024-08-14,Yerba mate 1kg,25
+2024-08-15,Yerba mate 1kg,17
+2024-08-16,Yerba mate 1kg,17
+2024-08-17,Yerba mate 1kg,26
+2024-08-18,Yerba mate 1kg,11
+2024-08-19,Yerba mate 1kg,11
+2024-08-20,Yerba mate 1kg,6
+2024-08-21,Yerba mate 1kg,18
+2024-08-22,Yerba mate 1kg,10
+2024-08-23,Yerba mate 1kg,22
+2024-08-24,Yerba mate 1kg,14
+2024-08-25,Yerba mate 1kg,11
+2024-08-26,Yerba mate 1kg,17
+2024-08-27,Yerba mate 1kg,13
+2024-08-28,Yerba mate 1kg,20
+2024-08-29,Yerba mate 1kg,18
+2024-08-30,Yerba mate 1kg,9
+2024-08-31,Yerba mate 1kg,14
+2024-09-01,Yerba mate 1kg,18
+2024-09-02,Yerba mate 1kg,19
+2024-09-03,Yerba mate 1kg,13
+2024-09-04,Yerba mate 1kg,20
+2024-09-05,Yerba mate 1kg,30
+2024-09-06,Yerba mate 1kg,6
+2024-09-07,Yerba mate 1kg,23
+2024-09-08,Yerba mate 1kg,10
+2024-09-09,Yerba mate 1kg,21
+2024-09-10,Yerba mate 1kg,15
+2024-09-11,Yerba mate 1kg,10
+2024-09-12,Yerba mate 1kg,17
+2024-09-13,Yerba mate 1kg,19
+2024-09-14,Yerba mate 1kg,25
+2024-09-15,Yerba mate 1kg,10
+2024-09-16,Yerba mate 1kg,9
+2024-09-17,Yerba mate 1kg,15
+2024-09-18,Yerba mate 1kg,14
+2024-09-19,Yerba mate 1kg,23
+2024-09-20,Yerba mate 1kg,20
+2024-09-21,Yerba mate 1kg,22
+2024-09-22,Yerba mate 1kg,15
+2024-09-23,Yerba mate 1kg,13
+2024-09-24,Yerba mate 1kg,12
+2024-09-25,Yerba mate 1kg,19
+2024-09-26,Yerba mate 1kg,18
+2024-09-27,Yerba mate 1kg,16
+2024-09-28,Yerba mate 1kg,24
+2024-09-29,Yerba mate 1kg,8
+2024-09-30,Yerba mate 1kg,15
+2024-10-01,Yerba mate 1kg,9
+2024-10-02,Yerba mate 1kg,23
+2024-10-03,Yerba mate 1kg,15
+2024-10-04,Yerba mate 1kg,15
+2024-10-05,Yerba mate 1kg,20
+2024-10-06,Yerba mate 1kg,15
+2024-10-07,Yerba mate 1kg,10
+2024-10-08,Yerba mate 1kg,20
+2024-10-09,Yerba mate 1kg,17
+2024-10-10,Yerba mate 1kg,16
+2024-10-11,Yerba mate 1kg,14
+2024-10-12,Yerba mate 1kg,23
+2024-10-13,Yerba mate 1kg,13
+2024-10-14,Yerba mate 1kg,19
+2024-10-15,Yerba mate 1kg,9
+2024-10-16,Yerba mate 1kg,8
+2024-10-17,Yerba mate 1kg,7
+2024-10-18,Yerba mate 1kg,21
+2024-10-19,Yerba mate 1kg,25
+2024-10-20,Yerba mate 1kg,10
+2024-10-21,Yerba mate 1kg,9
+2024-10-22,Yerba mate 1kg,11
+2024-10-23,Yerba mate 1kg,18
+2024-10-24,Yerba mate 1kg,17
+2024-10-25,Yerba mate 1kg,9
+2024-10-26,Yerba mate 1kg,24
+2024-10-27,Yerba mate 1kg,12
+2024-10-28,Yerba mate 1kg,10
+2024-10-29,Yerba mate 1kg,6
+2024-10-30,Yerba mate 1kg,11
+2024-10-31,Yerba mate 1kg,13
+2024-11-01,Yerba mate 1kg,16
+2024-11-02,Yerba mate 1kg,19
+2024-11-03,Yerba mate 1kg,15
+2024-11-04,Yerba mate 1kg,7
+2024-11-05,Yerba mate 1kg,16
+2024-11-06,Yerba mate 1kg,14
+2024-11-07,Yerba mate 1kg,23
+2024-11-08,Yerba mate 1kg,12
+2024-11-09,Yerba mate 1kg,11
+2024-11-10,Yerba mate 1kg,10
+2024-11-11,Yerba mate 1kg,13
+2024-11-12,Yerba mate 1kg,13
+2024-11-13,Yerba mate 1kg,18
+2024-11-14,Yerba mate 1kg,15
+2024-11-15,Yerba mate 1kg,14
+2024-11-16,Yerba mate 1kg,21
+2024-11-17,Yerba mate 1kg,16
+2024-11-18,Yerba mate 1kg,12
+2024-11-19,Yerba mate 1kg,10
+2024-11-20,Yerba mate 1kg,19
+2024-11-21,Yerba mate 1kg,10
+2024-11-22,Yerba mate 1kg,13
+2024-11-23,Yerba mate 1kg,16
+2024-11-24,Yerba mate 1kg,8
+2024-11-25,Yerba mate 1kg,6
+2024-11-26,Yerba mate 1kg,5
+2024-11-27,Yerba mate 1kg,12
+2024-11-28,Yerba mate 1kg,14
+2024-11-29,Yerba mate 1kg,12
+2024-11-30,Yerba mate 1kg,14
+2024-12-01,Yerba mate 1kg,7
+2024-12-02,Yerba mate 1kg,13
+2024-12-03,Yerba mate 1kg,13
+2024-12-04,Yerba mate 1kg,14
+2024-12-05,Yerba mate 1kg,11
+2024-12-06,Yerba mate 1kg,9
+2024-12-07,Yerba mate 1kg,17
+2024-12-08,Yerba mate 1kg,8
+2024-12-09,Yerba mate 1kg,10
+2024-12-10,Yerba mate 1kg,18
+2024-12-11,Yerba mate 1kg,9
+2024-12-12,Yerba mate 1kg,12
+2024-12-13,Yerba mate 1kg,13
+2024-12-14,Yerba mate 1kg,9
+2024-12-15,Yerba mate 1kg,14
+2024-12-16,Yerba mate 1kg,10
+2024-12-17,Yerba mate 1kg,10
+2024-12-18,Yerba mate 1kg,8
+2024-12-19,Yerba mate 1kg,10
+2024-12-20,Yerba mate 1kg,14
+2024-12-21,Yerba mate 1kg,13
+2024-12-22,Yerba mate 1kg,16
+2024-12-23,Yerba mate 1kg,7
+2024-12-24,Yerba mate 1kg,12
+2024-12-25,Yerba mate 1kg,5
+2024-12-26,Yerba mate 1kg,14
+2024-12-27,Yerba mate 1kg,11
+2024-12-28,Yerba mate 1kg,16
+2024-12-29,Yerba mate 1kg,8
+2024-12-30,Yerba mate 1kg,6
+2024-12-31,Yerba mate 1kg,10
+2025-01-01,Yerba mate 1kg,6
+2025-01-02,Yerba mate 1kg,9
+2025-01-03,Yerba mate 1kg,13
+2025-01-04,Yerba mate 1kg,16
+2025-01-05,Yerba mate 1kg,11
+2025-01-06,Yerba mate 1kg,10
+2025-01-07,Yerba mate 1kg,10
+2025-01-08,Yerba mate 1kg,14
+2025-01-09,Yerba mate 1kg,15
+2025-01-10,Yerba mate 1kg,15
+2025-01-11,Yerba mate 1kg,19
+2025-01-12,Yerba mate 1kg,6
+2025-01-13,Yerba mate 1kg,11
+2025-01-14,Yerba mate 1kg,14
+2025-01-15,Yerba mate 1kg,7
+2025-01-16,Yerba mate 1kg,8
+2025-01-17,Yerba mate 1kg,8
+2025-01-18,Yerba mate 1kg,11
+2025-01-19,Yerba mate 1kg,7
+2025-01-20,Yerba mate 1kg,11
+2025-01-21,Yerba mate 1kg,7
+2025-01-22,Yerba mate 1kg,11
+2025-01-23,Yerba mate 1kg,12
+2025-01-24,Yerba mate 1kg,17
+2025-01-25,Yerba mate 1kg,3
+2025-01-26,Yerba mate 1kg,4
+2025-01-27,Yerba mate 1kg,5
+2025-01-28,Yerba mate 1kg,16
+2025-01-29,Yerba mate 1kg,5
+2025-01-30,Yerba mate 1kg,14
+2025-01-31,Yerba mate 1kg,17
+2025-02-01,Yerba mate 1kg,14
+2025-02-02,Yerba mate 1kg,8
+2025-02-03,Yerba mate 1kg,10
+2025-02-04,Yerba mate 1kg,11
+2025-02-05,Yerba mate 1kg,13
+2025-02-06,Yerba mate 1kg,9
+2025-02-07,Yerba mate 1kg,8
+2025-02-08,Yerba mate 1kg,16
+2025-02-09,Yerba mate 1kg,13
+2025-02-10,Yerba mate 1kg,9
+2025-02-11,Yerba mate 1kg,8
+2025-02-12,Yerba mate 1kg,10
+2025-02-13,Yerba mate 1kg,17
+2025-02-14,Yerba mate 1kg,10
+2025-02-15,Yerba mate 1kg,11
+2025-02-16,Yerba mate 1kg,6
+2025-02-17,Yerba mate 1kg,12
+2025-02-18,Yerba mate 1kg,15
+2025-02-19,Yerba mate 1kg,9
+2025-02-20,Yerba mate 1kg,13
+2025-02-21,Yerba mate 1kg,7
+2025-02-22,Yerba mate 1kg,12
+2025-02-23,Yerba mate 1kg,7
+2025-02-24,Yerba mate 1kg,11
+2025-02-25,Yerba mate 1kg,14
+2025-02-26,Yerba mate 1kg,11
+2025-02-27,Yerba mate 1kg,14
+2025-02-28,Yerba mate 1kg,8
+2025-03-01,Yerba mate 1kg,20
+2025-03-02,Yerba mate 1kg,15
+2025-03-03,Yerba mate 1kg,16
+2025-03-04,Yerba mate 1kg,9
+2025-03-05,Yerba mate 1kg,5
+2025-03-06,Yerba mate 1kg,14
+2025-03-07,Yerba mate 1kg,14
+2025-03-08,Yerba mate 1kg,14
+2025-03-09,Yerba mate 1kg,8
+2025-03-10,Yerba mate 1kg,8
+2025-03-11,Yerba mate 1kg,2
+2025-03-12,Yerba mate 1kg,10
+2025-03-13,Yerba mate 1kg,8
+2025-03-14,Yerba mate 1kg,14
+2025-03-15,Yerba mate 1kg,18
+2025-03-16,Yerba mate 1kg,14
+2025-03-17,Yerba mate 1kg,11
+2025-03-18,Yerba mate 1kg,17
+2025-03-19,Yerba mate 1kg,14
+2025-03-20,Yerba mate 1kg,9
+2025-03-21,Yerba mate 1kg,16
+2025-03-22,Yerba mate 1kg,22
+2025-03-23,Yerba mate 1kg,5
+2025-03-24,Yerba mate 1kg,9
+2025-03-25,Yerba mate 1kg,11
+2025-03-26,Yerba mate 1kg,12
+2025-03-27,Yerba mate 1kg,17
+2025-03-28,Yerba mate 1kg,16
+2025-03-29,Yerba mate 1kg,21
+2025-03-30,Yerba mate 1kg,8
+2025-03-31,Yerba mate 1kg,10
+2025-04-01,Yerba mate 1kg,15
+2025-04-02,Yerba mate 1kg,12
+2025-04-03,Yerba mate 1kg,15
+2025-04-04,Yerba mate 1kg,24
+2025-04-05,Yerba mate 1kg,16
+2025-04-06,Yerba mate 1kg,15
+2025-04-07,Yerba mate 1kg,7
+2025-04-08,Yerba mate 1kg,14
+2025-04-09,Yerba mate 1kg,13
+2025-04-10,Yerba mate 1kg,12
+2025-04-11,Yerba mate 1kg,13
+2025-04-12,Yerba mate 1kg,16
+2025-04-13,Yerba mate 1kg,14
+2025-04-14,Yerba mate 1kg,15
+2025-04-15,Yerba mate 1kg,15
+2025-04-16,Yerba mate 1kg,12
+2025-04-17,Yerba mate 1kg,14
+2025-04-18,Yerba mate 1kg,17
+2025-04-19,Yerba mate 1kg,17
+2025-04-20,Yerba mate 1kg,7
+2025-04-21,Yerba mate 1kg,17
+2025-04-22,Yerba mate 1kg,18
+2025-04-23,Yerba mate 1kg,16
+2025-04-24,Yerba mate 1kg,23
+2025-04-25,Yerba mate 1kg,17
+2025-04-26,Yerba mate 1kg,22
+2025-04-27,Yerba mate 1kg,11
+2025-04-28,Yerba mate 1kg,9
+2025-04-29,Yerba mate 1kg,13
+2025-04-30,Yerba mate 1kg,14
+2025-05-01,Yerba mate 1kg,19
+2025-05-02,Yerba mate 1kg,23
+2025-05-03,Yerba mate 1kg,24
+2025-05-04,Yerba mate 1kg,17
+2025-05-05,Yerba mate 1kg,14
+2025-05-06,Yerba mate 1kg,9
+2025-05-07,Yerba mate 1kg,11
+2025-05-08,Yerba mate 1kg,21
+2025-05-09,Yerba mate 1kg,19
+2025-05-10,Yerba mate 1kg,22
+2025-05-11,Yerba mate 1kg,14
+2025-05-12,Yerba mate 1kg,12
+2025-05-13,Yerba mate 1kg,8
+2025-05-14,Yerba mate 1kg,14
+2025-05-15,Yerba mate 1kg,12
+2025-05-16,Yerba mate 1kg,25
+2025-05-17,Yerba mate 1kg,14
+2025-05-18,Yerba mate 1kg,20
+2025-05-19,Yerba mate 1kg,16
+2025-05-20,Yerba mate 1kg,16
+2025-05-21,Yerba mate 1kg,24
+2025-05-22,Yerba mate 1kg,15
+2025-05-23,Yerba mate 1kg,19
+2025-05-24,Yerba mate 1kg,23
+2025-05-25,Yerba mate 1kg,6
+2025-05-26,Yerba mate 1kg,10
+2025-05-27,Yerba mate 1kg,10
+2025-05-28,Yerba mate 1kg,16
+2025-05-29,Yerba mate 1kg,12
+2025-05-30,Yerba mate 1kg,17
+2025-05-31,Yerba mate 1kg,30
+2025-06-01,Yerba mate 1kg,20
+2025-06-02,Yerba mate 1kg,20
+2025-06-03,Yerba mate 1kg,24
+2025-06-04,Yerba mate 1kg,28
+2025-06-05,Yerba mate 1kg,23
+2025-06-06,Yerba mate 1kg,22
+2025-06-07,Yerba mate 1kg,21
+2025-06-08,Yerba mate 1kg,16
+2025-06-09,Yerba mate 1kg,26
+2025-06-10,Yerba mate 1kg,16
+2025-06-11,Yerba mate 1kg,18
+2025-06-12,Yerba mate 1kg,16
+2025-06-13,Yerba mate 1kg,22
+2025-06-14,Yerba mate 1kg,25
+2025-06-15,Yerba mate 1kg,16
+2025-06-16,Yerba mate 1kg,16
+2025-06-17,Yerba mate 1kg,7
+2025-06-18,Yerba mate 1kg,17
+2025-06-19,Yerba mate 1kg,13
+2025-06-20,Yerba mate 1kg,19
+2025-06-21,Yerba mate 1kg,28
+2025-06-22,Yerba mate 1kg,15
+2025-06-23,Yerba mate 1kg,14
+2025-06-24,Yerba mate 1kg,10
+2025-06-25,Yerba mate 1kg,15
+2025-06-26,Yerba mate 1kg,19
+2025-06-27,Yerba mate 1kg,22
+2025-06-28,Yerba mate 1kg,26
+2025-06-29,Yerba mate 1kg,20
+2025-06-30,Yerba mate 1kg,16
+2025-07-01,Yerba mate 1kg,15
+2025-07-02,Yerba mate 1kg,17
+2025-07-03,Yerba mate 1kg,24
+2025-07-04,Yerba mate 1kg,26
+2025-07-05,Yerba mate 1kg,26
+2025-07-06,Yerba mate 1kg,9
+2025-07-07,Yerba mate 1kg,25
+2025-07-08,Yerba mate 1kg,17
+2025-07-09,Yerba mate 1kg,17
+2025-07-10,Yerba mate 1kg,22
+2025-07-11,Yerba mate 1kg,22
+2025-07-12,Yerba mate 1kg,23
+2025-07-13,Yerba mate 1kg,13
+2025-07-14,Yerba mate 1kg,15
+2025-07-15,Yerba mate 1kg,11
+2025-07-16,Yerba mate 1kg,23
+2025-07-17,Yerba mate 1kg,16
+2025-07-18,Yerba mate 1kg,22
+2025-07-19,Yerba mate 1kg,33
+2025-07-20,Yerba mate 1kg,16
+2025-07-21,Yerba mate 1kg,16
+2025-07-22,Yerba mate 1kg,17
+2025-07-23,Yerba mate 1kg,19
+2025-07-24,Yerba mate 1kg,16
+2025-07-25,Yerba mate 1kg,23
+2025-07-26,Yerba mate 1kg,17
+2025-07-27,Yerba mate 1kg,10
+2025-07-28,Yerba mate 1kg,12
+2025-07-29,Yerba mate 1kg,11
+2025-07-30,Yerba mate 1kg,27
+2025-07-31,Yerba mate 1kg,25
+2025-08-01,Yerba mate 1kg,29
+2025-08-02,Yerba mate 1kg,27
+2025-08-03,Yerba mate 1kg,16
+2025-08-04,Yerba mate 1kg,15
+2025-08-05,Yerba mate 1kg,22
+2025-08-06,Yerba mate 1kg,22
+2025-08-07,Yerba mate 1kg,15
+2025-08-08,Yerba mate 1kg,40
+2025-08-09,Yerba mate 1kg,18
+2025-08-10,Yerba mate 1kg,19
+2025-08-11,Yerba mate 1kg,16
+2025-08-12,Yerba mate 1kg,17
+2025-08-13,Yerba mate 1kg,11
+2025-08-14,Yerba mate 1kg,23
+2025-08-15,Yerba mate 1kg,22
+2025-08-16,Yerba mate 1kg,21
+2025-08-17,Yerba mate 1kg,11
+2025-08-18,Yerba mate 1kg,11
+2025-08-19,Yerba mate 1kg,19
+2025-08-20,Yerba mate 1kg,12
+2025-08-21,Yerba mate 1kg,14
+2025-08-22,Yerba mate 1kg,16
+2025-08-23,Yerba mate 1kg,20
+2025-08-24,Yerba mate 1kg,14
+2025-08-25,Yerba mate 1kg,12
+2025-08-26,Yerba mate 1kg,19
+2025-08-27,Yerba mate 1kg,20
+2025-08-28,Yerba mate 1kg,19
+2025-08-29,Yerba mate 1kg,13
+2025-08-30,Yerba mate 1kg,21
+2025-08-31,Yerba mate 1kg,16
+2025-09-01,Yerba mate 1kg,22
+2025-09-02,Yerba mate 1kg,19
+2025-09-03,Yerba mate 1kg,16
+2025-09-04,Yerba mate 1kg,12
+2025-09-05,Yerba mate 1kg,25
+2025-09-06,Yerba mate 1kg,17
+2025-09-07,Yerba mate 1kg,15
+2025-09-08,Yerba mate 1kg,23
+2025-09-09,Yerba mate 1kg,21
+2025-09-10,Yerba mate 1kg,20
+2025-09-11,Yerba mate 1kg,21
+2025-09-12,Yerba mate 1kg,21
+2025-09-13,Yerba mate 1kg,13
+2025-09-14,Yerba mate 1kg,9
+2025-09-15,Yerba mate 1kg,12
+2025-09-16,Yerba mate 1kg,12
+2025-09-17,Yerba mate 1kg,18
+2025-09-18,Yerba mate 1kg,14
+2025-09-19,Yerba mate 1kg,20
+2025-09-20,Yerba mate 1kg,17
+2025-09-21,Yerba mate 1kg,10
+2025-09-22,Yerba mate 1kg,20
+2025-09-23,Yerba mate 1kg,15
+2025-09-24,Yerba mate 1kg,15
+2025-09-25,Yerba mate 1kg,15
+2025-09-26,Yerba mate 1kg,18
+2025-09-27,Yerba mate 1kg,17
+2025-09-28,Yerba mate 1kg,15
+2025-09-29,Yerba mate 1kg,11
+2025-09-30,Yerba mate 1kg,11
+2025-10-01,Yerba mate 1kg,15
+2025-10-02,Yerba mate 1kg,20
+2025-10-03,Yerba mate 1kg,20
+2025-10-04,Yerba mate 1kg,33
+2025-10-05,Yerba mate 1kg,17
+2025-10-06,Yerba mate 1kg,16
+2025-10-07,Yerba mate 1kg,13
+2025-10-08,Yerba mate 1kg,13
+2025-10-09,Yerba mate 1kg,12
+2025-10-10,Yerba mate 1kg,17
+2025-10-11,Yerba mate 1kg,28
+2025-10-12,Yerba mate 1kg,16
+2025-10-13,Yerba mate 1kg,8
+2025-10-14,Yerba mate 1kg,13
+2025-10-15,Yerba mate 1kg,14
+2025-10-16,Yerba mate 1kg,11
+2025-10-17,Yerba mate 1kg,18
+2025-10-18,Yerba mate 1kg,19
+2025-10-19,Yerba mate 1kg,7
+2025-10-20,Yerba mate 1kg,15
+2025-10-21,Yerba mate 1kg,25
+2025-10-22,Yerba mate 1kg,13
+2025-10-23,Yerba mate 1kg,13
+2025-10-24,Yerba mate 1kg,26
+2025-10-25,Yerba mate 1kg,24
+2025-10-26,Yerba mate 1kg,13
+2025-10-27,Yerba mate 1kg,9
+2025-10-28,Yerba mate 1kg,7
+2025-10-29,Yerba mate 1kg,6
+2025-10-30,Yerba mate 1kg,15
+2025-10-31,Yerba mate 1kg,10
+2025-11-01,Yerba mate 1kg,24
+2025-11-02,Yerba mate 1kg,14
+2025-11-03,Yerba mate 1kg,15
+2025-11-04,Yerba mate 1kg,11
+2025-11-05,Yerba mate 1kg,13
+2025-11-06,Yerba mate 1kg,18
+2025-11-07,Yerba mate 1kg,16
+2025-11-08,Yerba mate 1kg,16
+2025-11-09,Yerba mate 1kg,19
+2025-11-10,Yerba mate 1kg,12
+2025-11-11,Yerba mate 1kg,9
+2025-11-12,Yerba mate 1kg,11
+2025-11-13,Yerba mate 1kg,9
+2025-11-14,Yerba mate 1kg,11
+2025-11-15,Yerba mate 1kg,14
+2025-11-16,Yerba mate 1kg,11
+2025-11-17,Yerba mate 1kg,12
+2025-11-18,Yerba mate 1kg,14
+2025-11-19,Yerba mate 1kg,14
+2025-11-20,Yerba mate 1kg,14
+2025-11-21,Yerba mate 1kg,9
+2025-11-22,Yerba mate 1kg,9
+2025-11-23,Yerba mate 1kg,7
+2025-11-24,Yerba mate 1kg,12
+2025-11-25,Yerba mate 1kg,13
+2025-11-26,Yerba mate 1kg,13
+2025-11-27,Yerba mate 1kg,10
+2025-11-28,Yerba mate 1kg,10
+2025-11-29,Yerba mate 1kg,13
+2025-11-30,Yerba mate 1kg,9
+2025-12-01,Yerba mate 1kg,10
+2025-12-02,Yerba mate 1kg,14
+2025-12-03,Yerba mate 1kg,9
+2025-12-04,Yerba mate 1kg,13
+2025-12-05,Yerba mate 1kg,21
+2025-12-06,Yerba mate 1kg,14
+2025-12-07,Yerba mate 1kg,10
+2025-12-08,Yerba mate 1kg,8
+2025-12-09,Yerba mate 1kg,10
+2025-12-10,Yerba mate 1kg,17
+2025-12-11,Yerba mate 1kg,12
+2025-12-12,Yerba mate 1kg,10
+2025-12-13,Yerba mate 1kg,14
+2025-12-14,Yerba mate 1kg,14
+2025-12-15,Yerba mate 1kg,7
+2025-12-16,Yerba mate 1kg,11
+2025-12-17,Yerba mate 1kg,14
+2025-12-18,Yerba mate 1kg,15
+2025-12-19,Yerba mate 1kg,16
+2025-12-20,Yerba mate 1kg,13
+2025-12-21,Yerba mate 1kg,9
+2025-12-22,Yerba mate 1kg,12
+2025-12-23,Yerba mate 1kg,8
+2025-12-24,Yerba mate 1kg,13
+2025-12-25,Yerba mate 1kg,15
+2025-12-26,Yerba mate 1kg,18
+2025-12-27,Yerba mate 1kg,13
+2025-12-28,Yerba mate 1kg,12
+2025-12-29,Yerba mate 1kg,3
+2025-12-30,Yerba mate 1kg,5
+2025-12-31,Yerba mate 1kg,17
+2024-01-01,Pan (kg),19
+2024-01-02,Pan (kg),30
+2024-01-03,Pan (kg),41
+2024-01-04,Pan (kg),36
+2024-01-05,Pan (kg),43
+2024-01-06,Pan (kg),40
+2024-01-07,Pan (kg),24
+2024-01-08,Pan (kg),19
+2024-01-09,Pan (kg),33
+2024-01-10,Pan (kg),20
+2024-01-11,Pan (kg),34
+2024-01-12,Pan (kg),32
+2024-01-13,Pan (kg),46
+2024-01-14,Pan (kg),23
+2024-01-15,Pan (kg),24
+2024-01-16,Pan (kg),17
+2024-01-17,Pan (kg),25
+2024-01-18,Pan (kg),27
+2024-01-19,Pan (kg),28
+2024-01-20,Pan (kg),48
+2024-01-21,Pan (kg),25
+2024-01-22,Pan (kg),37
+2024-01-23,Pan (kg),16
+2024-01-24,Pan (kg),19
+2024-01-25,Pan (kg),26
+2024-01-26,Pan (kg),38
+2024-01-27,Pan (kg),38
+2024-01-28,Pan (kg),24
+2024-01-29,Pan (kg),23
+2024-01-30,Pan (kg),40
+2024-01-31,Pan (kg),26
+2024-02-01,Pan (kg),24
+2024-02-02,Pan (kg),24
+2024-02-03,Pan (kg),41
+2024-02-04,Pan (kg),20
+2024-02-05,Pan (kg),32
+2024-02-06,Pan (kg),28
+2024-02-07,Pan (kg),25
+2024-02-08,Pan (kg),22
+2024-02-09,Pan (kg),31
+2024-02-10,Pan (kg),30
+2024-02-11,Pan (kg),23
+2024-02-12,Pan (kg),28
+2024-02-13,Pan (kg),36
+2024-02-14,Pan (kg),31
+2024-02-15,Pan (kg),29
+2024-02-16,Pan (kg),28
+2024-02-17,Pan (kg),33
+2024-02-18,Pan (kg),33
+2024-02-19,Pan (kg),25
+2024-02-20,Pan (kg),27
+2024-02-21,Pan (kg),23
+2024-02-22,Pan (kg),27
+2024-02-23,Pan (kg),37
+2024-02-24,Pan (kg),42
+2024-02-25,Pan (kg),28
+2024-02-26,Pan (kg),24
+2024-02-27,Pan (kg),29
+2024-02-28,Pan (kg),19
+2024-02-29,Pan (kg),26
+2024-03-01,Pan (kg),40
+2024-03-02,Pan (kg),45
+2024-03-03,Pan (kg),32
+2024-03-04,Pan (kg),26
+2024-03-05,Pan (kg),31
+2024-03-06,Pan (kg),39
+2024-03-07,Pan (kg),33
+2024-03-08,Pan (kg),33
+2024-03-09,Pan (kg),32
+2024-03-10,Pan (kg),17
+2024-03-11,Pan (kg),28
+2024-03-12,Pan (kg),37
+2024-03-13,Pan (kg),25
+2024-03-14,Pan (kg),28
+2024-03-15,Pan (kg),38
+2024-03-16,Pan (kg),35
+2024-03-17,Pan (kg),24
+2024-03-18,Pan (kg),32
+2024-03-19,Pan (kg),28
+2024-03-20,Pan (kg),31
+2024-03-21,Pan (kg),20
+2024-03-22,Pan (kg),25
+2024-03-23,Pan (kg),45
+2024-03-24,Pan (kg),12
+2024-03-25,Pan (kg),28
+2024-03-26,Pan (kg),31
+2024-03-27,Pan (kg),26
+2024-03-28,Pan (kg),30
+2024-03-29,Pan (kg),44
+2024-03-30,Pan (kg),36
+2024-03-31,Pan (kg),33
+2024-04-01,Pan (kg),29
+2024-04-02,Pan (kg),29
+2024-04-03,Pan (kg),41
+2024-04-04,Pan (kg),35
+2024-04-05,Pan (kg),33
+2024-04-06,Pan (kg),48
+2024-04-07,Pan (kg),27
+2024-04-08,Pan (kg),33
+2024-04-09,Pan (kg),25
+2024-04-10,Pan (kg),28
+2024-04-11,Pan (kg),30
+2024-04-12,Pan (kg),39
+2024-04-13,Pan (kg),35
+2024-04-14,Pan (kg),23
+2024-04-15,Pan (kg),25
+2024-04-16,Pan (kg),26
+2024-04-17,Pan (kg),27
+2024-04-18,Pan (kg),34
+2024-04-19,Pan (kg),50
+2024-04-20,Pan (kg),37
+2024-04-21,Pan (kg),26
+2024-04-22,Pan (kg),37
+2024-04-23,Pan (kg),31
+2024-04-24,Pan (kg),30
+2024-04-25,Pan (kg),38
+2024-04-26,Pan (kg),37
+2024-04-27,Pan (kg),47
+2024-04-28,Pan (kg),17
+2024-04-29,Pan (kg),16
+2024-04-30,Pan (kg),20
+2024-05-01,Pan (kg),27
+2024-05-02,Pan (kg),37
+2024-05-03,Pan (kg),32
+2024-05-04,Pan (kg),42
+2024-05-05,Pan (kg),25
+2024-05-06,Pan (kg),22
+2024-05-07,Pan (kg),32
+2024-05-08,Pan (kg),28
+2024-05-09,Pan (kg),33
+2024-05-10,Pan (kg),37
+2024-05-11,Pan (kg),46
+2024-05-12,Pan (kg),32
+2024-05-13,Pan (kg),34
+2024-05-14,Pan (kg),28
+2024-05-15,Pan (kg),29
+2024-05-16,Pan (kg),24
+2024-05-17,Pan (kg),34
+2024-05-18,Pan (kg),45
+2024-05-19,Pan (kg),43
+2024-05-20,Pan (kg),30
+2024-05-21,Pan (kg),20
+2024-05-22,Pan (kg),31
+2024-05-23,Pan (kg),30
+2024-05-24,Pan (kg),36
+2024-05-25,Pan (kg),35
+2024-05-26,Pan (kg),28
+2024-05-27,Pan (kg),23
+2024-05-28,Pan (kg),25
+2024-05-29,Pan (kg),25
+2024-05-30,Pan (kg),41
+2024-05-31,Pan (kg),51
+2024-06-01,Pan (kg),49
+2024-06-02,Pan (kg),31
+2024-06-03,Pan (kg),35
+2024-06-04,Pan (kg),39
+2024-06-05,Pan (kg),32
+2024-06-06,Pan (kg),33
+2024-06-07,Pan (kg),35
+2024-06-08,Pan (kg),48
+2024-06-09,Pan (kg),33
+2024-06-10,Pan (kg),34
+2024-06-11,Pan (kg),24
+2024-06-12,Pan (kg),23
+2024-06-13,Pan (kg),43
+2024-06-14,Pan (kg),37
+2024-06-15,Pan (kg),40
+2024-06-16,Pan (kg),29
+2024-06-17,Pan (kg),29
+2024-06-18,Pan (kg),47
+2024-06-19,Pan (kg),34
+2024-06-20,Pan (kg),26
+2024-06-21,Pan (kg),51
+2024-06-22,Pan (kg),56
+2024-06-23,Pan (kg),36
+2024-06-24,Pan (kg),31
+2024-06-25,Pan (kg),27
+2024-06-26,Pan (kg),25
+2024-06-27,Pan (kg),25
+2024-06-28,Pan (kg),28
+2024-06-29,Pan (kg),42
+2024-06-30,Pan (kg),28
+2024-07-01,Pan (kg),25
+2024-07-02,Pan (kg),35
+2024-07-03,Pan (kg),41
+2024-07-04,Pan (kg),32
+2024-07-05,Pan (kg),47
+2024-07-06,Pan (kg),53
+2024-07-07,Pan (kg),34
+2024-07-08,Pan (kg),26
+2024-07-09,Pan (kg),20
+2024-07-10,Pan (kg),31
+2024-07-11,Pan (kg),32
+2024-07-12,Pan (kg),30
+2024-07-13,Pan (kg),46
+2024-07-14,Pan (kg),29
+2024-07-15,Pan (kg),29
+2024-07-16,Pan (kg),39
+2024-07-17,Pan (kg),39
+2024-07-18,Pan (kg),38
+2024-07-19,Pan (kg),29
+2024-07-20,Pan (kg),44
+2024-07-21,Pan (kg),30
+2024-07-22,Pan (kg),22
+2024-07-23,Pan (kg),31
+2024-07-24,Pan (kg),31
+2024-07-25,Pan (kg),25
+2024-07-26,Pan (kg),30
+2024-07-27,Pan (kg),45
+2024-07-28,Pan (kg),26
+2024-07-29,Pan (kg),37
+2024-07-30,Pan (kg),36
+2024-07-31,Pan (kg),27
+2024-08-01,Pan (kg),45
+2024-08-02,Pan (kg),41
+2024-08-03,Pan (kg),61
+2024-08-04,Pan (kg),31
+2024-08-05,Pan (kg),38
+2024-08-06,Pan (kg),41
+2024-08-07,Pan (kg),28
+2024-08-08,Pan (kg),31
+2024-08-09,Pan (kg),37
+2024-08-10,Pan (kg),48
+2024-08-11,Pan (kg),28
+2024-08-12,Pan (kg),34
+2024-08-13,Pan (kg),30
+2024-08-14,Pan (kg),18
+2024-08-15,Pan (kg),26
+2024-08-16,Pan (kg),40
+2024-08-17,Pan (kg),49
+2024-08-18,Pan (kg),30
+2024-08-19,Pan (kg),28
+2024-08-20,Pan (kg),27
+2024-08-21,Pan (kg),33
+2024-08-22,Pan (kg),24
+2024-08-23,Pan (kg),31
+2024-08-24,Pan (kg),56
+2024-08-25,Pan (kg),29
+2024-08-26,Pan (kg),29
+2024-08-27,Pan (kg),30
+2024-08-28,Pan (kg),31
+2024-08-29,Pan (kg),37
+2024-08-30,Pan (kg),41
+2024-08-31,Pan (kg),46
+2024-09-01,Pan (kg),28
+2024-09-02,Pan (kg),34
+2024-09-03,Pan (kg),27
+2024-09-04,Pan (kg),36
+2024-09-05,Pan (kg),47
+2024-09-06,Pan (kg),39
+2024-09-07,Pan (kg),35
+2024-09-08,Pan (kg),27
+2024-09-09,Pan (kg),31
+2024-09-10,Pan (kg),29
+2024-09-11,Pan (kg),39
+2024-09-12,Pan (kg),27
+2024-09-13,Pan (kg),42
+2024-09-14,Pan (kg),53
+2024-09-15,Pan (kg),16
+2024-09-16,Pan (kg),32
+2024-09-17,Pan (kg),36
+2024-09-18,Pan (kg),28
+2024-09-19,Pan (kg),40
+2024-09-20,Pan (kg),38
+2024-09-21,Pan (kg),44
+2024-09-22,Pan (kg),21
+2024-09-23,Pan (kg),18
+2024-09-24,Pan (kg),27
+2024-09-25,Pan (kg),32
+2024-09-26,Pan (kg),15
+2024-09-27,Pan (kg),28
+2024-09-28,Pan (kg),44
+2024-09-29,Pan (kg),19
+2024-09-30,Pan (kg),21
+2024-10-01,Pan (kg),40
+2024-10-02,Pan (kg),31
+2024-10-03,Pan (kg),35
+2024-10-04,Pan (kg),33
+2024-10-05,Pan (kg),61
+2024-10-06,Pan (kg),29
+2024-10-07,Pan (kg),28
+2024-10-08,Pan (kg),33
+2024-10-09,Pan (kg),35
+2024-10-10,Pan (kg),34
+2024-10-11,Pan (kg),39
+2024-10-12,Pan (kg),33
+2024-10-13,Pan (kg),27
+2024-10-14,Pan (kg),26
+2024-10-15,Pan (kg),28
+2024-10-16,Pan (kg),33
+2024-10-17,Pan (kg),42
+2024-10-18,Pan (kg),44
+2024-10-19,Pan (kg),43
+2024-10-20,Pan (kg),23
+2024-10-21,Pan (kg),22
+2024-10-22,Pan (kg),30
+2024-10-23,Pan (kg),31
+2024-10-24,Pan (kg),23
+2024-10-25,Pan (kg),41
+2024-10-26,Pan (kg),34
+2024-10-27,Pan (kg),21
+2024-10-28,Pan (kg),22
+2024-10-29,Pan (kg),27
+2024-10-30,Pan (kg),25
+2024-10-31,Pan (kg),22
+2024-11-01,Pan (kg),31
+2024-11-02,Pan (kg),45
+2024-11-03,Pan (kg),37
+2024-11-04,Pan (kg),30
+2024-11-05,Pan (kg),43
+2024-11-06,Pan (kg),22
+2024-11-07,Pan (kg),31
+2024-11-08,Pan (kg),39
+2024-11-09,Pan (kg),42
+2024-11-10,Pan (kg),26
+2024-11-11,Pan (kg),31
+2024-11-12,Pan (kg),34
+2024-11-13,Pan (kg),41
+2024-11-14,Pan (kg),22
+2024-11-15,Pan (kg),36
+2024-11-16,Pan (kg),35
+2024-11-17,Pan (kg),41
+2024-11-18,Pan (kg),33
+2024-11-19,Pan (kg),26
+2024-11-20,Pan (kg),25
+2024-11-21,Pan (kg),26
+2024-11-22,Pan (kg),35
+2024-11-23,Pan (kg),41
+2024-11-24,Pan (kg),21
+2024-11-25,Pan (kg),19
+2024-11-26,Pan (kg),19
+2024-11-27,Pan (kg),24
+2024-11-28,Pan (kg),35
+2024-11-29,Pan (kg),38
+2024-11-30,Pan (kg),40
+2024-12-01,Pan (kg),27
+2024-12-02,Pan (kg),34
+2024-12-03,Pan (kg),30
+2024-12-04,Pan (kg),38
+2024-12-05,Pan (kg),27
+2024-12-06,Pan (kg),43
+2024-12-07,Pan (kg),46
+2024-12-08,Pan (kg),18
+2024-12-09,Pan (kg),26
+2024-12-10,Pan (kg),34
+2024-12-11,Pan (kg),37
+2024-12-12,Pan (kg),24
+2024-12-13,Pan (kg),31
+2024-12-14,Pan (kg),43
+2024-12-15,Pan (kg),17
+2024-12-16,Pan (kg),25
+2024-12-17,Pan (kg),37
+2024-12-18,Pan (kg),27
+2024-12-19,Pan (kg),38
+2024-12-20,Pan (kg),58
+2024-12-21,Pan (kg),46
+2024-12-22,Pan (kg),38
+2024-12-23,Pan (kg),28
+2024-12-24,Pan (kg),38
+2024-12-25,Pan (kg),17
+2024-12-26,Pan (kg),34
+2024-12-27,Pan (kg),38
+2024-12-28,Pan (kg),36
+2024-12-29,Pan (kg),34
+2024-12-30,Pan (kg),21
+2024-12-31,Pan (kg),24
+2025-01-01,Pan (kg),28
+2025-01-02,Pan (kg),35
+2025-01-03,Pan (kg),39
+2025-01-04,Pan (kg),52
+2025-01-05,Pan (kg),29
+2025-01-06,Pan (kg),30
+2025-01-07,Pan (kg),27
+2025-01-08,Pan (kg),31
+2025-01-09,Pan (kg),32
+2025-01-10,Pan (kg),32
+2025-01-11,Pan (kg),36
+2025-01-12,Pan (kg),19
+2025-01-13,Pan (kg),29
+2025-01-14,Pan (kg),38
+2025-01-15,Pan (kg),37
+2025-01-16,Pan (kg),26
+2025-01-17,Pan (kg),33
+2025-01-18,Pan (kg),46
+2025-01-19,Pan (kg),25
+2025-01-20,Pan (kg),24
+2025-01-21,Pan (kg),22
+2025-01-22,Pan (kg),24
+2025-01-23,Pan (kg),36
+2025-01-24,Pan (kg),33
+2025-01-25,Pan (kg),30
+2025-01-26,Pan (kg),17
+2025-01-27,Pan (kg),21
+2025-01-28,Pan (kg),22
+2025-01-29,Pan (kg),32
+2025-01-30,Pan (kg),31
+2025-01-31,Pan (kg),36
+2025-02-01,Pan (kg),48
+2025-02-02,Pan (kg),34
+2025-02-03,Pan (kg),30
+2025-02-04,Pan (kg),35
+2025-02-05,Pan (kg),35
+2025-02-06,Pan (kg),36
+2025-02-07,Pan (kg),36
+2025-02-08,Pan (kg),32
+2025-02-09,Pan (kg),22
+2025-02-10,Pan (kg),20
+2025-02-11,Pan (kg),32
+2025-02-12,Pan (kg),26
+2025-02-13,Pan (kg),27
+2025-02-14,Pan (kg),38
+2025-02-15,Pan (kg),50
+2025-02-16,Pan (kg),21
+2025-02-17,Pan (kg),29
+2025-02-18,Pan (kg),33
+2025-02-19,Pan (kg),42
+2025-02-20,Pan (kg),37
+2025-02-21,Pan (kg),25
+2025-02-22,Pan (kg),41
+2025-02-23,Pan (kg),26
+2025-02-24,Pan (kg),31
+2025-02-25,Pan (kg),38
+2025-02-26,Pan (kg),28
+2025-02-27,Pan (kg),24
+2025-02-28,Pan (kg),34
+2025-03-01,Pan (kg),37
+2025-03-02,Pan (kg),32
+2025-03-03,Pan (kg),39
+2025-03-04,Pan (kg),41
+2025-03-05,Pan (kg),37
+2025-03-06,Pan (kg),31
+2025-03-07,Pan (kg),39
+2025-03-08,Pan (kg),51
+2025-03-09,Pan (kg),28
+2025-03-10,Pan (kg),28
+2025-03-11,Pan (kg),33
+2025-03-12,Pan (kg),26
+2025-03-13,Pan (kg),24
+2025-03-14,Pan (kg),41
+2025-03-15,Pan (kg),45
+2025-03-16,Pan (kg),21
+2025-03-17,Pan (kg),25
+2025-03-18,Pan (kg),22
+2025-03-19,Pan (kg),29
+2025-03-20,Pan (kg),40
+2025-03-21,Pan (kg),33
+2025-03-22,Pan (kg),49
+2025-03-23,Pan (kg),27
+2025-03-24,Pan (kg),28
+2025-03-25,Pan (kg),22
+2025-03-26,Pan (kg),28
+2025-03-27,Pan (kg),32
+2025-03-28,Pan (kg),47
+2025-03-29,Pan (kg),41
+2025-03-30,Pan (kg),26
+2025-03-31,Pan (kg),21
+2025-04-01,Pan (kg),32
+2025-04-02,Pan (kg),22
+2025-04-03,Pan (kg),43
+2025-04-04,Pan (kg),26
+2025-04-05,Pan (kg),63
+2025-04-06,Pan (kg),33
+2025-04-07,Pan (kg),22
+2025-04-08,Pan (kg),27
+2025-04-09,Pan (kg),25
+2025-04-10,Pan (kg),31
+2025-04-11,Pan (kg),43
+2025-04-12,Pan (kg),46
+2025-04-13,Pan (kg),31
+2025-04-14,Pan (kg),27
+2025-04-15,Pan (kg),32
+2025-04-16,Pan (kg),35
+2025-04-17,Pan (kg),45
+2025-04-18,Pan (kg),44
+2025-04-19,Pan (kg),41
+2025-04-20,Pan (kg),25
+2025-04-21,Pan (kg),22
+2025-04-22,Pan (kg),26
+2025-04-23,Pan (kg),37
+2025-04-24,Pan (kg),45
+2025-04-25,Pan (kg),38
+2025-04-26,Pan (kg),39
+2025-04-27,Pan (kg),21
+2025-04-28,Pan (kg),25
+2025-04-29,Pan (kg),41
+2025-04-30,Pan (kg),34
+2025-05-01,Pan (kg),25
+2025-05-02,Pan (kg),40
+2025-05-03,Pan (kg),48
+2025-05-04,Pan (kg),27
+2025-05-05,Pan (kg),32
+2025-05-06,Pan (kg),26
+2025-05-07,Pan (kg),33
+2025-05-08,Pan (kg),42
+2025-05-09,Pan (kg),47
+2025-05-10,Pan (kg),67
+2025-05-11,Pan (kg),27
+2025-05-12,Pan (kg),27
+2025-05-13,Pan (kg),36
+2025-05-14,Pan (kg),40
+2025-05-15,Pan (kg),38
+2025-05-16,Pan (kg),33
+2025-05-17,Pan (kg),43
+2025-05-18,Pan (kg),21
+2025-05-19,Pan (kg),31
+2025-05-20,Pan (kg),23
+2025-05-21,Pan (kg),40
+2025-05-22,Pan (kg),35
+2025-05-23,Pan (kg),39
+2025-05-24,Pan (kg),54
+2025-05-25,Pan (kg),15
+2025-05-26,Pan (kg),22
+2025-05-27,Pan (kg),32
+2025-05-28,Pan (kg),22
+2025-05-29,Pan (kg),30
+2025-05-30,Pan (kg),46
+2025-05-31,Pan (kg),34
+2025-06-01,Pan (kg),33
+2025-06-02,Pan (kg),44
+2025-06-03,Pan (kg),49
+2025-06-04,Pan (kg),36
+2025-06-05,Pan (kg),45
+2025-06-06,Pan (kg),30
+2025-06-07,Pan (kg),42
+2025-06-08,Pan (kg),29
+2025-06-09,Pan (kg),21
+2025-06-10,Pan (kg),34
+2025-06-11,Pan (kg),30
+2025-06-12,Pan (kg),23
+2025-06-13,Pan (kg),47
+2025-06-14,Pan (kg),59
+2025-06-15,Pan (kg),21
+2025-06-16,Pan (kg),26
+2025-06-17,Pan (kg),32
+2025-06-18,Pan (kg),41
+2025-06-19,Pan (kg),47
+2025-06-20,Pan (kg),30
+2025-06-21,Pan (kg),45
+2025-06-22,Pan (kg),30
+2025-06-23,Pan (kg),44
+2025-06-24,Pan (kg),32
+2025-06-25,Pan (kg),26
+2025-06-26,Pan (kg),33
+2025-06-27,Pan (kg),31
+2025-06-28,Pan (kg),49
+2025-06-29,Pan (kg),30
+2025-06-30,Pan (kg),27
+2025-07-01,Pan (kg),34
+2025-07-02,Pan (kg),29
+2025-07-03,Pan (kg),28
+2025-07-04,Pan (kg),45
+2025-07-05,Pan (kg),50
+2025-07-06,Pan (kg),24
+2025-07-07,Pan (kg),26
+2025-07-08,Pan (kg),33
+2025-07-09,Pan (kg),22
+2025-07-10,Pan (kg),35
+2025-07-11,Pan (kg),30
+2025-07-12,Pan (kg),42
+2025-07-13,Pan (kg),25
+2025-07-14,Pan (kg),34
+2025-07-15,Pan (kg),24
+2025-07-16,Pan (kg),38
+2025-07-17,Pan (kg),32
+2025-07-18,Pan (kg),50
+2025-07-19,Pan (kg),50
+2025-07-20,Pan (kg),30
+2025-07-21,Pan (kg),35
+2025-07-22,Pan (kg),33
+2025-07-23,Pan (kg),32
+2025-07-24,Pan (kg),46
+2025-07-25,Pan (kg),41
+2025-07-26,Pan (kg),42
+2025-07-27,Pan (kg),21
+2025-07-28,Pan (kg),41
+2025-07-29,Pan (kg),26
+2025-07-30,Pan (kg),36
+2025-07-31,Pan (kg),31
+2025-08-01,Pan (kg),42
+2025-08-02,Pan (kg),56
+2025-08-03,Pan (kg),38
+2025-08-04,Pan (kg),28
+2025-08-05,Pan (kg),34
+2025-08-06,Pan (kg),39
+2025-08-07,Pan (kg),31
+2025-08-08,Pan (kg),41
+2025-08-09,Pan (kg),46
+2025-08-10,Pan (kg),22
+2025-08-11,Pan (kg),26
+2025-08-12,Pan (kg),28
+2025-08-13,Pan (kg),39
+2025-08-14,Pan (kg),30
+2025-08-15,Pan (kg),40
+2025-08-16,Pan (kg),46
+2025-08-17,Pan (kg),32
+2025-08-18,Pan (kg),27
+2025-08-19,Pan (kg),31
+2025-08-20,Pan (kg),36
+2025-08-21,Pan (kg),39
+2025-08-22,Pan (kg),38
+2025-08-23,Pan (kg),51
+2025-08-24,Pan (kg),26
+2025-08-25,Pan (kg),38
+2025-08-26,Pan (kg),37
+2025-08-27,Pan (kg),43
+2025-08-28,Pan (kg),36
+2025-08-29,Pan (kg),33
+2025-08-30,Pan (kg),36
+2025-08-31,Pan (kg),31
+2025-09-01,Pan (kg),26
+2025-09-02,Pan (kg),34
+2025-09-03,Pan (kg),45
+2025-09-04,Pan (kg),40
+2025-09-05,Pan (kg),37
+2025-09-06,Pan (kg),40
+2025-09-07,Pan (kg),22
+2025-09-08,Pan (kg),33
+2025-09-09,Pan (kg),26
+2025-09-10,Pan (kg),25
+2025-09-11,Pan (kg),34
+2025-09-12,Pan (kg),40
+2025-09-13,Pan (kg),47
+2025-09-14,Pan (kg),25
+2025-09-15,Pan (kg),33
+2025-09-16,Pan (kg),37
+2025-09-17,Pan (kg),33
+2025-09-18,Pan (kg),36
+2025-09-19,Pan (kg),37
+2025-09-20,Pan (kg),37
+2025-09-21,Pan (kg),23
+2025-09-22,Pan (kg),29
+2025-09-23,Pan (kg),38
+2025-09-24,Pan (kg),28
+2025-09-25,Pan (kg),31
+2025-09-26,Pan (kg),42
+2025-09-27,Pan (kg),57
+2025-09-28,Pan (kg),37
+2025-09-29,Pan (kg),27
+2025-09-30,Pan (kg),32
+2025-10-01,Pan (kg),47
+2025-10-02,Pan (kg),48
+2025-10-03,Pan (kg),62
+2025-10-04,Pan (kg),44
+2025-10-05,Pan (kg),39
+2025-10-06,Pan (kg),42
+2025-10-07,Pan (kg),40
+2025-10-08,Pan (kg),42
+2025-10-09,Pan (kg),38
+2025-10-10,Pan (kg),51
+2025-10-11,Pan (kg),37
+2025-10-12,Pan (kg),22
+2025-10-13,Pan (kg),37
+2025-10-14,Pan (kg),22
+2025-10-15,Pan (kg),37
+2025-10-16,Pan (kg),31
+2025-10-17,Pan (kg),39
+2025-10-18,Pan (kg),52
+2025-10-19,Pan (kg),32
+2025-10-20,Pan (kg),30
+2025-10-21,Pan (kg),12
+2025-10-22,Pan (kg),26
+2025-10-23,Pan (kg),46
+2025-10-24,Pan (kg),35
+2025-10-25,Pan (kg),42
+2025-10-26,Pan (kg),21
+2025-10-27,Pan (kg),32
+2025-10-28,Pan (kg),43
+2025-10-29,Pan (kg),26
+2025-10-30,Pan (kg),23
+2025-10-31,Pan (kg),42
+2025-11-01,Pan (kg),43
+2025-11-02,Pan (kg),33
+2025-11-03,Pan (kg),26
+2025-11-04,Pan (kg),31
+2025-11-05,Pan (kg),30
+2025-11-06,Pan (kg),29
+2025-11-07,Pan (kg),38
+2025-11-08,Pan (kg),45
+2025-11-09,Pan (kg),24
+2025-11-10,Pan (kg),28
+2025-11-11,Pan (kg),47
+2025-11-12,Pan (kg),31
+2025-11-13,Pan (kg),37
+2025-11-14,Pan (kg),48
+2025-11-15,Pan (kg),39
+2025-11-16,Pan (kg),22
+2025-11-17,Pan (kg),44
+2025-11-18,Pan (kg),34
+2025-11-19,Pan (kg),36
+2025-11-20,Pan (kg),34
+2025-11-21,Pan (kg),31
+2025-11-22,Pan (kg),43
+2025-11-23,Pan (kg),24
+2025-11-24,Pan (kg),27
+2025-11-25,Pan (kg),40
+2025-11-26,Pan (kg),18
+2025-11-27,Pan (kg),39
+2025-11-28,Pan (kg),42
+2025-11-29,Pan (kg),40
+2025-11-30,Pan (kg),17
+2025-12-01,Pan (kg),32
+2025-12-02,Pan (kg),33
+2025-12-03,Pan (kg),50
+2025-12-04,Pan (kg),41
+2025-12-05,Pan (kg),38
+2025-12-06,Pan (kg),51
+2025-12-07,Pan (kg),26
+2025-12-08,Pan (kg),20
+2025-12-09,Pan (kg),29
+2025-12-10,Pan (kg),33
+2025-12-11,Pan (kg),38
+2025-12-12,Pan (kg),36
+2025-12-13,Pan (kg),47
+2025-12-14,Pan (kg),27
+2025-12-15,Pan (kg),17
+2025-12-16,Pan (kg),28
+2025-12-17,Pan (kg),28
+2025-12-18,Pan (kg),40
+2025-12-19,Pan (kg),43
+2025-12-20,Pan (kg),40
+2025-12-21,Pan (kg),27
+2025-12-22,Pan (kg),34
+2025-12-23,Pan (kg),38
+2025-12-24,Pan (kg),24
+2025-12-25,Pan (kg),23
+2025-12-26,Pan (kg),36
+2025-12-27,Pan (kg),33
+2025-12-28,Pan (kg),23
+2025-12-29,Pan (kg),19
+2025-12-30,Pan (kg),28
+2025-12-31,Pan (kg),37
+2024-01-01,Leche 1L,17
+2024-01-02,Leche 1L,39
+2024-01-03,Leche 1L,30
+2024-01-04,Leche 1L,28
+2024-01-05,Leche 1L,34
+2024-01-06,Leche 1L,37
+2024-01-07,Leche 1L,20
+2024-01-08,Leche 1L,23
+2024-01-09,Leche 1L,17
+2024-01-10,Leche 1L,19
+2024-01-11,Leche 1L,24
+2024-01-12,Leche 1L,30
+2024-01-13,Leche 1L,35
+2024-01-14,Leche 1L,19
+2024-01-15,Leche 1L,29
+2024-01-16,Leche 1L,24
+2024-01-17,Leche 1L,20
+2024-01-18,Leche 1L,29
+2024-01-19,Leche 1L,30
+2024-01-20,Leche 1L,32
+2024-01-21,Leche 1L,21
+2024-01-22,Leche 1L,25
+2024-01-23,Leche 1L,24
+2024-01-24,Leche 1L,23
+2024-01-25,Leche 1L,18
+2024-01-26,Leche 1L,25
+2024-01-27,Leche 1L,33
+2024-01-28,Leche 1L,14
+2024-01-29,Leche 1L,19
+2024-01-30,Leche 1L,16
+2024-01-31,Leche 1L,28
+2024-02-01,Leche 1L,23
+2024-02-02,Leche 1L,38
+2024-02-03,Leche 1L,53
+2024-02-04,Leche 1L,23
+2024-02-05,Leche 1L,24
+2024-02-06,Leche 1L,31
+2024-02-07,Leche 1L,28
+2024-02-08,Leche 1L,27
+2024-02-09,Leche 1L,27
+2024-02-10,Leche 1L,45
+2024-02-11,Leche 1L,21
+2024-02-12,Leche 1L,26
+2024-02-13,Leche 1L,34
+2024-02-14,Leche 1L,27
+2024-02-15,Leche 1L,32
+2024-02-16,Leche 1L,22
+2024-02-17,Leche 1L,24
+2024-02-18,Leche 1L,27
+2024-02-19,Leche 1L,22
+2024-02-20,Leche 1L,13
+2024-02-21,Leche 1L,19
+2024-02-22,Leche 1L,25
+2024-02-23,Leche 1L,34
+2024-02-24,Leche 1L,37
+2024-02-25,Leche 1L,12
+2024-02-26,Leche 1L,20
+2024-02-27,Leche 1L,29
+2024-02-28,Leche 1L,33
+2024-02-29,Leche 1L,20
+2024-03-01,Leche 1L,33
+2024-03-02,Leche 1L,49
+2024-03-03,Leche 1L,32
+2024-03-04,Leche 1L,20
+2024-03-05,Leche 1L,35
+2024-03-06,Leche 1L,31
+2024-03-07,Leche 1L,24
+2024-03-08,Leche 1L,31
+2024-03-09,Leche 1L,36
+2024-03-10,Leche 1L,23
+2024-03-11,Leche 1L,28
+2024-03-12,Leche 1L,24
+2024-03-13,Leche 1L,23
+2024-03-14,Leche 1L,26
+2024-03-15,Leche 1L,34
+2024-03-16,Leche 1L,41
+2024-03-17,Leche 1L,20
+2024-03-18,Leche 1L,26
+2024-03-19,Leche 1L,20
+2024-03-20,Leche 1L,24
+2024-03-21,Leche 1L,24
+2024-03-22,Leche 1L,22
+2024-03-23,Leche 1L,31
+2024-03-24,Leche 1L,25
+2024-03-25,Leche 1L,26
+2024-03-26,Leche 1L,14
+2024-03-27,Leche 1L,27
+2024-03-28,Leche 1L,24
+2024-03-29,Leche 1L,29
+2024-03-30,Leche 1L,30
+2024-03-31,Leche 1L,25
+2024-04-01,Leche 1L,29
+2024-04-02,Leche 1L,22
+2024-04-03,Leche 1L,29
+2024-04-04,Leche 1L,37
+2024-04-05,Leche 1L,40
+2024-04-06,Leche 1L,27
+2024-04-07,Leche 1L,26
+2024-04-08,Leche 1L,19
+2024-04-09,Leche 1L,25
+2024-04-10,Leche 1L,15
+2024-04-11,Leche 1L,39
+2024-04-12,Leche 1L,34
+2024-04-13,Leche 1L,33
+2024-04-14,Leche 1L,25
+2024-04-15,Leche 1L,20
+2024-04-16,Leche 1L,18
+2024-04-17,Leche 1L,22
+2024-04-18,Leche 1L,37
+2024-04-19,Leche 1L,28
+2024-04-20,Leche 1L,36
+2024-04-21,Leche 1L,21
+2024-04-22,Leche 1L,21
+2024-04-23,Leche 1L,29
+2024-04-24,Leche 1L,27
+2024-04-25,Leche 1L,12
+2024-04-26,Leche 1L,30
+2024-04-27,Leche 1L,36
+2024-04-28,Leche 1L,22
+2024-04-29,Leche 1L,22
+2024-04-30,Leche 1L,15
+2024-05-01,Leche 1L,35
+2024-05-02,Leche 1L,26
+2024-05-03,Leche 1L,27
+2024-05-04,Leche 1L,34
+2024-05-05,Leche 1L,28
+2024-05-06,Leche 1L,20
+2024-05-07,Leche 1L,27
+2024-05-08,Leche 1L,26
+2024-05-09,Leche 1L,21
+2024-05-10,Leche 1L,30
+2024-05-11,Leche 1L,38
+2024-05-12,Leche 1L,27
+2024-05-13,Leche 1L,23
+2024-05-14,Leche 1L,26
+2024-05-15,Leche 1L,25
+2024-05-16,Leche 1L,13
+2024-05-17,Leche 1L,21
+2024-05-18,Leche 1L,37
+2024-05-19,Leche 1L,18
+2024-05-20,Leche 1L,23
+2024-05-21,Leche 1L,24
+2024-05-22,Leche 1L,32
+2024-05-23,Leche 1L,23
+2024-05-24,Leche 1L,31
+2024-05-25,Leche 1L,37
+2024-05-26,Leche 1L,17
+2024-05-27,Leche 1L,21
+2024-05-28,Leche 1L,22
+2024-05-29,Leche 1L,21
+2024-05-30,Leche 1L,22
+2024-05-31,Leche 1L,30
+2024-06-01,Leche 1L,46
+2024-06-02,Leche 1L,23
+2024-06-03,Leche 1L,25
+2024-06-04,Leche 1L,31
+2024-06-05,Leche 1L,30
+2024-06-06,Leche 1L,32
+2024-06-07,Leche 1L,29
+2024-06-08,Leche 1L,34
+2024-06-09,Leche 1L,21
+2024-06-10,Leche 1L,22
+2024-06-11,Leche 1L,23
+2024-06-12,Leche 1L,19
+2024-06-13,Leche 1L,21
+2024-06-14,Leche 1L,31
+2024-06-15,Leche 1L,38
+2024-06-16,Leche 1L,23
+2024-06-17,Leche 1L,23
+2024-06-18,Leche 1L,33
+2024-06-19,Leche 1L,27
+2024-06-20,Leche 1L,26
+2024-06-21,Leche 1L,19
+2024-06-22,Leche 1L,37
+2024-06-23,Leche 1L,28
+2024-06-24,Leche 1L,23
+2024-06-25,Leche 1L,29
+2024-06-26,Leche 1L,18
+2024-06-27,Leche 1L,26
+2024-06-28,Leche 1L,24
+2024-06-29,Leche 1L,24
+2024-06-30,Leche 1L,24
+2024-07-01,Leche 1L,28
+2024-07-02,Leche 1L,36
+2024-07-03,Leche 1L,33
+2024-07-04,Leche 1L,29
+2024-07-05,Leche 1L,28
+2024-07-06,Leche 1L,32
+2024-07-07,Leche 1L,12
+2024-07-08,Leche 1L,23
+2024-07-09,Leche 1L,25
+2024-07-10,Leche 1L,27
+2024-07-11,Leche 1L,26
+2024-07-12,Leche 1L,20
+2024-07-13,Leche 1L,30
+2024-07-14,Leche 1L,30
+2024-07-15,Leche 1L,21
+2024-07-16,Leche 1L,26
+2024-07-17,Leche 1L,27
+2024-07-18,Leche 1L,23
+2024-07-19,Leche 1L,35
+2024-07-20,Leche 1L,45
+2024-07-21,Leche 1L,17
+2024-07-22,Leche 1L,19
+2024-07-23,Leche 1L,28
+2024-07-24,Leche 1L,23
+2024-07-25,Leche 1L,24
+2024-07-26,Leche 1L,25
+2024-07-27,Leche 1L,28
+2024-07-28,Leche 1L,22
+2024-07-29,Leche 1L,23
+2024-07-30,Leche 1L,37
+2024-07-31,Leche 1L,14
+2024-08-01,Leche 1L,35
+2024-08-02,Leche 1L,30
+2024-08-03,Leche 1L,36
+2024-08-04,Leche 1L,30
+2024-08-05,Leche 1L,17
+2024-08-06,Leche 1L,23
+2024-08-07,Leche 1L,22
+2024-08-08,Leche 1L,27
+2024-08-09,Leche 1L,28
+2024-08-10,Leche 1L,35
+2024-08-11,Leche 1L,11
+2024-08-12,Leche 1L,24
+2024-08-13,Leche 1L,27
+2024-08-14,Leche 1L,26
+2024-08-15,Leche 1L,30
+2024-08-16,Leche 1L,38
+2024-08-17,Leche 1L,44
+2024-08-18,Leche 1L,19
+2024-08-19,Leche 1L,21
+2024-08-20,Leche 1L,27
+2024-08-21,Leche 1L,20
+2024-08-22,Leche 1L,30
+2024-08-23,Leche 1L,30
+2024-08-24,Leche 1L,40
+2024-08-25,Leche 1L,21
+2024-08-26,Leche 1L,28
+2024-08-27,Leche 1L,28
+2024-08-28,Leche 1L,24
+2024-08-29,Leche 1L,24
+2024-08-30,Leche 1L,18
+2024-08-31,Leche 1L,34
+2024-09-01,Leche 1L,18
+2024-09-02,Leche 1L,20
+2024-09-03,Leche 1L,21
+2024-09-04,Leche 1L,24
+2024-09-05,Leche 1L,27
+2024-09-06,Leche 1L,29
+2024-09-07,Leche 1L,33
+2024-09-08,Leche 1L,23
+2024-09-09,Leche 1L,16
+2024-09-10,Leche 1L,31
+2024-09-11,Leche 1L,26
+2024-09-12,Leche 1L,24
+2024-09-13,Leche 1L,26
+2024-09-14,Leche 1L,33
+2024-09-15,Leche 1L,22
+2024-09-16,Leche 1L,26
+2024-09-17,Leche 1L,22
+2024-09-18,Leche 1L,33
+2024-09-19,Leche 1L,38
+2024-09-20,Leche 1L,33
+2024-09-21,Leche 1L,40
+2024-09-22,Leche 1L,17
+2024-09-23,Leche 1L,25
+2024-09-24,Leche 1L,29
+2024-09-25,Leche 1L,26
+2024-09-26,Leche 1L,21
+2024-09-27,Leche 1L,21
+2024-09-28,Leche 1L,28
+2024-09-29,Leche 1L,21
+2024-09-30,Leche 1L,20
+2024-10-01,Leche 1L,32
+2024-10-02,Leche 1L,25
+2024-10-03,Leche 1L,42
+2024-10-04,Leche 1L,42
+2024-10-05,Leche 1L,42
+2024-10-06,Leche 1L,18
+2024-10-07,Leche 1L,21
+2024-10-08,Leche 1L,24
+2024-10-09,Leche 1L,29
+2024-10-10,Leche 1L,27
+2024-10-11,Leche 1L,28
+2024-10-12,Leche 1L,32
+2024-10-13,Leche 1L,14
+2024-10-14,Leche 1L,27
+2024-10-15,Leche 1L,23
+2024-10-16,Leche 1L,27
+2024-10-17,Leche 1L,35
+2024-10-18,Leche 1L,30
+2024-10-19,Leche 1L,38
+2024-10-20,Leche 1L,22
+2024-10-21,Leche 1L,16
+2024-10-22,Leche 1L,26
+2024-10-23,Leche 1L,26
+2024-10-24,Leche 1L,34
+2024-10-25,Leche 1L,36
+2024-10-26,Leche 1L,34
+2024-10-27,Leche 1L,21
+2024-10-28,Leche 1L,26
+2024-10-29,Leche 1L,22
+2024-10-30,Leche 1L,31
+2024-10-31,Leche 1L,22
+2024-11-01,Leche 1L,37
+2024-11-02,Leche 1L,30
+2024-11-03,Leche 1L,22
+2024-11-04,Leche 1L,20
+2024-11-05,Leche 1L,26
+2024-11-06,Leche 1L,27
+2024-11-07,Leche 1L,20
+2024-11-08,Leche 1L,29
+2024-11-09,Leche 1L,34
+2024-11-10,Leche 1L,25
+2024-11-11,Leche 1L,28
+2024-11-12,Leche 1L,19
+2024-11-13,Leche 1L,25
+2024-11-14,Leche 1L,27
+2024-11-15,Leche 1L,37
+2024-11-16,Leche 1L,39
+2024-11-17,Leche 1L,17
+2024-11-18,Leche 1L,18
+2024-11-19,Leche 1L,21
+2024-11-20,Leche 1L,30
+2024-11-21,Leche 1L,22
+2024-11-22,Leche 1L,25
+2024-11-23,Leche 1L,33
+2024-11-24,Leche 1L,19
+2024-11-25,Leche 1L,20
+2024-11-26,Leche 1L,24
+2024-11-27,Leche 1L,31
+2024-11-28,Leche 1L,33
+2024-11-29,Leche 1L,30
+2024-11-30,Leche 1L,42
+2024-12-01,Leche 1L,28
+2024-12-02,Leche 1L,27
+2024-12-03,Leche 1L,32
+2024-12-04,Leche 1L,33
+2024-12-05,Leche 1L,35
+2024-12-06,Leche 1L,29
+2024-12-07,Leche 1L,40
+2024-12-08,Leche 1L,23
+2024-12-09,Leche 1L,21
+2024-12-10,Leche 1L,28
+2024-12-11,Leche 1L,29
+2024-12-12,Leche 1L,23
+2024-12-13,Leche 1L,39
+2024-12-14,Leche 1L,40
+2024-12-15,Leche 1L,22
+2024-12-16,Leche 1L,26
+2024-12-17,Leche 1L,29
+2024-12-18,Leche 1L,35
+2024-12-19,Leche 1L,25
+2024-12-20,Leche 1L,41
+2024-12-21,Leche 1L,44
+2024-12-22,Leche 1L,16
+2024-12-23,Leche 1L,22
+2024-12-24,Leche 1L,26
+2024-12-25,Leche 1L,30
+2024-12-26,Leche 1L,25
+2024-12-27,Leche 1L,30
+2024-12-28,Leche 1L,19
+2024-12-29,Leche 1L,22
+2024-12-30,Leche 1L,26
+2024-12-31,Leche 1L,38
+2025-01-01,Leche 1L,29
+2025-01-02,Leche 1L,29
+2025-01-03,Leche 1L,36
+2025-01-04,Leche 1L,38
+2025-01-05,Leche 1L,27
+2025-01-06,Leche 1L,17
+2025-01-07,Leche 1L,27
+2025-01-08,Leche 1L,37
+2025-01-09,Leche 1L,25
+2025-01-10,Leche 1L,32
+2025-01-11,Leche 1L,33
+2025-01-12,Leche 1L,9
+2025-01-13,Leche 1L,36
+2025-01-14,Leche 1L,28
+2025-01-15,Leche 1L,34
+2025-01-16,Leche 1L,26
+2025-01-17,Leche 1L,30
+2025-01-18,Leche 1L,29
+2025-01-19,Leche 1L,20
+2025-01-20,Leche 1L,27
+2025-01-21,Leche 1L,27
+2025-01-22,Leche 1L,26
+2025-01-23,Leche 1L,25
+2025-01-24,Leche 1L,41
+2025-01-25,Leche 1L,33
+2025-01-26,Leche 1L,17
+2025-01-27,Leche 1L,20
+2025-01-28,Leche 1L,21
+2025-01-29,Leche 1L,25
+2025-01-30,Leche 1L,21
+2025-01-31,Leche 1L,30
+2025-02-01,Leche 1L,62
+2025-02-02,Leche 1L,30
+2025-02-03,Leche 1L,32
+2025-02-04,Leche 1L,22
+2025-02-05,Leche 1L,32
+2025-02-06,Leche 1L,28
+2025-02-07,Leche 1L,23
+2025-02-08,Leche 1L,32
+2025-02-09,Leche 1L,26
+2025-02-10,Leche 1L,30
+2025-02-11,Leche 1L,28
+2025-02-12,Leche 1L,17
+2025-02-13,Leche 1L,35
+2025-02-14,Leche 1L,40
+2025-02-15,Leche 1L,32
+2025-02-16,Leche 1L,16
+2025-02-17,Leche 1L,20
+2025-02-18,Leche 1L,37
+2025-02-19,Leche 1L,20
+2025-02-20,Leche 1L,28
+2025-02-21,Leche 1L,44
+2025-02-22,Leche 1L,32
+2025-02-23,Leche 1L,25
+2025-02-24,Leche 1L,18
+2025-02-25,Leche 1L,21
+2025-02-26,Leche 1L,19
+2025-02-27,Leche 1L,23
+2025-02-28,Leche 1L,25
+2025-03-01,Leche 1L,44
+2025-03-02,Leche 1L,26
+2025-03-03,Leche 1L,25
+2025-03-04,Leche 1L,21
+2025-03-05,Leche 1L,20
+2025-03-06,Leche 1L,33
+2025-03-07,Leche 1L,31
+2025-03-08,Leche 1L,36
+2025-03-09,Leche 1L,21
+2025-03-10,Leche 1L,25
+2025-03-11,Leche 1L,18
+2025-03-12,Leche 1L,29
+2025-03-13,Leche 1L,37
+2025-03-14,Leche 1L,27
+2025-03-15,Leche 1L,42
+2025-03-16,Leche 1L,17
+2025-03-17,Leche 1L,14
+2025-03-18,Leche 1L,24
+2025-03-19,Leche 1L,21
+2025-03-20,Leche 1L,30
+2025-03-21,Leche 1L,31
+2025-03-22,Leche 1L,24
+2025-03-23,Leche 1L,23
+2025-03-24,Leche 1L,23
+2025-03-25,Leche 1L,15
+2025-03-26,Leche 1L,38
+2025-03-27,Leche 1L,26
+2025-03-28,Leche 1L,33
+2025-03-29,Leche 1L,28
+2025-03-30,Leche 1L,25
+2025-03-31,Leche 1L,18
+2025-04-01,Leche 1L,26
+2025-04-02,Leche 1L,43
+2025-04-03,Leche 1L,25
+2025-04-04,Leche 1L,32
+2025-04-05,Leche 1L,29
+2025-04-06,Leche 1L,29
+2025-04-07,Leche 1L,22
+2025-04-08,Leche 1L,20
+2025-04-09,Leche 1L,26
+2025-04-10,Leche 1L,28
+2025-04-11,Leche 1L,27
+2025-04-12,Leche 1L,34
+2025-04-13,Leche 1L,18
+2025-04-14,Leche 1L,25
+2025-04-15,Leche 1L,25
+2025-04-16,Leche 1L,32
+2025-04-17,Leche 1L,20
+2025-04-18,Leche 1L,37
+2025-04-19,Leche 1L,38
+2025-04-20,Leche 1L,20
+2025-04-21,Leche 1L,21
+2025-04-22,Leche 1L,22
+2025-04-23,Leche 1L,15
+2025-04-24,Leche 1L,28
+2025-04-25,Leche 1L,29
+2025-04-26,Leche 1L,40
+2025-04-27,Leche 1L,13
+2025-04-28,Leche 1L,20
+2025-04-29,Leche 1L,21
+2025-04-30,Leche 1L,30
+2025-05-01,Leche 1L,21
+2025-05-02,Leche 1L,29
+2025-05-03,Leche 1L,49
+2025-05-04,Leche 1L,26
+2025-05-05,Leche 1L,24
+2025-05-06,Leche 1L,20
+2025-05-07,Leche 1L,14
+2025-05-08,Leche 1L,34
+2025-05-09,Leche 1L,31
+2025-05-10,Leche 1L,43
+2025-05-11,Leche 1L,21
+2025-05-12,Leche 1L,24
+2025-05-13,Leche 1L,22
+2025-05-14,Leche 1L,26
+2025-05-15,Leche 1L,28
+2025-05-16,Leche 1L,27
+2025-05-17,Leche 1L,30
+2025-05-18,Leche 1L,14
+2025-05-19,Leche 1L,20
+2025-05-20,Leche 1L,23
+2025-05-21,Leche 1L,27
+2025-05-22,Leche 1L,22
+2025-05-23,Leche 1L,29
+2025-05-24,Leche 1L,30
+2025-05-25,Leche 1L,19
+2025-05-26,Leche 1L,19
+2025-05-27,Leche 1L,22
+2025-05-28,Leche 1L,30
+2025-05-29,Leche 1L,21
+2025-05-30,Leche 1L,16
+2025-05-31,Leche 1L,43
+2025-06-01,Leche 1L,15
+2025-06-02,Leche 1L,29
+2025-06-03,Leche 1L,36
+2025-06-04,Leche 1L,31
+2025-06-05,Leche 1L,39
+2025-06-06,Leche 1L,34
+2025-06-07,Leche 1L,25
+2025-06-08,Leche 1L,22
+2025-06-09,Leche 1L,29
+2025-06-10,Leche 1L,25
+2025-06-11,Leche 1L,25
+2025-06-12,Leche 1L,40
+2025-06-13,Leche 1L,30
+2025-06-14,Leche 1L,24
+2025-06-15,Leche 1L,18
+2025-06-16,Leche 1L,23
+2025-06-17,Leche 1L,22
+2025-06-18,Leche 1L,33
+2025-06-19,Leche 1L,33
+2025-06-20,Leche 1L,23
+2025-06-21,Leche 1L,43
+2025-06-22,Leche 1L,18
+2025-06-23,Leche 1L,29
+2025-06-24,Leche 1L,26
+2025-06-25,Leche 1L,29
+2025-06-26,Leche 1L,31
+2025-06-27,Leche 1L,34
+2025-06-28,Leche 1L,39
+2025-06-29,Leche 1L,16
+2025-06-30,Leche 1L,25
+2025-07-01,Leche 1L,28
+2025-07-02,Leche 1L,27
+2025-07-03,Leche 1L,24
+2025-07-04,Leche 1L,34
+2025-07-05,Leche 1L,38
+2025-07-06,Leche 1L,30
+2025-07-07,Leche 1L,35
+2025-07-08,Leche 1L,20
+2025-07-09,Leche 1L,31
+2025-07-10,Leche 1L,26
+2025-07-11,Leche 1L,30
+2025-07-12,Leche 1L,36
+2025-07-13,Leche 1L,17
+2025-07-14,Leche 1L,30
+2025-07-15,Leche 1L,31
+2025-07-16,Leche 1L,18
+2025-07-17,Leche 1L,24
+2025-07-18,Leche 1L,32
+2025-07-19,Leche 1L,38
+2025-07-20,Leche 1L,33
+2025-07-21,Leche 1L,14
+2025-07-22,Leche 1L,24
+2025-07-23,Leche 1L,18
+2025-07-24,Leche 1L,30
+2025-07-25,Leche 1L,28
+2025-07-26,Leche 1L,26
+2025-07-27,Leche 1L,14
+2025-07-28,Leche 1L,25
+2025-07-29,Leche 1L,18
+2025-07-30,Leche 1L,32
+2025-07-31,Leche 1L,26
+2025-08-01,Leche 1L,19
+2025-08-02,Leche 1L,33
+2025-08-03,Leche 1L,26
+2025-08-04,Leche 1L,29
+2025-08-05,Leche 1L,27
+2025-08-06,Leche 1L,26
+2025-08-07,Leche 1L,19
+2025-08-08,Leche 1L,26
+2025-08-09,Leche 1L,43
+2025-08-10,Leche 1L,23
+2025-08-11,Leche 1L,16
+2025-08-12,Leche 1L,23
+2025-08-13,Leche 1L,27
+2025-08-14,Leche 1L,46
+2025-08-15,Leche 1L,30
+2025-08-16,Leche 1L,50
+2025-08-17,Leche 1L,33
+2025-08-18,Leche 1L,30
+2025-08-19,Leche 1L,29
+2025-08-20,Leche 1L,24
+2025-08-21,Leche 1L,35
+2025-08-22,Leche 1L,41
+2025-08-23,Leche 1L,40
+2025-08-24,Leche 1L,26
+2025-08-25,Leche 1L,28
+2025-08-26,Leche 1L,21
+2025-08-27,Leche 1L,19
+2025-08-28,Leche 1L,15
+2025-08-29,Leche 1L,30
+2025-08-30,Leche 1L,27
+2025-08-31,Leche 1L,19
+2025-09-01,Leche 1L,24
+2025-09-02,Leche 1L,35
+2025-09-03,Leche 1L,32
+2025-09-04,Leche 1L,42
+2025-09-05,Leche 1L,35
+2025-09-06,Leche 1L,48
+2025-09-07,Leche 1L,29
+2025-09-08,Leche 1L,24
+2025-09-09,Leche 1L,19
+2025-09-10,Leche 1L,29
+2025-09-11,Leche 1L,29
+2025-09-12,Leche 1L,24
+2025-09-13,Leche 1L,35
+2025-09-14,Leche 1L,24
+2025-09-15,Leche 1L,31
+2025-09-16,Leche 1L,22
+2025-09-17,Leche 1L,26
+2025-09-18,Leche 1L,17
+2025-09-19,Leche 1L,28
+2025-09-20,Leche 1L,43
+2025-09-21,Leche 1L,20
+2025-09-22,Leche 1L,32
+2025-09-23,Leche 1L,27
+2025-09-24,Leche 1L,35
+2025-09-25,Leche 1L,28
+2025-09-26,Leche 1L,32
+2025-09-27,Leche 1L,29
+2025-09-28,Leche 1L,13
+2025-09-29,Leche 1L,35
+2025-09-30,Leche 1L,19
+2025-10-01,Leche 1L,27
+2025-10-02,Leche 1L,31
+2025-10-03,Leche 1L,37
+2025-10-04,Leche 1L,47
+2025-10-05,Leche 1L,24
+2025-10-06,Leche 1L,26
+2025-10-07,Leche 1L,35
+2025-10-08,Leche 1L,25
+2025-10-09,Leche 1L,29
+2025-10-10,Leche 1L,42
+2025-10-11,Leche 1L,46
+2025-10-12,Leche 1L,24
+2025-10-13,Leche 1L,25
+2025-10-14,Leche 1L,30
+2025-10-15,Leche 1L,39
+2025-10-16,Leche 1L,22
+2025-10-17,Leche 1L,24
+2025-10-18,Leche 1L,31
+2025-10-19,Leche 1L,22
+2025-10-20,Leche 1L,17
+2025-10-21,Leche 1L,16
+2025-10-22,Leche 1L,36
+2025-10-23,Leche 1L,25
+2025-10-24,Leche 1L,33
+2025-10-25,Leche 1L,24
+2025-10-26,Leche 1L,19
+2025-10-27,Leche 1L,18
+2025-10-28,Leche 1L,22
+2025-10-29,Leche 1L,26
+2025-10-30,Leche 1L,22
+2025-10-31,Leche 1L,33
+2025-11-01,Leche 1L,32
+2025-11-02,Leche 1L,36
+2025-11-03,Leche 1L,23
+2025-11-04,Leche 1L,28
+2025-11-05,Leche 1L,30
+2025-11-06,Leche 1L,26
+2025-11-07,Leche 1L,40
+2025-11-08,Leche 1L,49
+2025-11-09,Leche 1L,21
+2025-11-10,Leche 1L,27
+2025-11-11,Leche 1L,20
+2025-11-12,Leche 1L,27
+2025-11-13,Leche 1L,32
+2025-11-14,Leche 1L,28
+2025-11-15,Leche 1L,35
+2025-11-16,Leche 1L,25
+2025-11-17,Leche 1L,19
+2025-11-18,Leche 1L,32
+2025-11-19,Leche 1L,30
+2025-11-20,Leche 1L,28
+2025-11-21,Leche 1L,40
+2025-11-22,Leche 1L,31
+2025-11-23,Leche 1L,21
+2025-11-24,Leche 1L,17
+2025-11-25,Leche 1L,25
+2025-11-26,Leche 1L,19
+2025-11-27,Leche 1L,30
+2025-11-28,Leche 1L,30
+2025-11-29,Leche 1L,33
+2025-11-30,Leche 1L,19
+2025-12-01,Leche 1L,30
+2025-12-02,Leche 1L,29
+2025-12-03,Leche 1L,31
+2025-12-04,Leche 1L,34
+2025-12-05,Leche 1L,40
+2025-12-06,Leche 1L,27
+2025-12-07,Leche 1L,32
+2025-12-08,Leche 1L,25
+2025-12-09,Leche 1L,28
+2025-12-10,Leche 1L,22
+2025-12-11,Leche 1L,25
+2025-12-12,Leche 1L,32
+2025-12-13,Leche 1L,36
+2025-12-14,Leche 1L,25
+2025-12-15,Leche 1L,20
+2025-12-16,Leche 1L,35
+2025-12-17,Leche 1L,24
+2025-12-18,Leche 1L,28
+2025-12-19,Leche 1L,32
+2025-12-20,Leche 1L,39
+2025-12-21,Leche 1L,28
+2025-12-22,Leche 1L,43
+2025-12-23,Leche 1L,24
+2025-12-24,Leche 1L,39
+2025-12-25,Leche 1L,36
+2025-12-26,Leche 1L,39
+2025-12-27,Leche 1L,37
+2025-12-28,Leche 1L,32
+2025-12-29,Leche 1L,21
+2025-12-30,Leche 1L,25
+2025-12-31,Leche 1L,25
+2024-01-01,Gaseosa 2.25L,36
+2024-01-02,Gaseosa 2.25L,26
+2024-01-03,Gaseosa 2.25L,14
+2024-01-04,Gaseosa 2.25L,37
+2024-01-05,Gaseosa 2.25L,33
+2024-01-06,Gaseosa 2.25L,34
+2024-01-07,Gaseosa 2.25L,29
+2024-01-08,Gaseosa 2.25L,21
+2024-01-09,Gaseosa 2.25L,30
+2024-01-10,Gaseosa 2.25L,23
+2024-01-11,Gaseosa 2.25L,27
+2024-01-12,Gaseosa 2.25L,32
+2024-01-13,Gaseosa 2.25L,25
+2024-01-14,Gaseosa 2.25L,31
+2024-01-15,Gaseosa 2.25L,32
+2024-01-16,Gaseosa 2.25L,22
+2024-01-17,Gaseosa 2.25L,23
+2024-01-18,Gaseosa 2.25L,14
+2024-01-19,Gaseosa 2.25L,27
+2024-01-20,Gaseosa 2.25L,33
+2024-01-21,Gaseosa 2.25L,12
+2024-01-22,Gaseosa 2.25L,23
+2024-01-23,Gaseosa 2.25L,26
+2024-01-24,Gaseosa 2.25L,40
+2024-01-25,Gaseosa 2.25L,31
+2024-01-26,Gaseosa 2.25L,29
+2024-01-27,Gaseosa 2.25L,36
+2024-01-28,Gaseosa 2.25L,18
+2024-01-29,Gaseosa 2.25L,18
+2024-01-30,Gaseosa 2.25L,19
+2024-01-31,Gaseosa 2.25L,27
+2024-02-01,Gaseosa 2.25L,24
+2024-02-02,Gaseosa 2.25L,38
+2024-02-03,Gaseosa 2.25L,34
+2024-02-04,Gaseosa 2.25L,24
+2024-02-05,Gaseosa 2.25L,28
+2024-02-06,Gaseosa 2.25L,17
+2024-02-07,Gaseosa 2.25L,30
+2024-02-08,Gaseosa 2.25L,22
+2024-02-09,Gaseosa 2.25L,28
+2024-02-10,Gaseosa 2.25L,27
+2024-02-11,Gaseosa 2.25L,21
+2024-02-12,Gaseosa 2.25L,20
+2024-02-13,Gaseosa 2.25L,42
+2024-02-14,Gaseosa 2.25L,27
+2024-02-15,Gaseosa 2.25L,28
+2024-02-16,Gaseosa 2.25L,29
+2024-02-17,Gaseosa 2.25L,35
+2024-02-18,Gaseosa 2.25L,18
+2024-02-19,Gaseosa 2.25L,18
+2024-02-20,Gaseosa 2.25L,30
+2024-02-21,Gaseosa 2.25L,26
+2024-02-22,Gaseosa 2.25L,25
+2024-02-23,Gaseosa 2.25L,23
+2024-02-24,Gaseosa 2.25L,45
+2024-02-25,Gaseosa 2.25L,20
+2024-02-26,Gaseosa 2.25L,20
+2024-02-27,Gaseosa 2.25L,22
+2024-02-28,Gaseosa 2.25L,23
+2024-02-29,Gaseosa 2.25L,24
+2024-03-01,Gaseosa 2.25L,34
+2024-03-02,Gaseosa 2.25L,25
+2024-03-03,Gaseosa 2.25L,29
+2024-03-04,Gaseosa 2.25L,27
+2024-03-05,Gaseosa 2.25L,29
+2024-03-06,Gaseosa 2.25L,23
+2024-03-07,Gaseosa 2.25L,15
+2024-03-08,Gaseosa 2.25L,22
+2024-03-09,Gaseosa 2.25L,43
+2024-03-10,Gaseosa 2.25L,10
+2024-03-11,Gaseosa 2.25L,20
+2024-03-12,Gaseosa 2.25L,29
+2024-03-13,Gaseosa 2.25L,24
+2024-03-14,Gaseosa 2.25L,20
+2024-03-15,Gaseosa 2.25L,17
+2024-03-16,Gaseosa 2.25L,25
+2024-03-17,Gaseosa 2.25L,18
+2024-03-18,Gaseosa 2.25L,17
+2024-03-19,Gaseosa 2.25L,14
+2024-03-20,Gaseosa 2.25L,23
+2024-03-21,Gaseosa 2.25L,22
+2024-03-22,Gaseosa 2.25L,22
+2024-03-23,Gaseosa 2.25L,36
+2024-03-24,Gaseosa 2.25L,20
+2024-03-25,Gaseosa 2.25L,14
+2024-03-26,Gaseosa 2.25L,19
+2024-03-27,Gaseosa 2.25L,30
+2024-03-28,Gaseosa 2.25L,18
+2024-03-29,Gaseosa 2.25L,24
+2024-03-30,Gaseosa 2.25L,23
+2024-03-31,Gaseosa 2.25L,13
+2024-04-01,Gaseosa 2.25L,19
+2024-04-02,Gaseosa 2.25L,28
+2024-04-03,Gaseosa 2.25L,26
+2024-04-04,Gaseosa 2.25L,22
+2024-04-05,Gaseosa 2.25L,30
+2024-04-06,Gaseosa 2.25L,32
+2024-04-07,Gaseosa 2.25L,14
+2024-04-08,Gaseosa 2.25L,19
+2024-04-09,Gaseosa 2.25L,26
+2024-04-10,Gaseosa 2.25L,18
+2024-04-11,Gaseosa 2.25L,13
+2024-04-12,Gaseosa 2.25L,22
+2024-04-13,Gaseosa 2.25L,22
+2024-04-14,Gaseosa 2.25L,18
+2024-04-15,Gaseosa 2.25L,15
+2024-04-16,Gaseosa 2.25L,11
+2024-04-17,Gaseosa 2.25L,25
+2024-04-18,Gaseosa 2.25L,14
+2024-04-19,Gaseosa 2.25L,27
+2024-04-20,Gaseosa 2.25L,26
+2024-04-21,Gaseosa 2.25L,17
+2024-04-22,Gaseosa 2.25L,14
+2024-04-23,Gaseosa 2.25L,6
+2024-04-24,Gaseosa 2.25L,11
+2024-04-25,Gaseosa 2.25L,15
+2024-04-26,Gaseosa 2.25L,10
+2024-04-27,Gaseosa 2.25L,25
+2024-04-28,Gaseosa 2.25L,7
+2024-04-29,Gaseosa 2.25L,10
+2024-04-30,Gaseosa 2.25L,26
+2024-05-01,Gaseosa 2.25L,22
+2024-05-02,Gaseosa 2.25L,19
+2024-05-03,Gaseosa 2.25L,23
+2024-05-04,Gaseosa 2.25L,33
+2024-05-05,Gaseosa 2.25L,14
+2024-05-06,Gaseosa 2.25L,14
+2024-05-07,Gaseosa 2.25L,15
+2024-05-08,Gaseosa 2.25L,12
+2024-05-09,Gaseosa 2.25L,8
+2024-05-10,Gaseosa 2.25L,16
+2024-05-11,Gaseosa 2.25L,20
+2024-05-12,Gaseosa 2.25L,13
+2024-05-13,Gaseosa 2.25L,5
+2024-05-14,Gaseosa 2.25L,15
+2024-05-15,Gaseosa 2.25L,17
+2024-05-16,Gaseosa 2.25L,19
+2024-05-17,Gaseosa 2.25L,16
+2024-05-18,Gaseosa 2.25L,17
+2024-05-19,Gaseosa 2.25L,7
+2024-05-20,Gaseosa 2.25L,13
+2024-05-21,Gaseosa 2.25L,11
+2024-05-22,Gaseosa 2.25L,14
+2024-05-23,Gaseosa 2.25L,15
+2024-05-24,Gaseosa 2.25L,13
+2024-05-25,Gaseosa 2.25L,18
+2024-05-26,Gaseosa 2.25L,14
+2024-05-27,Gaseosa 2.25L,11
+2024-05-28,Gaseosa 2.25L,13
+2024-05-29,Gaseosa 2.25L,11
+2024-05-30,Gaseosa 2.25L,13
+2024-05-31,Gaseosa 2.25L,14
+2024-06-01,Gaseosa 2.25L,21
+2024-06-02,Gaseosa 2.25L,14
+2024-06-03,Gaseosa 2.25L,12
+2024-06-04,Gaseosa 2.25L,15
+2024-06-05,Gaseosa 2.25L,14
+2024-06-06,Gaseosa 2.25L,13
+2024-06-07,Gaseosa 2.25L,10
+2024-06-08,Gaseosa 2.25L,21
+2024-06-09,Gaseosa 2.25L,6
+2024-06-10,Gaseosa 2.25L,10
+2024-06-11,Gaseosa 2.25L,14
+2024-06-12,Gaseosa 2.25L,9
+2024-06-13,Gaseosa 2.25L,10
+2024-06-14,Gaseosa 2.25L,14
+2024-06-15,Gaseosa 2.25L,16
+2024-06-16,Gaseosa 2.25L,11
+2024-06-17,Gaseosa 2.25L,7
+2024-06-18,Gaseosa 2.25L,17
+2024-06-19,Gaseosa 2.25L,21
+2024-06-20,Gaseosa 2.25L,15
+2024-06-21,Gaseosa 2.25L,9
+2024-06-22,Gaseosa 2.25L,21
+2024-06-23,Gaseosa 2.25L,9
+2024-06-24,Gaseosa 2.25L,9
+2024-06-25,Gaseosa 2.25L,13
+2024-06-26,Gaseosa 2.25L,12
+2024-06-27,Gaseosa 2.25L,15
+2024-06-28,Gaseosa 2.25L,6
+2024-06-29,Gaseosa 2.25L,7
+2024-06-30,Gaseosa 2.25L,11
+2024-07-01,Gaseosa 2.25L,11
+2024-07-02,Gaseosa 2.25L,16
+2024-07-03,Gaseosa 2.25L,8
+2024-07-04,Gaseosa 2.25L,16
+2024-07-05,Gaseosa 2.25L,7
+2024-07-06,Gaseosa 2.25L,15
+2024-07-07,Gaseosa 2.25L,11
+2024-07-08,Gaseosa 2.25L,11
+2024-07-09,Gaseosa 2.25L,14
+2024-07-10,Gaseosa 2.25L,8
+2024-07-11,Gaseosa 2.25L,13
+2024-07-12,Gaseosa 2.25L,13
+2024-07-13,Gaseosa 2.25L,8
+2024-07-14,Gaseosa 2.25L,7
+2024-07-15,Gaseosa 2.25L,7
+2024-07-16,Gaseosa 2.25L,4
+2024-07-17,Gaseosa 2.25L,13
+2024-07-18,Gaseosa 2.25L,9
+2024-07-19,Gaseosa 2.25L,12
+2024-07-20,Gaseosa 2.25L,9
+2024-07-21,Gaseosa 2.25L,11
+2024-07-22,Gaseosa 2.25L,4
+2024-07-23,Gaseosa 2.25L,13
+2024-07-24,Gaseosa 2.25L,9
+2024-07-25,Gaseosa 2.25L,13
+2024-07-26,Gaseosa 2.25L,17
+2024-07-27,Gaseosa 2.25L,11
+2024-07-28,Gaseosa 2.25L,13
+2024-07-29,Gaseosa 2.25L,8
+2024-07-30,Gaseosa 2.25L,4
+2024-07-31,Gaseosa 2.25L,8
+2024-08-01,Gaseosa 2.25L,9
+2024-08-02,Gaseosa 2.25L,11
+2024-08-03,Gaseosa 2.25L,11
+2024-08-04,Gaseosa 2.25L,18
+2024-08-05,Gaseosa 2.25L,12
+2024-08-06,Gaseosa 2.25L,10
+2024-08-07,Gaseosa 2.25L,13
+2024-08-08,Gaseosa 2.25L,10
+2024-08-09,Gaseosa 2.25L,10
+2024-08-10,Gaseosa 2.25L,19
+2024-08-11,Gaseosa 2.25L,9
+2024-08-12,Gaseosa 2.25L,16
+2024-08-13,Gaseosa 2.25L,11
+2024-08-14,Gaseosa 2.25L,13
+2024-08-15,Gaseosa 2.25L,5
+2024-08-16,Gaseosa 2.25L,19
+2024-08-17,Gaseosa 2.25L,19
+2024-08-18,Gaseosa 2.25L,10
+2024-08-19,Gaseosa 2.25L,6
+2024-08-20,Gaseosa 2.25L,12
+2024-08-21,Gaseosa 2.25L,15
+2024-08-22,Gaseosa 2.25L,12
+2024-08-23,Gaseosa 2.25L,12
+2024-08-24,Gaseosa 2.25L,17
+2024-08-25,Gaseosa 2.25L,5
+2024-08-26,Gaseosa 2.25L,3
+2024-08-27,Gaseosa 2.25L,5
+2024-08-28,Gaseosa 2.25L,12
+2024-08-29,Gaseosa 2.25L,14
+2024-08-30,Gaseosa 2.25L,17
+2024-08-31,Gaseosa 2.25L,7
+2024-09-01,Gaseosa 2.25L,16
+2024-09-02,Gaseosa 2.25L,11
+2024-09-03,Gaseosa 2.25L,10
+2024-09-04,Gaseosa 2.25L,21
+2024-09-05,Gaseosa 2.25L,13
+2024-09-06,Gaseosa 2.25L,16
+2024-09-07,Gaseosa 2.25L,16
+2024-09-08,Gaseosa 2.25L,8
+2024-09-09,Gaseosa 2.25L,11
+2024-09-10,Gaseosa 2.25L,22
+2024-09-11,Gaseosa 2.25L,9
+2024-09-12,Gaseosa 2.25L,16
+2024-09-13,Gaseosa 2.25L,18
+2024-09-14,Gaseosa 2.25L,16
+2024-09-15,Gaseosa 2.25L,13
+2024-09-16,Gaseosa 2.25L,9
+2024-09-17,Gaseosa 2.25L,8
+2024-09-18,Gaseosa 2.25L,12
+2024-09-19,Gaseosa 2.25L,17
+2024-09-20,Gaseosa 2.25L,18
+2024-09-21,Gaseosa 2.25L,29
+2024-09-22,Gaseosa 2.25L,11
+2024-09-23,Gaseosa 2.25L,14
+2024-09-24,Gaseosa 2.25L,22
+2024-09-25,Gaseosa 2.25L,17
+2024-09-26,Gaseosa 2.25L,12
+2024-09-27,Gaseosa 2.25L,14
+2024-09-28,Gaseosa 2.25L,25
+2024-09-29,Gaseosa 2.25L,10
+2024-09-30,Gaseosa 2.25L,9
+2024-10-01,Gaseosa 2.25L,14
+2024-10-02,Gaseosa 2.25L,26
+2024-10-03,Gaseosa 2.25L,31
+2024-10-04,Gaseosa 2.25L,25
+2024-10-05,Gaseosa 2.25L,36
+2024-10-06,Gaseosa 2.25L,18
+2024-10-07,Gaseosa 2.25L,20
+2024-10-08,Gaseosa 2.25L,23
+2024-10-09,Gaseosa 2.25L,11
+2024-10-10,Gaseosa 2.25L,20
+2024-10-11,Gaseosa 2.25L,25
+2024-10-12,Gaseosa 2.25L,28
+2024-10-13,Gaseosa 2.25L,18
+2024-10-14,Gaseosa 2.25L,12
+2024-10-15,Gaseosa 2.25L,12
+2024-10-16,Gaseosa 2.25L,18
+2024-10-17,Gaseosa 2.25L,22
+2024-10-18,Gaseosa 2.25L,22
+2024-10-19,Gaseosa 2.25L,11
+2024-10-20,Gaseosa 2.25L,14
+2024-10-21,Gaseosa 2.25L,19
+2024-10-22,Gaseosa 2.25L,14
+2024-10-23,Gaseosa 2.25L,17
+2024-10-24,Gaseosa 2.25L,15
+2024-10-25,Gaseosa 2.25L,16
+2024-10-26,Gaseosa 2.25L,21
+2024-10-27,Gaseosa 2.25L,9
+2024-10-28,Gaseosa 2.25L,19
+2024-10-29,Gaseosa 2.25L,20
+2024-10-30,Gaseosa 2.25L,18
+2024-10-31,Gaseosa 2.25L,12
+2024-11-01,Gaseosa 2.25L,24
+2024-11-02,Gaseosa 2.25L,33
+2024-11-03,Gaseosa 2.25L,34
+2024-11-04,Gaseosa 2.25L,23
+2024-11-05,Gaseosa 2.25L,23
+2024-11-06,Gaseosa 2.25L,18
+2024-11-07,Gaseosa 2.25L,14
+2024-11-08,Gaseosa 2.25L,31
+2024-11-09,Gaseosa 2.25L,20
+2024-11-10,Gaseosa 2.25L,20
+2024-11-11,Gaseosa 2.25L,23
+2024-11-12,Gaseosa 2.25L,19
+2024-11-13,Gaseosa 2.25L,22
+2024-11-14,Gaseosa 2.25L,17
+2024-11-15,Gaseosa 2.25L,27
+2024-11-16,Gaseosa 2.25L,20
+2024-11-17,Gaseosa 2.25L,18
+2024-11-18,Gaseosa 2.25L,23
+2024-11-19,Gaseosa 2.25L,19
+2024-11-20,Gaseosa 2.25L,16
+2024-11-21,Gaseosa 2.25L,24
+2024-11-22,Gaseosa 2.25L,22
+2024-11-23,Gaseosa 2.25L,34
+2024-11-24,Gaseosa 2.25L,22
+2024-11-25,Gaseosa 2.25L,16
+2024-11-26,Gaseosa 2.25L,16
+2024-11-27,Gaseosa 2.25L,26
+2024-11-28,Gaseosa 2.25L,27
+2024-11-29,Gaseosa 2.25L,30
+2024-11-30,Gaseosa 2.25L,29
+2024-12-01,Gaseosa 2.25L,22
+2024-12-02,Gaseosa 2.25L,26
+2024-12-03,Gaseosa 2.25L,24
+2024-12-04,Gaseosa 2.25L,32
+2024-12-05,Gaseosa 2.25L,27
+2024-12-06,Gaseosa 2.25L,21
+2024-12-07,Gaseosa 2.25L,46
+2024-12-08,Gaseosa 2.25L,26
+2024-12-09,Gaseosa 2.25L,14
+2024-12-10,Gaseosa 2.25L,31
+2024-12-11,Gaseosa 2.25L,40
+2024-12-12,Gaseosa 2.25L,18
+2024-12-13,Gaseosa 2.25L,39
+2024-12-14,Gaseosa 2.25L,40
+2024-12-15,Gaseosa 2.25L,26
+2024-12-16,Gaseosa 2.25L,17
+2024-12-17,Gaseosa 2.25L,24
+2024-12-18,Gaseosa 2.25L,25
+2024-12-19,Gaseosa 2.25L,42
+2024-12-20,Gaseosa 2.25L,41
+2024-12-21,Gaseosa 2.25L,47
+2024-12-22,Gaseosa 2.25L,22
+2024-12-23,Gaseosa 2.25L,16
+2024-12-24,Gaseosa 2.25L,42
+2024-12-25,Gaseosa 2.25L,38
+2024-12-26,Gaseosa 2.25L,46
+2024-12-27,Gaseosa 2.25L,36
+2024-12-28,Gaseosa 2.25L,34
+2024-12-29,Gaseosa 2.25L,21
+2024-12-30,Gaseosa 2.25L,21
+2024-12-31,Gaseosa 2.25L,42
+2025-01-01,Gaseosa 2.25L,41
+2025-01-02,Gaseosa 2.25L,35
+2025-01-03,Gaseosa 2.25L,31
+2025-01-04,Gaseosa 2.25L,37
+2025-01-05,Gaseosa 2.25L,18
+2025-01-06,Gaseosa 2.25L,20
+2025-01-07,Gaseosa 2.25L,40
+2025-01-08,Gaseosa 2.25L,27
+2025-01-09,Gaseosa 2.25L,20
+2025-01-10,Gaseosa 2.25L,38
+2025-01-11,Gaseosa 2.25L,28
+2025-01-12,Gaseosa 2.25L,24
+2025-01-13,Gaseosa 2.25L,12
+2025-01-14,Gaseosa 2.25L,33
+2025-01-15,Gaseosa 2.25L,21
+2025-01-16,Gaseosa 2.25L,34
+2025-01-17,Gaseosa 2.25L,21
+2025-01-18,Gaseosa 2.25L,39
+2025-01-19,Gaseosa 2.25L,27
+2025-01-20,Gaseosa 2.25L,23
+2025-01-21,Gaseosa 2.25L,26
+2025-01-22,Gaseosa 2.25L,31
+2025-01-23,Gaseosa 2.25L,33
+2025-01-24,Gaseosa 2.25L,34
+2025-01-25,Gaseosa 2.25L,37
+2025-01-26,Gaseosa 2.25L,16
+2025-01-27,Gaseosa 2.25L,17
+2025-01-28,Gaseosa 2.25L,21
+2025-01-29,Gaseosa 2.25L,29
+2025-01-30,Gaseosa 2.25L,28
+2025-01-31,Gaseosa 2.25L,28
+2025-02-01,Gaseosa 2.25L,44
+2025-02-02,Gaseosa 2.25L,13
+2025-02-03,Gaseosa 2.25L,19
+2025-02-04,Gaseosa 2.25L,28
+2025-02-05,Gaseosa 2.25L,21
+2025-02-06,Gaseosa 2.25L,24
+2025-02-07,Gaseosa 2.25L,41
+2025-02-08,Gaseosa 2.25L,37
+2025-02-09,Gaseosa 2.25L,26
+2025-02-10,Gaseosa 2.25L,24
+2025-02-11,Gaseosa 2.25L,24
+2025-02-12,Gaseosa 2.25L,28
+2025-02-13,Gaseosa 2.25L,23
+2025-02-14,Gaseosa 2.25L,25
+2025-02-15,Gaseosa 2.25L,30
+2025-02-16,Gaseosa 2.25L,22
+2025-02-17,Gaseosa 2.25L,24
+2025-02-18,Gaseosa 2.25L,28
+2025-02-19,Gaseosa 2.25L,27
+2025-02-20,Gaseosa 2.25L,30
+2025-02-21,Gaseosa 2.25L,36
+2025-02-22,Gaseosa 2.25L,24
+2025-02-23,Gaseosa 2.25L,16
+2025-02-24,Gaseosa 2.25L,26
+2025-02-25,Gaseosa 2.25L,22
+2025-02-26,Gaseosa 2.25L,16
+2025-02-27,Gaseosa 2.25L,18
+2025-02-28,Gaseosa 2.25L,24
+2025-03-01,Gaseosa 2.25L,35
+2025-03-02,Gaseosa 2.25L,28
+2025-03-03,Gaseosa 2.25L,25
+2025-03-04,Gaseosa 2.25L,36
+2025-03-05,Gaseosa 2.25L,27
+2025-03-06,Gaseosa 2.25L,21
+2025-03-07,Gaseosa 2.25L,25
+2025-03-08,Gaseosa 2.25L,39
+2025-03-09,Gaseosa 2.25L,28
+2025-03-10,Gaseosa 2.25L,17
+2025-03-11,Gaseosa 2.25L,25
+2025-03-12,Gaseosa 2.25L,20
+2025-03-13,Gaseosa 2.25L,21
+2025-03-14,Gaseosa 2.25L,32
+2025-03-15,Gaseosa 2.25L,28
+2025-03-16,Gaseosa 2.25L,20
+2025-03-17,Gaseosa 2.25L,29
+2025-03-18,Gaseosa 2.25L,35
+2025-03-19,Gaseosa 2.25L,30
+2025-03-20,Gaseosa 2.25L,17
+2025-03-21,Gaseosa 2.25L,24
+2025-03-22,Gaseosa 2.25L,30
+2025-03-23,Gaseosa 2.25L,21
+2025-03-24,Gaseosa 2.25L,25
+2025-03-25,Gaseosa 2.25L,20
+2025-03-26,Gaseosa 2.25L,20
+2025-03-27,Gaseosa 2.25L,12
+2025-03-28,Gaseosa 2.25L,16
+2025-03-29,Gaseosa 2.25L,25
+2025-03-30,Gaseosa 2.25L,19
+2025-03-31,Gaseosa 2.25L,15
+2025-04-01,Gaseosa 2.25L,31
+2025-04-02,Gaseosa 2.25L,32
+2025-04-03,Gaseosa 2.25L,21
+2025-04-04,Gaseosa 2.25L,30
+2025-04-05,Gaseosa 2.25L,32
+2025-04-06,Gaseosa 2.25L,24
+2025-04-07,Gaseosa 2.25L,25
+2025-04-08,Gaseosa 2.25L,22
+2025-04-09,Gaseosa 2.25L,33
+2025-04-10,Gaseosa 2.25L,28
+2025-04-11,Gaseosa 2.25L,28
+2025-04-12,Gaseosa 2.25L,26
+2025-04-13,Gaseosa 2.25L,22
+2025-04-14,Gaseosa 2.25L,16
+2025-04-15,Gaseosa 2.25L,21
+2025-04-16,Gaseosa 2.25L,24
+2025-04-17,Gaseosa 2.25L,21
+2025-04-18,Gaseosa 2.25L,25
+2025-04-19,Gaseosa 2.25L,26
+2025-04-20,Gaseosa 2.25L,18
+2025-04-21,Gaseosa 2.25L,12
+2025-04-22,Gaseosa 2.25L,16
+2025-04-23,Gaseosa 2.25L,14
+2025-04-24,Gaseosa 2.25L,21
+2025-04-25,Gaseosa 2.25L,15
+2025-04-26,Gaseosa 2.25L,26
+2025-04-27,Gaseosa 2.25L,12
+2025-04-28,Gaseosa 2.25L,15
+2025-04-29,Gaseosa 2.25L,12
+2025-04-30,Gaseosa 2.25L,28
+2025-05-01,Gaseosa 2.25L,28
+2025-05-02,Gaseosa 2.25L,22
+2025-05-03,Gaseosa 2.25L,26
+2025-05-04,Gaseosa 2.25L,10
+2025-05-05,Gaseosa 2.25L,16
+2025-05-06,Gaseosa 2.25L,20
+2025-05-07,Gaseosa 2.25L,13
+2025-05-08,Gaseosa 2.25L,19
+2025-05-09,Gaseosa 2.25L,11
+2025-05-10,Gaseosa 2.25L,24
+2025-05-11,Gaseosa 2.25L,8
+2025-05-12,Gaseosa 2.25L,11
+2025-05-13,Gaseosa 2.25L,15
+2025-05-14,Gaseosa 2.25L,17
+2025-05-15,Gaseosa 2.25L,16
+2025-05-16,Gaseosa 2.25L,20
+2025-05-17,Gaseosa 2.25L,19
+2025-05-18,Gaseosa 2.25L,10
+2025-05-19,Gaseosa 2.25L,15
+2025-05-20,Gaseosa 2.25L,8
+2025-05-21,Gaseosa 2.25L,11
+2025-05-22,Gaseosa 2.25L,20
+2025-05-23,Gaseosa 2.25L,10
+2025-05-24,Gaseosa 2.25L,28
+2025-05-25,Gaseosa 2.25L,10
+2025-05-26,Gaseosa 2.25L,12
+2025-05-27,Gaseosa 2.25L,13
+2025-05-28,Gaseosa 2.25L,15
+2025-05-29,Gaseosa 2.25L,8
+2025-05-30,Gaseosa 2.25L,11
+2025-05-31,Gaseosa 2.25L,14
+2025-06-01,Gaseosa 2.25L,15
+2025-06-02,Gaseosa 2.25L,5
+2025-06-03,Gaseosa 2.25L,13
+2025-06-04,Gaseosa 2.25L,13
+2025-06-05,Gaseosa 2.25L,16
+2025-06-06,Gaseosa 2.25L,18
+2025-06-07,Gaseosa 2.25L,18
+2025-06-08,Gaseosa 2.25L,9
+2025-06-09,Gaseosa 2.25L,12
+2025-06-10,Gaseosa 2.25L,13
+2025-06-11,Gaseosa 2.25L,5
+2025-06-12,Gaseosa 2.25L,15
+2025-06-13,Gaseosa 2.25L,18
+2025-06-14,Gaseosa 2.25L,15
+2025-06-15,Gaseosa 2.25L,7
+2025-06-16,Gaseosa 2.25L,10
+2025-06-17,Gaseosa 2.25L,9
+2025-06-18,Gaseosa 2.25L,10
+2025-06-19,Gaseosa 2.25L,20
+2025-06-20,Gaseosa 2.25L,20
+2025-06-21,Gaseosa 2.25L,20
+2025-06-22,Gaseosa 2.25L,12
+2025-06-23,Gaseosa 2.25L,9
+2025-06-24,Gaseosa 2.25L,15
+2025-06-25,Gaseosa 2.25L,13
+2025-06-26,Gaseosa 2.25L,8
+2025-06-27,Gaseosa 2.25L,13
+2025-06-28,Gaseosa 2.25L,14
+2025-06-29,Gaseosa 2.25L,12
+2025-06-30,Gaseosa 2.25L,9
+2025-07-01,Gaseosa 2.25L,11
+2025-07-02,Gaseosa 2.25L,18
+2025-07-03,Gaseosa 2.25L,15
+2025-07-04,Gaseosa 2.25L,10
+2025-07-05,Gaseosa 2.25L,18
+2025-07-06,Gaseosa 2.25L,10
+2025-07-07,Gaseosa 2.25L,9
+2025-07-08,Gaseosa 2.25L,18
+2025-07-09,Gaseosa 2.25L,14
+2025-07-10,Gaseosa 2.25L,12
+2025-07-11,Gaseosa 2.25L,12
+2025-07-12,Gaseosa 2.25L,11
+2025-07-13,Gaseosa 2.25L,10
+2025-07-14,Gaseosa 2.25L,7
+2025-07-15,Gaseosa 2.25L,8
+2025-07-16,Gaseosa 2.25L,5
+2025-07-17,Gaseosa 2.25L,11
+2025-07-18,Gaseosa 2.25L,15
+2025-07-19,Gaseosa 2.25L,21
+2025-07-20,Gaseosa 2.25L,8
+2025-07-21,Gaseosa 2.25L,12
+2025-07-22,Gaseosa 2.25L,6
+2025-07-23,Gaseosa 2.25L,8
+2025-07-24,Gaseosa 2.25L,11
+2025-07-25,Gaseosa 2.25L,15
+2025-07-26,Gaseosa 2.25L,12
+2025-07-27,Gaseosa 2.25L,11
+2025-07-28,Gaseosa 2.25L,9
+2025-07-29,Gaseosa 2.25L,15
+2025-07-30,Gaseosa 2.25L,9
+2025-07-31,Gaseosa 2.25L,9
+2025-08-01,Gaseosa 2.25L,14
+2025-08-02,Gaseosa 2.25L,15
+2025-08-03,Gaseosa 2.25L,10
+2025-08-04,Gaseosa 2.25L,11
+2025-08-05,Gaseosa 2.25L,13
+2025-08-06,Gaseosa 2.25L,6
+2025-08-07,Gaseosa 2.25L,16
+2025-08-08,Gaseosa 2.25L,25
+2025-08-09,Gaseosa 2.25L,15
+2025-08-10,Gaseosa 2.25L,6
+2025-08-11,Gaseosa 2.25L,11
+2025-08-12,Gaseosa 2.25L,8
+2025-08-13,Gaseosa 2.25L,10
+2025-08-14,Gaseosa 2.25L,10
+2025-08-15,Gaseosa 2.25L,7
+2025-08-16,Gaseosa 2.25L,18
+2025-08-17,Gaseosa 2.25L,9
+2025-08-18,Gaseosa 2.25L,13
+2025-08-19,Gaseosa 2.25L,14
+2025-08-20,Gaseosa 2.25L,8
+2025-08-21,Gaseosa 2.25L,9
+2025-08-22,Gaseosa 2.25L,12
+2025-08-23,Gaseosa 2.25L,18
+2025-08-24,Gaseosa 2.25L,9
+2025-08-25,Gaseosa 2.25L,11
+2025-08-26,Gaseosa 2.25L,16
+2025-08-27,Gaseosa 2.25L,12
+2025-08-28,Gaseosa 2.25L,14
+2025-08-29,Gaseosa 2.25L,12
+2025-08-30,Gaseosa 2.25L,14
+2025-08-31,Gaseosa 2.25L,11
+2025-09-01,Gaseosa 2.25L,10
+2025-09-02,Gaseosa 2.25L,18
+2025-09-03,Gaseosa 2.25L,12
+2025-09-04,Gaseosa 2.25L,13
+2025-09-05,Gaseosa 2.25L,24
+2025-09-06,Gaseosa 2.25L,19
+2025-09-07,Gaseosa 2.25L,10
+2025-09-08,Gaseosa 2.25L,11
+2025-09-09,Gaseosa 2.25L,19
+2025-09-10,Gaseosa 2.25L,11
+2025-09-11,Gaseosa 2.25L,10
+2025-09-12,Gaseosa 2.25L,12
+2025-09-13,Gaseosa 2.25L,15
+2025-09-14,Gaseosa 2.25L,12
+2025-09-15,Gaseosa 2.25L,15
+2025-09-16,Gaseosa 2.25L,16
+2025-09-17,Gaseosa 2.25L,14
+2025-09-18,Gaseosa 2.25L,21
+2025-09-19,Gaseosa 2.25L,18
+2025-09-20,Gaseosa 2.25L,27
+2025-09-21,Gaseosa 2.25L,11
+2025-09-22,Gaseosa 2.25L,17
+2025-09-23,Gaseosa 2.25L,11
+2025-09-24,Gaseosa 2.25L,18
+2025-09-25,Gaseosa 2.25L,14
+2025-09-26,Gaseosa 2.25L,19
+2025-09-27,Gaseosa 2.25L,18
+2025-09-28,Gaseosa 2.25L,12
+2025-09-29,Gaseosa 2.25L,12
+2025-09-30,Gaseosa 2.25L,14
+2025-10-01,Gaseosa 2.25L,18
+2025-10-02,Gaseosa 2.25L,32
+2025-10-03,Gaseosa 2.25L,18
+2025-10-04,Gaseosa 2.25L,30
+2025-10-05,Gaseosa 2.25L,16
+2025-10-06,Gaseosa 2.25L,14
+2025-10-07,Gaseosa 2.25L,22
+2025-10-08,Gaseosa 2.25L,19
+2025-10-09,Gaseosa 2.25L,20
+2025-10-10,Gaseosa 2.25L,20
+2025-10-11,Gaseosa 2.25L,21
+2025-10-12,Gaseosa 2.25L,10
+2025-10-13,Gaseosa 2.25L,20
+2025-10-14,Gaseosa 2.25L,14
+2025-10-15,Gaseosa 2.25L,19
+2025-10-16,Gaseosa 2.25L,18
+2025-10-17,Gaseosa 2.25L,19
+2025-10-18,Gaseosa 2.25L,29
+2025-10-19,Gaseosa 2.25L,20
+2025-10-20,Gaseosa 2.25L,19
+2025-10-21,Gaseosa 2.25L,25
+2025-10-22,Gaseosa 2.25L,16
+2025-10-23,Gaseosa 2.25L,24
+2025-10-24,Gaseosa 2.25L,29
+2025-10-25,Gaseosa 2.25L,25
+2025-10-26,Gaseosa 2.25L,9
+2025-10-27,Gaseosa 2.25L,19
+2025-10-28,Gaseosa 2.25L,15
+2025-10-29,Gaseosa 2.25L,18
+2025-10-30,Gaseosa 2.25L,20
+2025-10-31,Gaseosa 2.25L,24
+2025-11-01,Gaseosa 2.25L,37
+2025-11-02,Gaseosa 2.25L,31
+2025-11-03,Gaseosa 2.25L,26
+2025-11-04,Gaseosa 2.25L,23
+2025-11-05,Gaseosa 2.25L,33
+2025-11-06,Gaseosa 2.25L,21
+2025-11-07,Gaseosa 2.25L,20
+2025-11-08,Gaseosa 2.25L,37
+2025-11-09,Gaseosa 2.25L,16
+2025-11-10,Gaseosa 2.25L,14
+2025-11-11,Gaseosa 2.25L,32
+2025-11-12,Gaseosa 2.25L,24
+2025-11-13,Gaseosa 2.25L,19
+2025-11-14,Gaseosa 2.25L,23
+2025-11-15,Gaseosa 2.25L,41
+2025-11-16,Gaseosa 2.25L,18
+2025-11-17,Gaseosa 2.25L,30
+2025-11-18,Gaseosa 2.25L,26
+2025-11-19,Gaseosa 2.25L,33
+2025-11-20,Gaseosa 2.25L,13
+2025-11-21,Gaseosa 2.25L,26
+2025-11-22,Gaseosa 2.25L,36
+2025-11-23,Gaseosa 2.25L,15
+2025-11-24,Gaseosa 2.25L,21
+2025-11-25,Gaseosa 2.25L,24
+2025-11-26,Gaseosa 2.25L,23
+2025-11-27,Gaseosa 2.25L,30
+2025-11-28,Gaseosa 2.25L,19
+2025-11-29,Gaseosa 2.25L,40
+2025-11-30,Gaseosa 2.25L,20
+2025-12-01,Gaseosa 2.25L,32
+2025-12-02,Gaseosa 2.25L,36
+2025-12-03,Gaseosa 2.25L,27
+2025-12-04,Gaseosa 2.25L,27
+2025-12-05,Gaseosa 2.25L,29
+2025-12-06,Gaseosa 2.25L,37
+2025-12-07,Gaseosa 2.25L,26
+2025-12-08,Gaseosa 2.25L,29
+2025-12-09,Gaseosa 2.25L,35
+2025-12-10,Gaseosa 2.25L,29
+2025-12-11,Gaseosa 2.25L,40
+2025-12-12,Gaseosa 2.25L,28
+2025-12-13,Gaseosa 2.25L,24
+2025-12-14,Gaseosa 2.25L,18
+2025-12-15,Gaseosa 2.25L,22
+2025-12-16,Gaseosa 2.25L,24
+2025-12-17,Gaseosa 2.25L,29
+2025-12-18,Gaseosa 2.25L,20
+2025-12-19,Gaseosa 2.25L,22
+2025-12-20,Gaseosa 2.25L,26
+2025-12-21,Gaseosa 2.25L,19
+2025-12-22,Gaseosa 2.25L,19
+2025-12-23,Gaseosa 2.25L,24
+2025-12-24,Gaseosa 2.25L,35
+2025-12-25,Gaseosa 2.25L,33
+2025-12-26,Gaseosa 2.25L,39
+2025-12-27,Gaseosa 2.25L,42
+2025-12-28,Gaseosa 2.25L,19
+2025-12-29,Gaseosa 2.25L,23
+2025-12-30,Gaseosa 2.25L,36
+2025-12-31,Gaseosa 2.25L,37
+2024-01-01,Cerveza 1L,30
+2024-01-02,Cerveza 1L,30
+2024-01-03,Cerveza 1L,30
+2024-01-04,Cerveza 1L,27
+2024-01-05,Cerveza 1L,24
+2024-01-06,Cerveza 1L,32
+2024-01-07,Cerveza 1L,18
+2024-01-08,Cerveza 1L,19
+2024-01-09,Cerveza 1L,22
+2024-01-10,Cerveza 1L,23
+2024-01-11,Cerveza 1L,16
+2024-01-12,Cerveza 1L,21
+2024-01-13,Cerveza 1L,22
+2024-01-14,Cerveza 1L,12
+2024-01-15,Cerveza 1L,16
+2024-01-16,Cerveza 1L,20
+2024-01-17,Cerveza 1L,23
+2024-01-18,Cerveza 1L,16
+2024-01-19,Cerveza 1L,30
+2024-01-20,Cerveza 1L,37
+2024-01-21,Cerveza 1L,15
+2024-01-22,Cerveza 1L,13
+2024-01-23,Cerveza 1L,20
+2024-01-24,Cerveza 1L,20
+2024-01-25,Cerveza 1L,26
+2024-01-26,Cerveza 1L,19
+2024-01-27,Cerveza 1L,30
+2024-01-28,Cerveza 1L,16
+2024-01-29,Cerveza 1L,14
+2024-01-30,Cerveza 1L,21
+2024-01-31,Cerveza 1L,13
+2024-02-01,Cerveza 1L,33
+2024-02-02,Cerveza 1L,28
+2024-02-03,Cerveza 1L,33
+2024-02-04,Cerveza 1L,21
+2024-02-05,Cerveza 1L,23
+2024-02-06,Cerveza 1L,23
+2024-02-07,Cerveza 1L,12
+2024-02-08,Cerveza 1L,28
+2024-02-09,Cerveza 1L,23
+2024-02-10,Cerveza 1L,34
+2024-02-11,Cerveza 1L,11
+2024-02-12,Cerveza 1L,23
+2024-02-13,Cerveza 1L,19
+2024-02-14,Cerveza 1L,22
+2024-02-15,Cerveza 1L,15
+2024-02-16,Cerveza 1L,28
+2024-02-17,Cerveza 1L,28
+2024-02-18,Cerveza 1L,20
+2024-02-19,Cerveza 1L,20
+2024-02-20,Cerveza 1L,26
+2024-02-21,Cerveza 1L,28
+2024-02-22,Cerveza 1L,23
+2024-02-23,Cerveza 1L,40
+2024-02-24,Cerveza 1L,30
+2024-02-25,Cerveza 1L,9
+2024-02-26,Cerveza 1L,15
+2024-02-27,Cerveza 1L,25
+2024-02-28,Cerveza 1L,22
+2024-02-29,Cerveza 1L,14
+2024-03-01,Cerveza 1L,27
+2024-03-02,Cerveza 1L,24
+2024-03-03,Cerveza 1L,20
+2024-03-04,Cerveza 1L,22
+2024-03-05,Cerveza 1L,23
+2024-03-06,Cerveza 1L,19
+2024-03-07,Cerveza 1L,20
+2024-03-08,Cerveza 1L,26
+2024-03-09,Cerveza 1L,22
+2024-03-10,Cerveza 1L,13
+2024-03-11,Cerveza 1L,13
+2024-03-12,Cerveza 1L,16
+2024-03-13,Cerveza 1L,22
+2024-03-14,Cerveza 1L,20
+2024-03-15,Cerveza 1L,29
+2024-03-16,Cerveza 1L,30
+2024-03-17,Cerveza 1L,18
+2024-03-18,Cerveza 1L,22
+2024-03-19,Cerveza 1L,12
+2024-03-20,Cerveza 1L,18
+2024-03-21,Cerveza 1L,23
+2024-03-22,Cerveza 1L,23
+2024-03-23,Cerveza 1L,24
+2024-03-24,Cerveza 1L,10
+2024-03-25,Cerveza 1L,17
+2024-03-26,Cerveza 1L,15
+2024-03-27,Cerveza 1L,16
+2024-03-28,Cerveza 1L,11
+2024-03-29,Cerveza 1L,22
+2024-03-30,Cerveza 1L,37
+2024-03-31,Cerveza 1L,13
+2024-04-01,Cerveza 1L,30
+2024-04-02,Cerveza 1L,16
+2024-04-03,Cerveza 1L,20
+2024-04-04,Cerveza 1L,24
+2024-04-05,Cerveza 1L,21
+2024-04-06,Cerveza 1L,30
+2024-04-07,Cerveza 1L,13
+2024-04-08,Cerveza 1L,15
+2024-04-09,Cerveza 1L,12
+2024-04-10,Cerveza 1L,13
+2024-04-11,Cerveza 1L,11
+2024-04-12,Cerveza 1L,12
+2024-04-13,Cerveza 1L,21
+2024-04-14,Cerveza 1L,7
+2024-04-15,Cerveza 1L,11
+2024-04-16,Cerveza 1L,19
+2024-04-17,Cerveza 1L,19
+2024-04-18,Cerveza 1L,17
+2024-04-19,Cerveza 1L,15
+2024-04-20,Cerveza 1L,17
+2024-04-21,Cerveza 1L,15
+2024-04-22,Cerveza 1L,7
+2024-04-23,Cerveza 1L,15
+2024-04-24,Cerveza 1L,12
+2024-04-25,Cerveza 1L,15
+2024-04-26,Cerveza 1L,11
+2024-04-27,Cerveza 1L,15
+2024-04-28,Cerveza 1L,11
+2024-04-29,Cerveza 1L,17
+2024-04-30,Cerveza 1L,22
+2024-05-01,Cerveza 1L,23
+2024-05-02,Cerveza 1L,11
+2024-05-03,Cerveza 1L,17
+2024-05-04,Cerveza 1L,22
+2024-05-05,Cerveza 1L,12
+2024-05-06,Cerveza 1L,13
+2024-05-07,Cerveza 1L,7
+2024-05-08,Cerveza 1L,7
+2024-05-09,Cerveza 1L,8
+2024-05-10,Cerveza 1L,14
+2024-05-11,Cerveza 1L,19
+2024-05-12,Cerveza 1L,12
+2024-05-13,Cerveza 1L,16
+2024-05-14,Cerveza 1L,8
+2024-05-15,Cerveza 1L,12
+2024-05-16,Cerveza 1L,11
+2024-05-17,Cerveza 1L,10
+2024-05-18,Cerveza 1L,14
+2024-05-19,Cerveza 1L,15
+2024-05-20,Cerveza 1L,6
+2024-05-21,Cerveza 1L,8
+2024-05-22,Cerveza 1L,10
+2024-05-23,Cerveza 1L,10
+2024-05-24,Cerveza 1L,20
+2024-05-25,Cerveza 1L,19
+2024-05-26,Cerveza 1L,8
+2024-05-27,Cerveza 1L,9
+2024-05-28,Cerveza 1L,3
+2024-05-29,Cerveza 1L,11
+2024-05-30,Cerveza 1L,7
+2024-05-31,Cerveza 1L,14
+2024-06-01,Cerveza 1L,16
+2024-06-02,Cerveza 1L,11
+2024-06-03,Cerveza 1L,4
+2024-06-04,Cerveza 1L,11
+2024-06-05,Cerveza 1L,10
+2024-06-06,Cerveza 1L,12
+2024-06-07,Cerveza 1L,7
+2024-06-08,Cerveza 1L,14
+2024-06-09,Cerveza 1L,5
+2024-06-10,Cerveza 1L,5
+2024-06-11,Cerveza 1L,10
+2024-06-12,Cerveza 1L,7
+2024-06-13,Cerveza 1L,9
+2024-06-14,Cerveza 1L,9
+2024-06-15,Cerveza 1L,7
+2024-06-16,Cerveza 1L,6
+2024-06-17,Cerveza 1L,7
+2024-06-18,Cerveza 1L,8
+2024-06-19,Cerveza 1L,11
+2024-06-20,Cerveza 1L,10
+2024-06-21,Cerveza 1L,9
+2024-06-22,Cerveza 1L,9
+2024-06-23,Cerveza 1L,10
+2024-06-24,Cerveza 1L,8
+2024-06-25,Cerveza 1L,10
+2024-06-26,Cerveza 1L,12
+2024-06-27,Cerveza 1L,7
+2024-06-28,Cerveza 1L,13
+2024-06-29,Cerveza 1L,7
+2024-06-30,Cerveza 1L,8
+2024-07-01,Cerveza 1L,4
+2024-07-02,Cerveza 1L,8
+2024-07-03,Cerveza 1L,8
+2024-07-04,Cerveza 1L,7
+2024-07-05,Cerveza 1L,11
+2024-07-06,Cerveza 1L,6
+2024-07-07,Cerveza 1L,5
+2024-07-08,Cerveza 1L,14
+2024-07-09,Cerveza 1L,7
+2024-07-10,Cerveza 1L,6
+2024-07-11,Cerveza 1L,3
+2024-07-12,Cerveza 1L,12
+2024-07-13,Cerveza 1L,8
+2024-07-14,Cerveza 1L,5
+2024-07-15,Cerveza 1L,8
+2024-07-16,Cerveza 1L,4
+2024-07-17,Cerveza 1L,5
+2024-07-18,Cerveza 1L,3
+2024-07-19,Cerveza 1L,11
+2024-07-20,Cerveza 1L,4
+2024-07-21,Cerveza 1L,7
+2024-07-22,Cerveza 1L,7
+2024-07-23,Cerveza 1L,3
+2024-07-24,Cerveza 1L,7
+2024-07-25,Cerveza 1L,7
+2024-07-26,Cerveza 1L,3
+2024-07-27,Cerveza 1L,9
+2024-07-28,Cerveza 1L,4
+2024-07-29,Cerveza 1L,6
+2024-07-30,Cerveza 1L,6
+2024-07-31,Cerveza 1L,7
+2024-08-01,Cerveza 1L,5
+2024-08-02,Cerveza 1L,11
+2024-08-03,Cerveza 1L,10
+2024-08-04,Cerveza 1L,10
+2024-08-05,Cerveza 1L,6
+2024-08-06,Cerveza 1L,10
+2024-08-07,Cerveza 1L,5
+2024-08-08,Cerveza 1L,12
+2024-08-09,Cerveza 1L,9
+2024-08-10,Cerveza 1L,13
+2024-08-11,Cerveza 1L,3
+2024-08-12,Cerveza 1L,4
+2024-08-13,Cerveza 1L,5
+2024-08-14,Cerveza 1L,6
+2024-08-15,Cerveza 1L,9
+2024-08-16,Cerveza 1L,16
+2024-08-17,Cerveza 1L,7
+2024-08-18,Cerveza 1L,6
+2024-08-19,Cerveza 1L,3
+2024-08-20,Cerveza 1L,3
+2024-08-21,Cerveza 1L,2
+2024-08-22,Cerveza 1L,14
+2024-08-23,Cerveza 1L,7
+2024-08-24,Cerveza 1L,10
+2024-08-25,Cerveza 1L,4
+2024-08-26,Cerveza 1L,7
+2024-08-27,Cerveza 1L,5
+2024-08-28,Cerveza 1L,12
+2024-08-29,Cerveza 1L,9
+2024-08-30,Cerveza 1L,9
+2024-08-31,Cerveza 1L,13
+2024-09-01,Cerveza 1L,4
+2024-09-02,Cerveza 1L,14
+2024-09-03,Cerveza 1L,9
+2024-09-04,Cerveza 1L,7
+2024-09-05,Cerveza 1L,9
+2024-09-06,Cerveza 1L,14
+2024-09-07,Cerveza 1L,10
+2024-09-08,Cerveza 1L,5
+2024-09-09,Cerveza 1L,10
+2024-09-10,Cerveza 1L,8
+2024-09-11,Cerveza 1L,15
+2024-09-12,Cerveza 1L,7
+2024-09-13,Cerveza 1L,12
+2024-09-14,Cerveza 1L,14
+2024-09-15,Cerveza 1L,5
+2024-09-16,Cerveza 1L,10
+2024-09-17,Cerveza 1L,9
+2024-09-18,Cerveza 1L,8
+2024-09-19,Cerveza 1L,11
+2024-09-20,Cerveza 1L,19
+2024-09-21,Cerveza 1L,21
+2024-09-22,Cerveza 1L,12
+2024-09-23,Cerveza 1L,12
+2024-09-24,Cerveza 1L,10
+2024-09-25,Cerveza 1L,12
+2024-09-26,Cerveza 1L,6
+2024-09-27,Cerveza 1L,10
+2024-09-28,Cerveza 1L,12
+2024-09-29,Cerveza 1L,6
+2024-09-30,Cerveza 1L,10
+2024-10-01,Cerveza 1L,12
+2024-10-02,Cerveza 1L,11
+2024-10-03,Cerveza 1L,12
+2024-10-04,Cerveza 1L,19
+2024-10-05,Cerveza 1L,19
+2024-10-06,Cerveza 1L,8
+2024-10-07,Cerveza 1L,16
+2024-10-08,Cerveza 1L,11
+2024-10-09,Cerveza 1L,12
+2024-10-10,Cerveza 1L,16
+2024-10-11,Cerveza 1L,20
+2024-10-12,Cerveza 1L,20
+2024-10-13,Cerveza 1L,13
+2024-10-14,Cerveza 1L,15
+2024-10-15,Cerveza 1L,23
+2024-10-16,Cerveza 1L,12
+2024-10-17,Cerveza 1L,16
+2024-10-18,Cerveza 1L,12
+2024-10-19,Cerveza 1L,16
+2024-10-20,Cerveza 1L,18
+2024-10-21,Cerveza 1L,12
+2024-10-22,Cerveza 1L,16
+2024-10-23,Cerveza 1L,21
+2024-10-24,Cerveza 1L,9
+2024-10-25,Cerveza 1L,16
+2024-10-26,Cerveza 1L,18
+2024-10-27,Cerveza 1L,11
+2024-10-28,Cerveza 1L,19
+2024-10-29,Cerveza 1L,10
+2024-10-30,Cerveza 1L,8
+2024-10-31,Cerveza 1L,18
+2024-11-01,Cerveza 1L,28
+2024-11-02,Cerveza 1L,29
+2024-11-03,Cerveza 1L,12
+2024-11-04,Cerveza 1L,17
+2024-11-05,Cerveza 1L,12
+2024-11-06,Cerveza 1L,16
+2024-11-07,Cerveza 1L,17
+2024-11-08,Cerveza 1L,23
+2024-11-09,Cerveza 1L,33
+2024-11-10,Cerveza 1L,11
+2024-11-11,Cerveza 1L,11
+2024-11-12,Cerveza 1L,14
+2024-11-13,Cerveza 1L,20
+2024-11-14,Cerveza 1L,21
+2024-11-15,Cerveza 1L,16
+2024-11-16,Cerveza 1L,27
+2024-11-17,Cerveza 1L,12
+2024-11-18,Cerveza 1L,13
+2024-11-19,Cerveza 1L,12
+2024-11-20,Cerveza 1L,13
+2024-11-21,Cerveza 1L,14
+2024-11-22,Cerveza 1L,27
+2024-11-23,Cerveza 1L,30
+2024-11-24,Cerveza 1L,15
+2024-11-25,Cerveza 1L,23
+2024-11-26,Cerveza 1L,16
+2024-11-27,Cerveza 1L,18
+2024-11-28,Cerveza 1L,20
+2024-11-29,Cerveza 1L,30
+2024-11-30,Cerveza 1L,23
+2024-12-01,Cerveza 1L,25
+2024-12-02,Cerveza 1L,21
+2024-12-03,Cerveza 1L,20
+2024-12-04,Cerveza 1L,29
+2024-12-05,Cerveza 1L,25
+2024-12-06,Cerveza 1L,26
+2024-12-07,Cerveza 1L,54
+2024-12-08,Cerveza 1L,34
+2024-12-09,Cerveza 1L,16
+2024-12-10,Cerveza 1L,17
+2024-12-11,Cerveza 1L,14
+2024-12-12,Cerveza 1L,18
+2024-12-13,Cerveza 1L,28
+2024-12-14,Cerveza 1L,20
+2024-12-15,Cerveza 1L,18
+2024-12-16,Cerveza 1L,21
+2024-12-17,Cerveza 1L,17
+2024-12-18,Cerveza 1L,21
+2024-12-19,Cerveza 1L,32
+2024-12-20,Cerveza 1L,19
+2024-12-21,Cerveza 1L,34
+2024-12-22,Cerveza 1L,22
+2024-12-23,Cerveza 1L,20
+2024-12-24,Cerveza 1L,28
+2024-12-25,Cerveza 1L,30
+2024-12-26,Cerveza 1L,20
+2024-12-27,Cerveza 1L,21
+2024-12-28,Cerveza 1L,35
+2024-12-29,Cerveza 1L,23
+2024-12-30,Cerveza 1L,18
+2024-12-31,Cerveza 1L,26
+2025-01-01,Cerveza 1L,38
+2025-01-02,Cerveza 1L,33
+2025-01-03,Cerveza 1L,20
+2025-01-04,Cerveza 1L,25
+2025-01-05,Cerveza 1L,18
+2025-01-06,Cerveza 1L,21
+2025-01-07,Cerveza 1L,27
+2025-01-08,Cerveza 1L,18
+2025-01-09,Cerveza 1L,20
+2025-01-10,Cerveza 1L,23
+2025-01-11,Cerveza 1L,36
+2025-01-12,Cerveza 1L,21
+2025-01-13,Cerveza 1L,19
+2025-01-14,Cerveza 1L,27
+2025-01-15,Cerveza 1L,20
+2025-01-16,Cerveza 1L,26
+2025-01-17,Cerveza 1L,29
+2025-01-18,Cerveza 1L,27
+2025-01-19,Cerveza 1L,14
+2025-01-20,Cerveza 1L,17
+2025-01-21,Cerveza 1L,33
+2025-01-22,Cerveza 1L,30
+2025-01-23,Cerveza 1L,30
+2025-01-24,Cerveza 1L,28
+2025-01-25,Cerveza 1L,28
+2025-01-26,Cerveza 1L,15
+2025-01-27,Cerveza 1L,16
+2025-01-28,Cerveza 1L,26
+2025-01-29,Cerveza 1L,19
+2025-01-30,Cerveza 1L,27
+2025-01-31,Cerveza 1L,27
+2025-02-01,Cerveza 1L,34
+2025-02-02,Cerveza 1L,20
+2025-02-03,Cerveza 1L,26
+2025-02-04,Cerveza 1L,31
+2025-02-05,Cerveza 1L,32
+2025-02-06,Cerveza 1L,22
+2025-02-07,Cerveza 1L,24
+2025-02-08,Cerveza 1L,32
+2025-02-09,Cerveza 1L,18
+2025-02-10,Cerveza 1L,15
+2025-02-11,Cerveza 1L,21
+2025-02-12,Cerveza 1L,27
+2025-02-13,Cerveza 1L,27
+2025-02-14,Cerveza 1L,33
+2025-02-15,Cerveza 1L,32
+2025-02-16,Cerveza 1L,19
+2025-02-17,Cerveza 1L,24
+2025-02-18,Cerveza 1L,18
+2025-02-19,Cerveza 1L,31
+2025-02-20,Cerveza 1L,27
+2025-02-21,Cerveza 1L,30
+2025-02-22,Cerveza 1L,22
+2025-02-23,Cerveza 1L,15
+2025-02-24,Cerveza 1L,15
+2025-02-25,Cerveza 1L,21
+2025-02-26,Cerveza 1L,13
+2025-02-27,Cerveza 1L,23
+2025-02-28,Cerveza 1L,17
+2025-03-01,Cerveza 1L,31
+2025-03-02,Cerveza 1L,30
+2025-03-03,Cerveza 1L,22
+2025-03-04,Cerveza 1L,28
+2025-03-05,Cerveza 1L,31
+2025-03-06,Cerveza 1L,28
+2025-03-07,Cerveza 1L,24
+2025-03-08,Cerveza 1L,24
+2025-03-09,Cerveza 1L,18
+2025-03-10,Cerveza 1L,18
+2025-03-11,Cerveza 1L,13
+2025-03-12,Cerveza 1L,14
+2025-03-13,Cerveza 1L,20
+2025-03-14,Cerveza 1L,22
+2025-03-15,Cerveza 1L,17
+2025-03-16,Cerveza 1L,12
+2025-03-17,Cerveza 1L,11
+2025-03-18,Cerveza 1L,15
+2025-03-19,Cerveza 1L,23
+2025-03-20,Cerveza 1L,13
+2025-03-21,Cerveza 1L,15
+2025-03-22,Cerveza 1L,13
+2025-03-23,Cerveza 1L,30
+2025-03-24,Cerveza 1L,17
+2025-03-25,Cerveza 1L,16
+2025-03-26,Cerveza 1L,20
+2025-03-27,Cerveza 1L,18
+2025-03-28,Cerveza 1L,16
+2025-03-29,Cerveza 1L,24
+2025-03-30,Cerveza 1L,14
+2025-03-31,Cerveza 1L,15
+2025-04-01,Cerveza 1L,29
+2025-04-02,Cerveza 1L,31
+2025-04-03,Cerveza 1L,22
+2025-04-04,Cerveza 1L,35
+2025-04-05,Cerveza 1L,28
+2025-04-06,Cerveza 1L,14
+2025-04-07,Cerveza 1L,14
+2025-04-08,Cerveza 1L,23
+2025-04-09,Cerveza 1L,11
+2025-04-10,Cerveza 1L,20
+2025-04-11,Cerveza 1L,24
+2025-04-12,Cerveza 1L,19
+2025-04-13,Cerveza 1L,18
+2025-04-14,Cerveza 1L,9
+2025-04-15,Cerveza 1L,13
+2025-04-16,Cerveza 1L,13
+2025-04-17,Cerveza 1L,18
+2025-04-18,Cerveza 1L,20
+2025-04-19,Cerveza 1L,17
+2025-04-20,Cerveza 1L,19
+2025-04-21,Cerveza 1L,14
+2025-04-22,Cerveza 1L,18
+2025-04-23,Cerveza 1L,15
+2025-04-24,Cerveza 1L,10
+2025-04-25,Cerveza 1L,17
+2025-04-26,Cerveza 1L,23
+2025-04-27,Cerveza 1L,11
+2025-04-28,Cerveza 1L,8
+2025-04-29,Cerveza 1L,10
+2025-04-30,Cerveza 1L,20
+2025-05-01,Cerveza 1L,26
+2025-05-02,Cerveza 1L,16
+2025-05-03,Cerveza 1L,18
+2025-05-04,Cerveza 1L,21
+2025-05-05,Cerveza 1L,14
+2025-05-06,Cerveza 1L,13
+2025-05-07,Cerveza 1L,23
+2025-05-08,Cerveza 1L,15
+2025-05-09,Cerveza 1L,19
+2025-05-10,Cerveza 1L,21
+2025-05-11,Cerveza 1L,13
+2025-05-12,Cerveza 1L,12
+2025-05-13,Cerveza 1L,3
+2025-05-14,Cerveza 1L,11
+2025-05-15,Cerveza 1L,11
+2025-05-16,Cerveza 1L,14
+2025-05-17,Cerveza 1L,17
+2025-05-18,Cerveza 1L,8
+2025-05-19,Cerveza 1L,7
+2025-05-20,Cerveza 1L,12
+2025-05-21,Cerveza 1L,16
+2025-05-22,Cerveza 1L,10
+2025-05-23,Cerveza 1L,12
+2025-05-24,Cerveza 1L,19
+2025-05-25,Cerveza 1L,14
+2025-05-26,Cerveza 1L,12
+2025-05-27,Cerveza 1L,8
+2025-05-28,Cerveza 1L,12
+2025-05-29,Cerveza 1L,16
+2025-05-30,Cerveza 1L,13
+2025-05-31,Cerveza 1L,16
+2025-06-01,Cerveza 1L,18
+2025-06-02,Cerveza 1L,6
+2025-06-03,Cerveza 1L,12
+2025-06-04,Cerveza 1L,8
+2025-06-05,Cerveza 1L,3
+2025-06-06,Cerveza 1L,8
+2025-06-07,Cerveza 1L,12
+2025-06-08,Cerveza 1L,6
+2025-06-09,Cerveza 1L,14
+2025-06-10,Cerveza 1L,11
+2025-06-11,Cerveza 1L,16
+2025-06-12,Cerveza 1L,8
+2025-06-13,Cerveza 1L,10
+2025-06-14,Cerveza 1L,12
+2025-06-15,Cerveza 1L,9
+2025-06-16,Cerveza 1L,4
+2025-06-17,Cerveza 1L,7
+2025-06-18,Cerveza 1L,12
+2025-06-19,Cerveza 1L,12
+2025-06-20,Cerveza 1L,23
+2025-06-21,Cerveza 1L,10
+2025-06-22,Cerveza 1L,4
+2025-06-23,Cerveza 1L,10
+2025-06-24,Cerveza 1L,13
+2025-06-25,Cerveza 1L,9
+2025-06-26,Cerveza 1L,12
+2025-06-27,Cerveza 1L,12
+2025-06-28,Cerveza 1L,10
+2025-06-29,Cerveza 1L,13
+2025-06-30,Cerveza 1L,4
+2025-07-01,Cerveza 1L,8
+2025-07-02,Cerveza 1L,7
+2025-07-03,Cerveza 1L,10
+2025-07-04,Cerveza 1L,3
+2025-07-05,Cerveza 1L,15
+2025-07-06,Cerveza 1L,4
+2025-07-07,Cerveza 1L,4
+2025-07-08,Cerveza 1L,8
+2025-07-09,Cerveza 1L,16
+2025-07-10,Cerveza 1L,8
+2025-07-11,Cerveza 1L,9
+2025-07-12,Cerveza 1L,11
+2025-07-13,Cerveza 1L,6
+2025-07-14,Cerveza 1L,9
+2025-07-15,Cerveza 1L,5
+2025-07-16,Cerveza 1L,4
+2025-07-17,Cerveza 1L,7
+2025-07-18,Cerveza 1L,6
+2025-07-19,Cerveza 1L,16
+2025-07-20,Cerveza 1L,4
+2025-07-21,Cerveza 1L,12
+2025-07-22,Cerveza 1L,8
+2025-07-23,Cerveza 1L,4
+2025-07-24,Cerveza 1L,7
+2025-07-25,Cerveza 1L,7
+2025-07-26,Cerveza 1L,7
+2025-07-27,Cerveza 1L,3
+2025-07-28,Cerveza 1L,8
+2025-07-29,Cerveza 1L,5
+2025-07-30,Cerveza 1L,7
+2025-07-31,Cerveza 1L,6
+2025-08-01,Cerveza 1L,12
+2025-08-02,Cerveza 1L,13
+2025-08-03,Cerveza 1L,7
+2025-08-04,Cerveza 1L,9
+2025-08-05,Cerveza 1L,4
+2025-08-06,Cerveza 1L,5
+2025-08-07,Cerveza 1L,10
+2025-08-08,Cerveza 1L,14
+2025-08-09,Cerveza 1L,5
+2025-08-10,Cerveza 1L,9
+2025-08-11,Cerveza 1L,10
+2025-08-12,Cerveza 1L,6
+2025-08-13,Cerveza 1L,10
+2025-08-14,Cerveza 1L,3
+2025-08-15,Cerveza 1L,11
+2025-08-16,Cerveza 1L,13
+2025-08-17,Cerveza 1L,7
+2025-08-18,Cerveza 1L,5
+2025-08-19,Cerveza 1L,14
+2025-08-20,Cerveza 1L,15
+2025-08-21,Cerveza 1L,7
+2025-08-22,Cerveza 1L,7
+2025-08-23,Cerveza 1L,12
+2025-08-24,Cerveza 1L,6
+2025-08-25,Cerveza 1L,14
+2025-08-26,Cerveza 1L,6
+2025-08-27,Cerveza 1L,6
+2025-08-28,Cerveza 1L,6
+2025-08-29,Cerveza 1L,10
+2025-08-30,Cerveza 1L,20
+2025-08-31,Cerveza 1L,11
+2025-09-01,Cerveza 1L,16
+2025-09-02,Cerveza 1L,14
+2025-09-03,Cerveza 1L,13
+2025-09-04,Cerveza 1L,10
+2025-09-05,Cerveza 1L,13
+2025-09-06,Cerveza 1L,13
+2025-09-07,Cerveza 1L,4
+2025-09-08,Cerveza 1L,12
+2025-09-09,Cerveza 1L,8
+2025-09-10,Cerveza 1L,14
+2025-09-11,Cerveza 1L,11
+2025-09-12,Cerveza 1L,11
+2025-09-13,Cerveza 1L,17
+2025-09-14,Cerveza 1L,10
+2025-09-15,Cerveza 1L,13
+2025-09-16,Cerveza 1L,10
+2025-09-17,Cerveza 1L,12
+2025-09-18,Cerveza 1L,16
+2025-09-19,Cerveza 1L,23
+2025-09-20,Cerveza 1L,14
+2025-09-21,Cerveza 1L,11
+2025-09-22,Cerveza 1L,10
+2025-09-23,Cerveza 1L,12
+2025-09-24,Cerveza 1L,8
+2025-09-25,Cerveza 1L,7
+2025-09-26,Cerveza 1L,9
+2025-09-27,Cerveza 1L,13
+2025-09-28,Cerveza 1L,7
+2025-09-29,Cerveza 1L,12
+2025-09-30,Cerveza 1L,13
+2025-10-01,Cerveza 1L,9
+2025-10-02,Cerveza 1L,15
+2025-10-03,Cerveza 1L,21
+2025-10-04,Cerveza 1L,29
+2025-10-05,Cerveza 1L,13
+2025-10-06,Cerveza 1L,12
+2025-10-07,Cerveza 1L,18
+2025-10-08,Cerveza 1L,12
+2025-10-09,Cerveza 1L,16
+2025-10-10,Cerveza 1L,18
+2025-10-11,Cerveza 1L,20
+2025-10-12,Cerveza 1L,22
+2025-10-13,Cerveza 1L,18
+2025-10-14,Cerveza 1L,9
+2025-10-15,Cerveza 1L,16
+2025-10-16,Cerveza 1L,14
+2025-10-17,Cerveza 1L,18
+2025-10-18,Cerveza 1L,27
+2025-10-19,Cerveza 1L,12
+2025-10-20,Cerveza 1L,14
+2025-10-21,Cerveza 1L,19
+2025-10-22,Cerveza 1L,25
+2025-10-23,Cerveza 1L,20
+2025-10-24,Cerveza 1L,21
+2025-10-25,Cerveza 1L,10
+2025-10-26,Cerveza 1L,10
+2025-10-27,Cerveza 1L,12
+2025-10-28,Cerveza 1L,17
+2025-10-29,Cerveza 1L,19
+2025-10-30,Cerveza 1L,21
+2025-10-31,Cerveza 1L,26
+2025-11-01,Cerveza 1L,28
+2025-11-02,Cerveza 1L,15
+2025-11-03,Cerveza 1L,14
+2025-11-04,Cerveza 1L,16
+2025-11-05,Cerveza 1L,14
+2025-11-06,Cerveza 1L,20
+2025-11-07,Cerveza 1L,23
+2025-11-08,Cerveza 1L,33
+2025-11-09,Cerveza 1L,15
+2025-11-10,Cerveza 1L,22
+2025-11-11,Cerveza 1L,11
+2025-11-12,Cerveza 1L,22
+2025-11-13,Cerveza 1L,19
+2025-11-14,Cerveza 1L,28
+2025-11-15,Cerveza 1L,23
+2025-11-16,Cerveza 1L,9
+2025-11-17,Cerveza 1L,24
+2025-11-18,Cerveza 1L,11
+2025-11-19,Cerveza 1L,18
+2025-11-20,Cerveza 1L,27
+2025-11-21,Cerveza 1L,21
+2025-11-22,Cerveza 1L,25
+2025-11-23,Cerveza 1L,19
+2025-11-24,Cerveza 1L,24
+2025-11-25,Cerveza 1L,24
+2025-11-26,Cerveza 1L,18
+2025-11-27,Cerveza 1L,19
+2025-11-28,Cerveza 1L,16
+2025-11-29,Cerveza 1L,26
+2025-11-30,Cerveza 1L,14
+2025-12-01,Cerveza 1L,21
+2025-12-02,Cerveza 1L,32
+2025-12-03,Cerveza 1L,31
+2025-12-04,Cerveza 1L,26
+2025-12-05,Cerveza 1L,34
+2025-12-06,Cerveza 1L,29
+2025-12-07,Cerveza 1L,24
+2025-12-08,Cerveza 1L,32
+2025-12-09,Cerveza 1L,26
+2025-12-10,Cerveza 1L,24
+2025-12-11,Cerveza 1L,24
+2025-12-12,Cerveza 1L,33
+2025-12-13,Cerveza 1L,27
+2025-12-14,Cerveza 1L,25
+2025-12-15,Cerveza 1L,14
+2025-12-16,Cerveza 1L,24
+2025-12-17,Cerveza 1L,28
+2025-12-18,Cerveza 1L,32
+2025-12-19,Cerveza 1L,34
+2025-12-20,Cerveza 1L,30
+2025-12-21,Cerveza 1L,23
+2025-12-22,Cerveza 1L,30
+2025-12-23,Cerveza 1L,33
+2025-12-24,Cerveza 1L,36
+2025-12-25,Cerveza 1L,41
+2025-12-26,Cerveza 1L,20
+2025-12-27,Cerveza 1L,33
+2025-12-28,Cerveza 1L,16
+2025-12-29,Cerveza 1L,20
+2025-12-30,Cerveza 1L,20
+2025-12-31,Cerveza 1L,32
+2024-01-01,Helado 1kg,12
+2024-01-02,Helado 1kg,11
+2024-01-03,Helado 1kg,9
+2024-01-04,Helado 1kg,17
+2024-01-05,Helado 1kg,8
+2024-01-06,Helado 1kg,19
+2024-01-07,Helado 1kg,6
+2024-01-08,Helado 1kg,9
+2024-01-09,Helado 1kg,4
+2024-01-10,Helado 1kg,10
+2024-01-11,Helado 1kg,12
+2024-01-12,Helado 1kg,8
+2024-01-13,Helado 1kg,13
+2024-01-14,Helado 1kg,6
+2024-01-15,Helado 1kg,11
+2024-01-16,Helado 1kg,12
+2024-01-17,Helado 1kg,10
+2024-01-18,Helado 1kg,13
+2024-01-19,Helado 1kg,14
+2024-01-20,Helado 1kg,14
+2024-01-21,Helado 1kg,7
+2024-01-22,Helado 1kg,10
+2024-01-23,Helado 1kg,11
+2024-01-24,Helado 1kg,15
+2024-01-25,Helado 1kg,8
+2024-01-26,Helado 1kg,11
+2024-01-27,Helado 1kg,6
+2024-01-28,Helado 1kg,8
+2024-01-29,Helado 1kg,6
+2024-01-30,Helado 1kg,6
+2024-01-31,Helado 1kg,7
+2024-02-01,Helado 1kg,17
+2024-02-02,Helado 1kg,15
+2024-02-03,Helado 1kg,15
+2024-02-04,Helado 1kg,9
+2024-02-05,Helado 1kg,8
+2024-02-06,Helado 1kg,12
+2024-02-07,Helado 1kg,8
+2024-02-08,Helado 1kg,11
+2024-02-09,Helado 1kg,10
+2024-02-10,Helado 1kg,13
+2024-02-11,Helado 1kg,6
+2024-02-12,Helado 1kg,8
+2024-02-13,Helado 1kg,19
+2024-02-14,Helado 1kg,8
+2024-02-15,Helado 1kg,8
+2024-02-16,Helado 1kg,13
+2024-02-17,Helado 1kg,17
+2024-02-18,Helado 1kg,9
+2024-02-19,Helado 1kg,6
+2024-02-20,Helado 1kg,5
+2024-02-21,Helado 1kg,7
+2024-02-22,Helado 1kg,6
+2024-02-23,Helado 1kg,13
+2024-02-24,Helado 1kg,11
+2024-02-25,Helado 1kg,10
+2024-02-26,Helado 1kg,7
+2024-02-27,Helado 1kg,7
+2024-02-28,Helado 1kg,9
+2024-02-29,Helado 1kg,6
+2024-03-01,Helado 1kg,7
+2024-03-02,Helado 1kg,11
+2024-03-03,Helado 1kg,11
+2024-03-04,Helado 1kg,7
+2024-03-05,Helado 1kg,11
+2024-03-06,Helado 1kg,6
+2024-03-07,Helado 1kg,8
+2024-03-08,Helado 1kg,9
+2024-03-09,Helado 1kg,4
+2024-03-10,Helado 1kg,12
+2024-03-11,Helado 1kg,7
+2024-03-12,Helado 1kg,7
+2024-03-13,Helado 1kg,4
+2024-03-14,Helado 1kg,6
+2024-03-15,Helado 1kg,9
+2024-03-16,Helado 1kg,12
+2024-03-17,Helado 1kg,7
+2024-03-18,Helado 1kg,7
+2024-03-19,Helado 1kg,7
+2024-03-20,Helado 1kg,7
+2024-03-21,Helado 1kg,14
+2024-03-22,Helado 1kg,11
+2024-03-23,Helado 1kg,16
+2024-03-24,Helado 1kg,7
+2024-03-25,Helado 1kg,6
+2024-03-26,Helado 1kg,6
+2024-03-27,Helado 1kg,9
+2024-03-28,Helado 1kg,6
+2024-03-29,Helado 1kg,10
+2024-03-30,Helado 1kg,8
+2024-03-31,Helado 1kg,6
+2024-04-01,Helado 1kg,8
+2024-04-02,Helado 1kg,13
+2024-04-03,Helado 1kg,12
+2024-04-04,Helado 1kg,4
+2024-04-05,Helado 1kg,6
+2024-04-06,Helado 1kg,8
+2024-04-07,Helado 1kg,3
+2024-04-08,Helado 1kg,5
+2024-04-09,Helado 1kg,8
+2024-04-10,Helado 1kg,8
+2024-04-11,Helado 1kg,15
+2024-04-12,Helado 1kg,4
+2024-04-13,Helado 1kg,8
+2024-04-14,Helado 1kg,4
+2024-04-15,Helado 1kg,3
+2024-04-16,Helado 1kg,4
+2024-04-17,Helado 1kg,6
+2024-04-18,Helado 1kg,3
+2024-04-19,Helado 1kg,1
+2024-04-20,Helado 1kg,5
+2024-04-21,Helado 1kg,3
+2024-04-22,Helado 1kg,6
+2024-04-23,Helado 1kg,3
+2024-04-24,Helado 1kg,5
+2024-04-25,Helado 1kg,2
+2024-04-26,Helado 1kg,2
+2024-04-27,Helado 1kg,6
+2024-04-28,Helado 1kg,3
+2024-04-29,Helado 1kg,2
+2024-04-30,Helado 1kg,2
+2024-05-01,Helado 1kg,5
+2024-05-02,Helado 1kg,7
+2024-05-03,Helado 1kg,3
+2024-05-04,Helado 1kg,5
+2024-05-05,Helado 1kg,3
+2024-05-06,Helado 1kg,0
+2024-05-07,Helado 1kg,3
+2024-05-08,Helado 1kg,5
+2024-05-09,Helado 1kg,5
+2024-05-10,Helado 1kg,3
+2024-05-11,Helado 1kg,0
+2024-05-12,Helado 1kg,0
+2024-05-13,Helado 1kg,1
+2024-05-14,Helado 1kg,1
+2024-05-15,Helado 1kg,3
+2024-05-16,Helado 1kg,2
+2024-05-17,Helado 1kg,3
+2024-05-18,Helado 1kg,4
+2024-05-19,Helado 1kg,3
+2024-05-20,Helado 1kg,2
+2024-05-21,Helado 1kg,2
+2024-05-22,Helado 1kg,2
+2024-05-23,Helado 1kg,1
+2024-05-24,Helado 1kg,6
+2024-05-25,Helado 1kg,4
+2024-05-26,Helado 1kg,2
+2024-05-27,Helado 1kg,1
+2024-05-28,Helado 1kg,1
+2024-05-29,Helado 1kg,2
+2024-05-30,Helado 1kg,2
+2024-05-31,Helado 1kg,2
+2024-06-01,Helado 1kg,2
+2024-06-02,Helado 1kg,0
+2024-06-03,Helado 1kg,2
+2024-06-04,Helado 1kg,0
+2024-06-05,Helado 1kg,0
+2024-06-06,Helado 1kg,1
+2024-06-07,Helado 1kg,1
+2024-06-08,Helado 1kg,1
+2024-06-09,Helado 1kg,0
+2024-06-10,Helado 1kg,0
+2024-06-11,Helado 1kg,1
+2024-06-12,Helado 1kg,1
+2024-06-13,Helado 1kg,0
+2024-06-14,Helado 1kg,1
+2024-06-15,Helado 1kg,1
+2024-06-16,Helado 1kg,0
+2024-06-17,Helado 1kg,1
+2024-06-18,Helado 1kg,0
+2024-06-19,Helado 1kg,2
+2024-06-20,Helado 1kg,0
+2024-06-21,Helado 1kg,2
+2024-06-22,Helado 1kg,2
+2024-06-23,Helado 1kg,0
+2024-06-24,Helado 1kg,4
+2024-06-25,Helado 1kg,1
+2024-06-26,Helado 1kg,2
+2024-06-27,Helado 1kg,1
+2024-06-28,Helado 1kg,2
+2024-06-29,Helado 1kg,0
+2024-06-30,Helado 1kg,0
+2024-07-01,Helado 1kg,0
+2024-07-02,Helado 1kg,1
+2024-07-03,Helado 1kg,1
+2024-07-04,Helado 1kg,1
+2024-07-05,Helado 1kg,3
+2024-07-06,Helado 1kg,0
+2024-07-07,Helado 1kg,2
+2024-07-08,Helado 1kg,1
+2024-07-09,Helado 1kg,0
+2024-07-10,Helado 1kg,3
+2024-07-11,Helado 1kg,1
+2024-07-12,Helado 1kg,1
+2024-07-13,Helado 1kg,1
+2024-07-14,Helado 1kg,1
+2024-07-15,Helado 1kg,0
+2024-07-16,Helado 1kg,0
+2024-07-17,Helado 1kg,1
+2024-07-18,Helado 1kg,0
+2024-07-19,Helado 1kg,0
+2024-07-20,Helado 1kg,1
+2024-07-21,Helado 1kg,1
+2024-07-22,Helado 1kg,0
+2024-07-23,Helado 1kg,1
+2024-07-24,Helado 1kg,1
+2024-07-25,Helado 1kg,0
+2024-07-26,Helado 1kg,0
+2024-07-27,Helado 1kg,1
+2024-07-28,Helado 1kg,0
+2024-07-29,Helado 1kg,0
+2024-07-30,Helado 1kg,1
+2024-07-31,Helado 1kg,2
+2024-08-01,Helado 1kg,1
+2024-08-02,Helado 1kg,5
+2024-08-03,Helado 1kg,1
+2024-08-04,Helado 1kg,2
+2024-08-05,Helado 1kg,3
+2024-08-06,Helado 1kg,1
+2024-08-07,Helado 1kg,0
+2024-08-08,Helado 1kg,2
+2024-08-09,Helado 1kg,1
+2024-08-10,Helado 1kg,3
+2024-08-11,Helado 1kg,0
+2024-08-12,Helado 1kg,0
+2024-08-13,Helado 1kg,1
+2024-08-14,Helado 1kg,0
+2024-08-15,Helado 1kg,0
+2024-08-16,Helado 1kg,2
+2024-08-17,Helado 1kg,0
+2024-08-18,Helado 1kg,0
+2024-08-19,Helado 1kg,0
+2024-08-20,Helado 1kg,0
+2024-08-21,Helado 1kg,1
+2024-08-22,Helado 1kg,0
+2024-08-23,Helado 1kg,2
+2024-08-24,Helado 1kg,0
+2024-08-25,Helado 1kg,1
+2024-08-26,Helado 1kg,3
+2024-08-27,Helado 1kg,0
+2024-08-28,Helado 1kg,2
+2024-08-29,Helado 1kg,1
+2024-08-30,Helado 1kg,3
+2024-08-31,Helado 1kg,2
+2024-09-01,Helado 1kg,1
+2024-09-02,Helado 1kg,1
+2024-09-03,Helado 1kg,0
+2024-09-04,Helado 1kg,0
+2024-09-05,Helado 1kg,2
+2024-09-06,Helado 1kg,1
+2024-09-07,Helado 1kg,1
+2024-09-08,Helado 1kg,1
+2024-09-09,Helado 1kg,1
+2024-09-10,Helado 1kg,1
+2024-09-11,Helado 1kg,5
+2024-09-12,Helado 1kg,0
+2024-09-13,Helado 1kg,3
+2024-09-14,Helado 1kg,5
+2024-09-15,Helado 1kg,3
+2024-09-16,Helado 1kg,1
+2024-09-17,Helado 1kg,0
+2024-09-18,Helado 1kg,1
+2024-09-19,Helado 1kg,6
+2024-09-20,Helado 1kg,1
+2024-09-21,Helado 1kg,3
+2024-09-22,Helado 1kg,5
+2024-09-23,Helado 1kg,6
+2024-09-24,Helado 1kg,2
+2024-09-25,Helado 1kg,6
+2024-09-26,Helado 1kg,4
+2024-09-27,Helado 1kg,5
+2024-09-28,Helado 1kg,0
+2024-09-29,Helado 1kg,4
+2024-09-30,Helado 1kg,2
+2024-10-01,Helado 1kg,6
+2024-10-02,Helado 1kg,5
+2024-10-03,Helado 1kg,5
+2024-10-04,Helado 1kg,6
+2024-10-05,Helado 1kg,7
+2024-10-06,Helado 1kg,4
+2024-10-07,Helado 1kg,5
+2024-10-08,Helado 1kg,2
+2024-10-09,Helado 1kg,0
+2024-10-10,Helado 1kg,5
+2024-10-11,Helado 1kg,6
+2024-10-12,Helado 1kg,7
+2024-10-13,Helado 1kg,2
+2024-10-14,Helado 1kg,4
+2024-10-15,Helado 1kg,6
+2024-10-16,Helado 1kg,6
+2024-10-17,Helado 1kg,3
+2024-10-18,Helado 1kg,6
+2024-10-19,Helado 1kg,10
+2024-10-20,Helado 1kg,5
+2024-10-21,Helado 1kg,7
+2024-10-22,Helado 1kg,2
+2024-10-23,Helado 1kg,5
+2024-10-24,Helado 1kg,6
+2024-10-25,Helado 1kg,8
+2024-10-26,Helado 1kg,7
+2024-10-27,Helado 1kg,3
+2024-10-28,Helado 1kg,5
+2024-10-29,Helado 1kg,3
+2024-10-30,Helado 1kg,11
+2024-10-31,Helado 1kg,5
+2024-11-01,Helado 1kg,9
+2024-11-02,Helado 1kg,9
+2024-11-03,Helado 1kg,7
+2024-11-04,Helado 1kg,6
+2024-11-05,Helado 1kg,13
+2024-11-06,Helado 1kg,7
+2024-11-07,Helado 1kg,11
+2024-11-08,Helado 1kg,3
+2024-11-09,Helado 1kg,11
+2024-11-10,Helado 1kg,7
+2024-11-11,Helado 1kg,3
+2024-11-12,Helado 1kg,5
+2024-11-13,Helado 1kg,6
+2024-11-14,Helado 1kg,3
+2024-11-15,Helado 1kg,10
+2024-11-16,Helado 1kg,7
+2024-11-17,Helado 1kg,9
+2024-11-18,Helado 1kg,7
+2024-11-19,Helado 1kg,7
+2024-11-20,Helado 1kg,5
+2024-11-21,Helado 1kg,9
+2024-11-22,Helado 1kg,4
+2024-11-23,Helado 1kg,8
+2024-11-24,Helado 1kg,9
+2024-11-25,Helado 1kg,3
+2024-11-26,Helado 1kg,6
+2024-11-27,Helado 1kg,12
+2024-11-28,Helado 1kg,10
+2024-11-29,Helado 1kg,12
+2024-11-30,Helado 1kg,6
+2024-12-01,Helado 1kg,6
+2024-12-02,Helado 1kg,7
+2024-12-03,Helado 1kg,7
+2024-12-04,Helado 1kg,9
+2024-12-05,Helado 1kg,11
+2024-12-06,Helado 1kg,4
+2024-12-07,Helado 1kg,21
+2024-12-08,Helado 1kg,16
+2024-12-09,Helado 1kg,5
+2024-12-10,Helado 1kg,9
+2024-12-11,Helado 1kg,18
+2024-12-12,Helado 1kg,11
+2024-12-13,Helado 1kg,7
+2024-12-14,Helado 1kg,17
+2024-12-15,Helado 1kg,11
+2024-12-16,Helado 1kg,8
+2024-12-17,Helado 1kg,9
+2024-12-18,Helado 1kg,10
+2024-12-19,Helado 1kg,11
+2024-12-20,Helado 1kg,13
+2024-12-21,Helado 1kg,17
+2024-12-22,Helado 1kg,9
+2024-12-23,Helado 1kg,10
+2024-12-24,Helado 1kg,17
+2024-12-25,Helado 1kg,20
+2024-12-26,Helado 1kg,10
+2024-12-27,Helado 1kg,14
+2024-12-28,Helado 1kg,11
+2024-12-29,Helado 1kg,8
+2024-12-30,Helado 1kg,7
+2024-12-31,Helado 1kg,8
+2025-01-01,Helado 1kg,17
+2025-01-02,Helado 1kg,20
+2025-01-03,Helado 1kg,13
+2025-01-04,Helado 1kg,20
+2025-01-05,Helado 1kg,9
+2025-01-06,Helado 1kg,10
+2025-01-07,Helado 1kg,12
+2025-01-08,Helado 1kg,8
+2025-01-09,Helado 1kg,14
+2025-01-10,Helado 1kg,11
+2025-01-11,Helado 1kg,13
+2025-01-12,Helado 1kg,9
+2025-01-13,Helado 1kg,7
+2025-01-14,Helado 1kg,10
+2025-01-15,Helado 1kg,8
+2025-01-16,Helado 1kg,6
+2025-01-17,Helado 1kg,11
+2025-01-18,Helado 1kg,9
+2025-01-19,Helado 1kg,8
+2025-01-20,Helado 1kg,9
+2025-01-21,Helado 1kg,16
+2025-01-22,Helado 1kg,7
+2025-01-23,Helado 1kg,14
+2025-01-24,Helado 1kg,16
+2025-01-25,Helado 1kg,11
+2025-01-26,Helado 1kg,5
+2025-01-27,Helado 1kg,7
+2025-01-28,Helado 1kg,10
+2025-01-29,Helado 1kg,15
+2025-01-30,Helado 1kg,10
+2025-01-31,Helado 1kg,4
+2025-02-01,Helado 1kg,14
+2025-02-02,Helado 1kg,10
+2025-02-03,Helado 1kg,8
+2025-02-04,Helado 1kg,12
+2025-02-05,Helado 1kg,13
+2025-02-06,Helado 1kg,11
+2025-02-07,Helado 1kg,11
+2025-02-08,Helado 1kg,11
+2025-02-09,Helado 1kg,11
+2025-02-10,Helado 1kg,12
+2025-02-11,Helado 1kg,9
+2025-02-12,Helado 1kg,11
+2025-02-13,Helado 1kg,16
+2025-02-14,Helado 1kg,8
+2025-02-15,Helado 1kg,13
+2025-02-16,Helado 1kg,10
+2025-02-17,Helado 1kg,8
+2025-02-18,Helado 1kg,7
+2025-02-19,Helado 1kg,10
+2025-02-20,Helado 1kg,14
+2025-02-21,Helado 1kg,15
+2025-02-22,Helado 1kg,13
+2025-02-23,Helado 1kg,11
+2025-02-24,Helado 1kg,9
+2025-02-25,Helado 1kg,10
+2025-02-26,Helado 1kg,7
+2025-02-27,Helado 1kg,6
+2025-02-28,Helado 1kg,12
+2025-03-01,Helado 1kg,10
+2025-03-02,Helado 1kg,7
+2025-03-03,Helado 1kg,6
+2025-03-04,Helado 1kg,13
+2025-03-05,Helado 1kg,14
+2025-03-06,Helado 1kg,7
+2025-03-07,Helado 1kg,10
+2025-03-08,Helado 1kg,13
+2025-03-09,Helado 1kg,10
+2025-03-10,Helado 1kg,7
+2025-03-11,Helado 1kg,5
+2025-03-12,Helado 1kg,9
+2025-03-13,Helado 1kg,16
+2025-03-14,Helado 1kg,16
+2025-03-15,Helado 1kg,9
+2025-03-16,Helado 1kg,2
+2025-03-17,Helado 1kg,7
+2025-03-18,Helado 1kg,9
+2025-03-19,Helado 1kg,5
+2025-03-20,Helado 1kg,14
+2025-03-21,Helado 1kg,4
+2025-03-22,Helado 1kg,10
+2025-03-23,Helado 1kg,8
+2025-03-24,Helado 1kg,7
+2025-03-25,Helado 1kg,6
+2025-03-26,Helado 1kg,10
+2025-03-27,Helado 1kg,12
+2025-03-28,Helado 1kg,9
+2025-03-29,Helado 1kg,8
+2025-03-30,Helado 1kg,8
+2025-03-31,Helado 1kg,3
+2025-04-01,Helado 1kg,10
+2025-04-02,Helado 1kg,13
+2025-04-03,Helado 1kg,9
+2025-04-04,Helado 1kg,8
+2025-04-05,Helado 1kg,11
+2025-04-06,Helado 1kg,8
+2025-04-07,Helado 1kg,3
+2025-04-08,Helado 1kg,9
+2025-04-09,Helado 1kg,5
+2025-04-10,Helado 1kg,5
+2025-04-11,Helado 1kg,7
+2025-04-12,Helado 1kg,3
+2025-04-13,Helado 1kg,3
+2025-04-14,Helado 1kg,1
+2025-04-15,Helado 1kg,3
+2025-04-16,Helado 1kg,4
+2025-04-17,Helado 1kg,7
+2025-04-18,Helado 1kg,5
+2025-04-19,Helado 1kg,8
+2025-04-20,Helado 1kg,1
+2025-04-21,Helado 1kg,1
+2025-04-22,Helado 1kg,7
+2025-04-23,Helado 1kg,3
+2025-04-24,Helado 1kg,5
+2025-04-25,Helado 1kg,7
+2025-04-26,Helado 1kg,4
+2025-04-27,Helado 1kg,2
+2025-04-28,Helado 1kg,3
+2025-04-29,Helado 1kg,1
+2025-04-30,Helado 1kg,6
+2025-05-01,Helado 1kg,10
+2025-05-02,Helado 1kg,6
+2025-05-03,Helado 1kg,4
+2025-05-04,Helado 1kg,2
+2025-05-05,Helado 1kg,1
+2025-05-06,Helado 1kg,2
+2025-05-07,Helado 1kg,5
+2025-05-08,Helado 1kg,3
+2025-05-09,Helado 1kg,2
+2025-05-10,Helado 1kg,4
+2025-05-11,Helado 1kg,4
+2025-05-12,Helado 1kg,4
+2025-05-13,Helado 1kg,1
+2025-05-14,Helado 1kg,3
+2025-05-15,Helado 1kg,1
+2025-05-16,Helado 1kg,0
+2025-05-17,Helado 1kg,1
+2025-05-18,Helado 1kg,0
+2025-05-19,Helado 1kg,2
+2025-05-20,Helado 1kg,1
+2025-05-21,Helado 1kg,3
+2025-05-22,Helado 1kg,2
+2025-05-23,Helado 1kg,2
+2025-05-24,Helado 1kg,5
+2025-05-25,Helado 1kg,0
+2025-05-26,Helado 1kg,1
+2025-05-27,Helado 1kg,1
+2025-05-28,Helado 1kg,2
+2025-05-29,Helado 1kg,1
+2025-05-30,Helado 1kg,1
+2025-05-31,Helado 1kg,3
+2025-06-01,Helado 1kg,2
+2025-06-02,Helado 1kg,1
+2025-06-03,Helado 1kg,0
+2025-06-04,Helado 1kg,0
+2025-06-05,Helado 1kg,0
+2025-06-06,Helado 1kg,1
+2025-06-07,Helado 1kg,1
+2025-06-08,Helado 1kg,2
+2025-06-09,Helado 1kg,1
+2025-06-10,Helado 1kg,0
+2025-06-11,Helado 1kg,1
+2025-06-12,Helado 1kg,2
+2025-06-13,Helado 1kg,1
+2025-06-14,Helado 1kg,1
+2025-06-15,Helado 1kg,1
+2025-06-16,Helado 1kg,2
+2025-06-17,Helado 1kg,0
+2025-06-18,Helado 1kg,1
+2025-06-19,Helado 1kg,3
+2025-06-20,Helado 1kg,0
+2025-06-21,Helado 1kg,1
+2025-06-22,Helado 1kg,0
+2025-06-23,Helado 1kg,1
+2025-06-24,Helado 1kg,0
+2025-06-25,Helado 1kg,2
+2025-06-26,Helado 1kg,1
+2025-06-27,Helado 1kg,1
+2025-06-28,Helado 1kg,0
+2025-06-29,Helado 1kg,2
+2025-06-30,Helado 1kg,3
+2025-07-01,Helado 1kg,2
+2025-07-02,Helado 1kg,1
+2025-07-03,Helado 1kg,1
+2025-07-04,Helado 1kg,1
+2025-07-05,Helado 1kg,0
+2025-07-06,Helado 1kg,1
+2025-07-07,Helado 1kg,0
+2025-07-08,Helado 1kg,2
+2025-07-09,Helado 1kg,1
+2025-07-10,Helado 1kg,2
+2025-07-11,Helado 1kg,0
+2025-07-12,Helado 1kg,1
+2025-07-13,Helado 1kg,0
+2025-07-14,Helado 1kg,2
+2025-07-15,Helado 1kg,1
+2025-07-16,Helado 1kg,1
+2025-07-17,Helado 1kg,0
+2025-07-18,Helado 1kg,1
+2025-07-19,Helado 1kg,1
+2025-07-20,Helado 1kg,1
+2025-07-21,Helado 1kg,2
+2025-07-22,Helado 1kg,0
+2025-07-23,Helado 1kg,2
+2025-07-24,Helado 1kg,2
+2025-07-25,Helado 1kg,0
+2025-07-26,Helado 1kg,1
+2025-07-27,Helado 1kg,1
+2025-07-28,Helado 1kg,1
+2025-07-29,Helado 1kg,0
+2025-07-30,Helado 1kg,3
+2025-07-31,Helado 1kg,0
+2025-08-01,Helado 1kg,1
+2025-08-02,Helado 1kg,1
+2025-08-03,Helado 1kg,1
+2025-08-04,Helado 1kg,0
+2025-08-05,Helado 1kg,0
+2025-08-06,Helado 1kg,1
+2025-08-07,Helado 1kg,2
+2025-08-08,Helado 1kg,1
+2025-08-09,Helado 1kg,0
+2025-08-10,Helado 1kg,0
+2025-08-11,Helado 1kg,2
+2025-08-12,Helado 1kg,2
+2025-08-13,Helado 1kg,1
+2025-08-14,Helado 1kg,1
+2025-08-15,Helado 1kg,1
+2025-08-16,Helado 1kg,2
+2025-08-17,Helado 1kg,0
+2025-08-18,Helado 1kg,3
+2025-08-19,Helado 1kg,0
+2025-08-20,Helado 1kg,0
+2025-08-21,Helado 1kg,1
+2025-08-22,Helado 1kg,1
+2025-08-23,Helado 1kg,0
+2025-08-24,Helado 1kg,1
+2025-08-25,Helado 1kg,1
+2025-08-26,Helado 1kg,1
+2025-08-27,Helado 1kg,1
+2025-08-28,Helado 1kg,1
+2025-08-29,Helado 1kg,1
+2025-08-30,Helado 1kg,1
+2025-08-31,Helado 1kg,1
+2025-09-01,Helado 1kg,0
+2025-09-02,Helado 1kg,1
+2025-09-03,Helado 1kg,2
+2025-09-04,Helado 1kg,0
+2025-09-05,Helado 1kg,0
+2025-09-06,Helado 1kg,0
+2025-09-07,Helado 1kg,0
+2025-09-08,Helado 1kg,1
+2025-09-09,Helado 1kg,1
+2025-09-10,Helado 1kg,0
+2025-09-11,Helado 1kg,0
+2025-09-12,Helado 1kg,1
+2025-09-13,Helado 1kg,1
+2025-09-14,Helado 1kg,2
+2025-09-15,Helado 1kg,2
+2025-09-16,Helado 1kg,6
+2025-09-17,Helado 1kg,3
+2025-09-18,Helado 1kg,3
+2025-09-19,Helado 1kg,1
+2025-09-20,Helado 1kg,3
+2025-09-21,Helado 1kg,1
+2025-09-22,Helado 1kg,4
+2025-09-23,Helado 1kg,6
+2025-09-24,Helado 1kg,2
+2025-09-25,Helado 1kg,4
+2025-09-26,Helado 1kg,4
+2025-09-27,Helado 1kg,4
+2025-09-28,Helado 1kg,2
+2025-09-29,Helado 1kg,4
+2025-09-30,Helado 1kg,6
+2025-10-01,Helado 1kg,2
+2025-10-02,Helado 1kg,5
+2025-10-03,Helado 1kg,6
+2025-10-04,Helado 1kg,6
+2025-10-05,Helado 1kg,6
+2025-10-06,Helado 1kg,3
+2025-10-07,Helado 1kg,4
+2025-10-08,Helado 1kg,5
+2025-10-09,Helado 1kg,5
+2025-10-10,Helado 1kg,6
+2025-10-11,Helado 1kg,4
+2025-10-12,Helado 1kg,2
+2025-10-13,Helado 1kg,2
+2025-10-14,Helado 1kg,5
+2025-10-15,Helado 1kg,4
+2025-10-16,Helado 1kg,4
+2025-10-17,Helado 1kg,2
+2025-10-18,Helado 1kg,10
+2025-10-19,Helado 1kg,4
+2025-10-20,Helado 1kg,1
+2025-10-21,Helado 1kg,4
+2025-10-22,Helado 1kg,2
+2025-10-23,Helado 1kg,11
+2025-10-24,Helado 1kg,3
+2025-10-25,Helado 1kg,9
+2025-10-26,Helado 1kg,6
+2025-10-27,Helado 1kg,8
+2025-10-28,Helado 1kg,6
+2025-10-29,Helado 1kg,5
+2025-10-30,Helado 1kg,6
+2025-10-31,Helado 1kg,11
+2025-11-01,Helado 1kg,16
+2025-11-02,Helado 1kg,4
+2025-11-03,Helado 1kg,2
+2025-11-04,Helado 1kg,4
+2025-11-05,Helado 1kg,6
+2025-11-06,Helado 1kg,7
+2025-11-07,Helado 1kg,14
+2025-11-08,Helado 1kg,8
+2025-11-09,Helado 1kg,5
+2025-11-10,Helado 1kg,7
+2025-11-11,Helado 1kg,11
+2025-11-12,Helado 1kg,11
+2025-11-13,Helado 1kg,6
+2025-11-14,Helado 1kg,9
+2025-11-15,Helado 1kg,7
+2025-11-16,Helado 1kg,5
+2025-11-17,Helado 1kg,4
+2025-11-18,Helado 1kg,7
+2025-11-19,Helado 1kg,8
+2025-11-20,Helado 1kg,8
+2025-11-21,Helado 1kg,9
+2025-11-22,Helado 1kg,11
+2025-11-23,Helado 1kg,5
+2025-11-24,Helado 1kg,8
+2025-11-25,Helado 1kg,9
+2025-11-26,Helado 1kg,2
+2025-11-27,Helado 1kg,12
+2025-11-28,Helado 1kg,7
+2025-11-29,Helado 1kg,11
+2025-11-30,Helado 1kg,5
+2025-12-01,Helado 1kg,14
+2025-12-02,Helado 1kg,10
+2025-12-03,Helado 1kg,11
+2025-12-04,Helado 1kg,8
+2025-12-05,Helado 1kg,15
+2025-12-06,Helado 1kg,15
+2025-12-07,Helado 1kg,12
+2025-12-08,Helado 1kg,8
+2025-12-09,Helado 1kg,7
+2025-12-10,Helado 1kg,5
+2025-12-11,Helado 1kg,13
+2025-12-12,Helado 1kg,16
+2025-12-13,Helado 1kg,21
+2025-12-14,Helado 1kg,9
+2025-12-15,Helado 1kg,10
+2025-12-16,Helado 1kg,13
+2025-12-17,Helado 1kg,14
+2025-12-18,Helado 1kg,16
+2025-12-19,Helado 1kg,18
+2025-12-20,Helado 1kg,12
+2025-12-21,Helado 1kg,15
+2025-12-22,Helado 1kg,15
+2025-12-23,Helado 1kg,11
+2025-12-24,Helado 1kg,24
+2025-12-25,Helado 1kg,10
+2025-12-26,Helado 1kg,16
+2025-12-27,Helado 1kg,19
+2025-12-28,Helado 1kg,6
+2025-12-29,Helado 1kg,12
+2025-12-30,Helado 1kg,10
+2025-12-31,Helado 1kg,13
+2024-01-01,Galletitas,21
+2024-01-02,Galletitas,24
+2024-01-03,Galletitas,27
+2024-01-04,Galletitas,17
+2024-01-05,Galletitas,32
+2024-01-06,Galletitas,29
+2024-01-07,Galletitas,10
+2024-01-08,Galletitas,20
+2024-01-09,Galletitas,18
+2024-01-10,Galletitas,24
+2024-01-11,Galletitas,19
+2024-01-12,Galletitas,21
+2024-01-13,Galletitas,29
+2024-01-14,Galletitas,19
+2024-01-15,Galletitas,22
+2024-01-16,Galletitas,7
+2024-01-17,Galletitas,19
+2024-01-18,Galletitas,23
+2024-01-19,Galletitas,29
+2024-01-20,Galletitas,21
+2024-01-21,Galletitas,14
+2024-01-22,Galletitas,16
+2024-01-23,Galletitas,18
+2024-01-24,Galletitas,14
+2024-01-25,Galletitas,23
+2024-01-26,Galletitas,19
+2024-01-27,Galletitas,29
+2024-01-28,Galletitas,11
+2024-01-29,Galletitas,20
+2024-01-30,Galletitas,20
+2024-01-31,Galletitas,15
+2024-02-01,Galletitas,17
+2024-02-02,Galletitas,34
+2024-02-03,Galletitas,47
+2024-02-04,Galletitas,16
+2024-02-05,Galletitas,23
+2024-02-06,Galletitas,13
+2024-02-07,Galletitas,17
+2024-02-08,Galletitas,27
+2024-02-09,Galletitas,27
+2024-02-10,Galletitas,30
+2024-02-11,Galletitas,16
+2024-02-12,Galletitas,16
+2024-02-13,Galletitas,17
+2024-02-14,Galletitas,19
+2024-02-15,Galletitas,14
+2024-02-16,Galletitas,14
+2024-02-17,Galletitas,28
+2024-02-18,Galletitas,19
+2024-02-19,Galletitas,29
+2024-02-20,Galletitas,18
+2024-02-21,Galletitas,22
+2024-02-22,Galletitas,21
+2024-02-23,Galletitas,17
+2024-02-24,Galletitas,31
+2024-02-25,Galletitas,11
+2024-02-26,Galletitas,18
+2024-02-27,Galletitas,16
+2024-02-28,Galletitas,18
+2024-02-29,Galletitas,29
+2024-03-01,Galletitas,23
+2024-03-02,Galletitas,38
+2024-03-03,Galletitas,17
+2024-03-04,Galletitas,19
+2024-03-05,Galletitas,27
+2024-03-06,Galletitas,19
+2024-03-07,Galletitas,6
+2024-03-08,Galletitas,21
+2024-03-09,Galletitas,31
+2024-03-10,Galletitas,19
+2024-03-11,Galletitas,18
+2024-03-12,Galletitas,15
+2024-03-13,Galletitas,20
+2024-03-14,Galletitas,12
+2024-03-15,Galletitas,22
+2024-03-16,Galletitas,27
+2024-03-17,Galletitas,15
+2024-03-18,Galletitas,15
+2024-03-19,Galletitas,20
+2024-03-20,Galletitas,21
+2024-03-21,Galletitas,9
+2024-03-22,Galletitas,25
+2024-03-23,Galletitas,29
+2024-03-24,Galletitas,18
+2024-03-25,Galletitas,20
+2024-03-26,Galletitas,16
+2024-03-27,Galletitas,12
+2024-03-28,Galletitas,12
+2024-03-29,Galletitas,24
+2024-03-30,Galletitas,23
+2024-03-31,Galletitas,17
+2024-04-01,Galletitas,19
+2024-04-02,Galletitas,23
+2024-04-03,Galletitas,21
+2024-04-04,Galletitas,19
+2024-04-05,Galletitas,31
+2024-04-06,Galletitas,26
+2024-04-07,Galletitas,14
+2024-04-08,Galletitas,26
+2024-04-09,Galletitas,22
+2024-04-10,Galletitas,18
+2024-04-11,Galletitas,26
+2024-04-12,Galletitas,18
+2024-04-13,Galletitas,23
+2024-04-14,Galletitas,20
+2024-04-15,Galletitas,14
+2024-04-16,Galletitas,23
+2024-04-17,Galletitas,23
+2024-04-18,Galletitas,12
+2024-04-19,Galletitas,26
+2024-04-20,Galletitas,22
+2024-04-21,Galletitas,8
+2024-04-22,Galletitas,15
+2024-04-23,Galletitas,19
+2024-04-24,Galletitas,23
+2024-04-25,Galletitas,23
+2024-04-26,Galletitas,17
+2024-04-27,Galletitas,13
+2024-04-28,Galletitas,18
+2024-04-29,Galletitas,19
+2024-04-30,Galletitas,16
+2024-05-01,Galletitas,17
+2024-05-02,Galletitas,15
+2024-05-03,Galletitas,31
+2024-05-04,Galletitas,37
+2024-05-05,Galletitas,23
+2024-05-06,Galletitas,23
+2024-05-07,Galletitas,18
+2024-05-08,Galletitas,9
+2024-05-09,Galletitas,29
+2024-05-10,Galletitas,24
+2024-05-11,Galletitas,22
+2024-05-12,Galletitas,22
+2024-05-13,Galletitas,18
+2024-05-14,Galletitas,29
+2024-05-15,Galletitas,28
+2024-05-16,Galletitas,23
+2024-05-17,Galletitas,24
+2024-05-18,Galletitas,17
+2024-05-19,Galletitas,24
+2024-05-20,Galletitas,12
+2024-05-21,Galletitas,18
+2024-05-22,Galletitas,13
+2024-05-23,Galletitas,20
+2024-05-24,Galletitas,20
+2024-05-25,Galletitas,21
+2024-05-26,Galletitas,20
+2024-05-27,Galletitas,12
+2024-05-28,Galletitas,21
+2024-05-29,Galletitas,19
+2024-05-30,Galletitas,10
+2024-05-31,Galletitas,18
+2024-06-01,Galletitas,40
+2024-06-02,Galletitas,17
+2024-06-03,Galletitas,13
+2024-06-04,Galletitas,37
+2024-06-05,Galletitas,25
+2024-06-06,Galletitas,14
+2024-06-07,Galletitas,25
+2024-06-08,Galletitas,33
+2024-06-09,Galletitas,17
+2024-06-10,Galletitas,20
+2024-06-11,Galletitas,30
+2024-06-12,Galletitas,19
+2024-06-13,Galletitas,21
+2024-06-14,Galletitas,17
+2024-06-15,Galletitas,16
+2024-06-16,Galletitas,14
+2024-06-17,Galletitas,7
+2024-06-18,Galletitas,20
+2024-06-19,Galletitas,24
+2024-06-20,Galletitas,23
+2024-06-21,Galletitas,23
+2024-06-22,Galletitas,27
+2024-06-23,Galletitas,20
+2024-06-24,Galletitas,25
+2024-06-25,Galletitas,23
+2024-06-26,Galletitas,22
+2024-06-27,Galletitas,17
+2024-06-28,Galletitas,27
+2024-06-29,Galletitas,22
+2024-06-30,Galletitas,16
+2024-07-01,Galletitas,26
+2024-07-02,Galletitas,23
+2024-07-03,Galletitas,16
+2024-07-04,Galletitas,18
+2024-07-05,Galletitas,33
+2024-07-06,Galletitas,33
+2024-07-07,Galletitas,8
+2024-07-08,Galletitas,13
+2024-07-09,Galletitas,20
+2024-07-10,Galletitas,21
+2024-07-11,Galletitas,21
+2024-07-12,Galletitas,36
+2024-07-13,Galletitas,33
+2024-07-14,Galletitas,17
+2024-07-15,Galletitas,18
+2024-07-16,Galletitas,11
+2024-07-17,Galletitas,21
+2024-07-18,Galletitas,16
+2024-07-19,Galletitas,21
+2024-07-20,Galletitas,25
+2024-07-21,Galletitas,15
+2024-07-22,Galletitas,29
+2024-07-23,Galletitas,24
+2024-07-24,Galletitas,15
+2024-07-25,Galletitas,24
+2024-07-26,Galletitas,17
+2024-07-27,Galletitas,26
+2024-07-28,Galletitas,15
+2024-07-29,Galletitas,26
+2024-07-30,Galletitas,16
+2024-07-31,Galletitas,17
+2024-08-01,Galletitas,29
+2024-08-02,Galletitas,26
+2024-08-03,Galletitas,29
+2024-08-04,Galletitas,18
+2024-08-05,Galletitas,19
+2024-08-06,Galletitas,19
+2024-08-07,Galletitas,10
+2024-08-08,Galletitas,15
+2024-08-09,Galletitas,22
+2024-08-10,Galletitas,17
+2024-08-11,Galletitas,18
+2024-08-12,Galletitas,12
+2024-08-13,Galletitas,20
+2024-08-14,Galletitas,23
+2024-08-15,Galletitas,22
+2024-08-16,Galletitas,23
+2024-08-17,Galletitas,26
+2024-08-18,Galletitas,13
+2024-08-19,Galletitas,16
+2024-08-20,Galletitas,13
+2024-08-21,Galletitas,11
+2024-08-22,Galletitas,13
+2024-08-23,Galletitas,28
+2024-08-24,Galletitas,24
+2024-08-25,Galletitas,4
+2024-08-26,Galletitas,16
+2024-08-27,Galletitas,19
+2024-08-28,Galletitas,24
+2024-08-29,Galletitas,26
+2024-08-30,Galletitas,21
+2024-08-31,Galletitas,25
+2024-09-01,Galletitas,19
+2024-09-02,Galletitas,19
+2024-09-03,Galletitas,21
+2024-09-04,Galletitas,26
+2024-09-05,Galletitas,33
+2024-09-06,Galletitas,21
+2024-09-07,Galletitas,35
+2024-09-08,Galletitas,19
+2024-09-09,Galletitas,16
+2024-09-10,Galletitas,15
+2024-09-11,Galletitas,14
+2024-09-12,Galletitas,14
+2024-09-13,Galletitas,16
+2024-09-14,Galletitas,32
+2024-09-15,Galletitas,21
+2024-09-16,Galletitas,17
+2024-09-17,Galletitas,15
+2024-09-18,Galletitas,28
+2024-09-19,Galletitas,22
+2024-09-20,Galletitas,26
+2024-09-21,Galletitas,19
+2024-09-22,Galletitas,15
+2024-09-23,Galletitas,16
+2024-09-24,Galletitas,19
+2024-09-25,Galletitas,20
+2024-09-26,Galletitas,18
+2024-09-27,Galletitas,31
+2024-09-28,Galletitas,26
+2024-09-29,Galletitas,17
+2024-09-30,Galletitas,15
+2024-10-01,Galletitas,14
+2024-10-02,Galletitas,40
+2024-10-03,Galletitas,23
+2024-10-04,Galletitas,38
+2024-10-05,Galletitas,26
+2024-10-06,Galletitas,22
+2024-10-07,Galletitas,18
+2024-10-08,Galletitas,28
+2024-10-09,Galletitas,25
+2024-10-10,Galletitas,20
+2024-10-11,Galletitas,27
+2024-10-12,Galletitas,26
+2024-10-13,Galletitas,23
+2024-10-14,Galletitas,23
+2024-10-15,Galletitas,19
+2024-10-16,Galletitas,24
+2024-10-17,Galletitas,19
+2024-10-18,Galletitas,21
+2024-10-19,Galletitas,21
+2024-10-20,Galletitas,18
+2024-10-21,Galletitas,17
+2024-10-22,Galletitas,24
+2024-10-23,Galletitas,18
+2024-10-24,Galletitas,22
+2024-10-25,Galletitas,24
+2024-10-26,Galletitas,16
+2024-10-27,Galletitas,9
+2024-10-28,Galletitas,18
+2024-10-29,Galletitas,19
+2024-10-30,Galletitas,23
+2024-10-31,Galletitas,14
+2024-11-01,Galletitas,26
+2024-11-02,Galletitas,40
+2024-11-03,Galletitas,10
+2024-11-04,Galletitas,20
+2024-11-05,Galletitas,20
+2024-11-06,Galletitas,21
+2024-11-07,Galletitas,21
+2024-11-08,Galletitas,19
+2024-11-09,Galletitas,32
+2024-11-10,Galletitas,24
+2024-11-11,Galletitas,10
+2024-11-12,Galletitas,23
+2024-11-13,Galletitas,20
+2024-11-14,Galletitas,27
+2024-11-15,Galletitas,11
+2024-11-16,Galletitas,19
+2024-11-17,Galletitas,20
+2024-11-18,Galletitas,20
+2024-11-19,Galletitas,21
+2024-11-20,Galletitas,19
+2024-11-21,Galletitas,21
+2024-11-22,Galletitas,24
+2024-11-23,Galletitas,19
+2024-11-24,Galletitas,20
+2024-11-25,Galletitas,16
+2024-11-26,Galletitas,13
+2024-11-27,Galletitas,18
+2024-11-28,Galletitas,20
+2024-11-29,Galletitas,15
+2024-11-30,Galletitas,23
+2024-12-01,Galletitas,19
+2024-12-02,Galletitas,19
+2024-12-03,Galletitas,11
+2024-12-04,Galletitas,16
+2024-12-05,Galletitas,25
+2024-12-06,Galletitas,20
+2024-12-07,Galletitas,19
+2024-12-08,Galletitas,15
+2024-12-09,Galletitas,17
+2024-12-10,Galletitas,18
+2024-12-11,Galletitas,16
+2024-12-12,Galletitas,25
+2024-12-13,Galletitas,23
+2024-12-14,Galletitas,33
+2024-12-15,Galletitas,18
+2024-12-16,Galletitas,16
+2024-12-17,Galletitas,17
+2024-12-18,Galletitas,24
+2024-12-19,Galletitas,22
+2024-12-20,Galletitas,25
+2024-12-21,Galletitas,28
+2024-12-22,Galletitas,19
+2024-12-23,Galletitas,11
+2024-12-24,Galletitas,19
+2024-12-25,Galletitas,15
+2024-12-26,Galletitas,20
+2024-12-27,Galletitas,26
+2024-12-28,Galletitas,33
+2024-12-29,Galletitas,12
+2024-12-30,Galletitas,20
+2024-12-31,Galletitas,18
+2025-01-01,Galletitas,27
+2025-01-02,Galletitas,25
+2025-01-03,Galletitas,28
+2025-01-04,Galletitas,22
+2025-01-05,Galletitas,20
+2025-01-06,Galletitas,20
+2025-01-07,Galletitas,31
+2025-01-08,Galletitas,28
+2025-01-09,Galletitas,22
+2025-01-10,Galletitas,14
+2025-01-11,Galletitas,44
+2025-01-12,Galletitas,10
+2025-01-13,Galletitas,18
+2025-01-14,Galletitas,20
+2025-01-15,Galletitas,21
+2025-01-16,Galletitas,23
+2025-01-17,Galletitas,28
+2025-01-18,Galletitas,25
+2025-01-19,Galletitas,28
+2025-01-20,Galletitas,18
+2025-01-21,Galletitas,12
+2025-01-22,Galletitas,21
+2025-01-23,Galletitas,30
+2025-01-24,Galletitas,24
+2025-01-25,Galletitas,29
+2025-01-26,Galletitas,13
+2025-01-27,Galletitas,14
+2025-01-28,Galletitas,11
+2025-01-29,Galletitas,17
+2025-01-30,Galletitas,26
+2025-01-31,Galletitas,24
+2025-02-01,Galletitas,30
+2025-02-02,Galletitas,26
+2025-02-03,Galletitas,21
+2025-02-04,Galletitas,30
+2025-02-05,Galletitas,35
+2025-02-06,Galletitas,22
+2025-02-07,Galletitas,20
+2025-02-08,Galletitas,21
+2025-02-09,Galletitas,18
+2025-02-10,Galletitas,23
+2025-02-11,Galletitas,23
+2025-02-12,Galletitas,17
+2025-02-13,Galletitas,15
+2025-02-14,Galletitas,24
+2025-02-15,Galletitas,32
+2025-02-16,Galletitas,11
+2025-02-17,Galletitas,12
+2025-02-18,Galletitas,20
+2025-02-19,Galletitas,24
+2025-02-20,Galletitas,10
+2025-02-21,Galletitas,30
+2025-02-22,Galletitas,32
+2025-02-23,Galletitas,24
+2025-02-24,Galletitas,20
+2025-02-25,Galletitas,16
+2025-02-26,Galletitas,13
+2025-02-27,Galletitas,24
+2025-02-28,Galletitas,13
+2025-03-01,Galletitas,32
+2025-03-02,Galletitas,22
+2025-03-03,Galletitas,20
+2025-03-04,Galletitas,25
+2025-03-05,Galletitas,27
+2025-03-06,Galletitas,22
+2025-03-07,Galletitas,23
+2025-03-08,Galletitas,41
+2025-03-09,Galletitas,24
+2025-03-10,Galletitas,11
+2025-03-11,Galletitas,13
+2025-03-12,Galletitas,24
+2025-03-13,Galletitas,34
+2025-03-14,Galletitas,21
+2025-03-15,Galletitas,19
+2025-03-16,Galletitas,14
+2025-03-17,Galletitas,16
+2025-03-18,Galletitas,18
+2025-03-19,Galletitas,18
+2025-03-20,Galletitas,24
+2025-03-21,Galletitas,30
+2025-03-22,Galletitas,27
+2025-03-23,Galletitas,22
+2025-03-24,Galletitas,16
+2025-03-25,Galletitas,20
+2025-03-26,Galletitas,24
+2025-03-27,Galletitas,23
+2025-03-28,Galletitas,16
+2025-03-29,Galletitas,29
+2025-03-30,Galletitas,19
+2025-03-31,Galletitas,17
+2025-04-01,Galletitas,17
+2025-04-02,Galletitas,22
+2025-04-03,Galletitas,17
+2025-04-04,Galletitas,26
+2025-04-05,Galletitas,36
+2025-04-06,Galletitas,16
+2025-04-07,Galletitas,13
+2025-04-08,Galletitas,19
+2025-04-09,Galletitas,24
+2025-04-10,Galletitas,24
+2025-04-11,Galletitas,26
+2025-04-12,Galletitas,34
+2025-04-13,Galletitas,13
+2025-04-14,Galletitas,14
+2025-04-15,Galletitas,18
+2025-04-16,Galletitas,22
+2025-04-17,Galletitas,15
+2025-04-18,Galletitas,26
+2025-04-19,Galletitas,36
+2025-04-20,Galletitas,10
+2025-04-21,Galletitas,20
+2025-04-22,Galletitas,19
+2025-04-23,Galletitas,19
+2025-04-24,Galletitas,26
+2025-04-25,Galletitas,18
+2025-04-26,Galletitas,26
+2025-04-27,Galletitas,9
+2025-04-28,Galletitas,24
+2025-04-29,Galletitas,19
+2025-04-30,Galletitas,14
+2025-05-01,Galletitas,21
+2025-05-02,Galletitas,25
+2025-05-03,Galletitas,29
+2025-05-04,Galletitas,16
+2025-05-05,Galletitas,15
+2025-05-06,Galletitas,15
+2025-05-07,Galletitas,22
+2025-05-08,Galletitas,17
+2025-05-09,Galletitas,17
+2025-05-10,Galletitas,37
+2025-05-11,Galletitas,16
+2025-05-12,Galletitas,14
+2025-05-13,Galletitas,20
+2025-05-14,Galletitas,13
+2025-05-15,Galletitas,20
+2025-05-16,Galletitas,28
+2025-05-17,Galletitas,36
+2025-05-18,Galletitas,23
+2025-05-19,Galletitas,18
+2025-05-20,Galletitas,12
+2025-05-21,Galletitas,20
+2025-05-22,Galletitas,26
+2025-05-23,Galletitas,33
+2025-05-24,Galletitas,29
+2025-05-25,Galletitas,18
+2025-05-26,Galletitas,13
+2025-05-27,Galletitas,26
+2025-05-28,Galletitas,21
+2025-05-29,Galletitas,18
+2025-05-30,Galletitas,26
+2025-05-31,Galletitas,17
+2025-06-01,Galletitas,24
+2025-06-02,Galletitas,26
+2025-06-03,Galletitas,33
+2025-06-04,Galletitas,30
+2025-06-05,Galletitas,17
+2025-06-06,Galletitas,28
+2025-06-07,Galletitas,33
+2025-06-08,Galletitas,17
+2025-06-09,Galletitas,20
+2025-06-10,Galletitas,21
+2025-06-11,Galletitas,26
+2025-06-12,Galletitas,24
+2025-06-13,Galletitas,30
+2025-06-14,Galletitas,33
+2025-06-15,Galletitas,19
+2025-06-16,Galletitas,25
+2025-06-17,Galletitas,19
+2025-06-18,Galletitas,15
+2025-06-19,Galletitas,24
+2025-06-20,Galletitas,14
+2025-06-21,Galletitas,38
+2025-06-22,Galletitas,13
+2025-06-23,Galletitas,15
+2025-06-24,Galletitas,26
+2025-06-25,Galletitas,16
+2025-06-26,Galletitas,23
+2025-06-27,Galletitas,28
+2025-06-28,Galletitas,25
+2025-06-29,Galletitas,18
+2025-06-30,Galletitas,20
+2025-07-01,Galletitas,21
+2025-07-02,Galletitas,22
+2025-07-03,Galletitas,26
+2025-07-04,Galletitas,37
+2025-07-05,Galletitas,30
+2025-07-06,Galletitas,13
+2025-07-07,Galletitas,18
+2025-07-08,Galletitas,14
+2025-07-09,Galletitas,27
+2025-07-10,Galletitas,23
+2025-07-11,Galletitas,25
+2025-07-12,Galletitas,26
+2025-07-13,Galletitas,18
+2025-07-14,Galletitas,25
+2025-07-15,Galletitas,24
+2025-07-16,Galletitas,20
+2025-07-17,Galletitas,16
+2025-07-18,Galletitas,23
+2025-07-19,Galletitas,19
+2025-07-20,Galletitas,24
+2025-07-21,Galletitas,13
+2025-07-22,Galletitas,17
+2025-07-23,Galletitas,23
+2025-07-24,Galletitas,20
+2025-07-25,Galletitas,16
+2025-07-26,Galletitas,31
+2025-07-27,Galletitas,13
+2025-07-28,Galletitas,20
+2025-07-29,Galletitas,26
+2025-07-30,Galletitas,26
+2025-07-31,Galletitas,18
+2025-08-01,Galletitas,21
+2025-08-02,Galletitas,37
+2025-08-03,Galletitas,16
+2025-08-04,Galletitas,28
+2025-08-05,Galletitas,24
+2025-08-06,Galletitas,25
+2025-08-07,Galletitas,22
+2025-08-08,Galletitas,22
+2025-08-09,Galletitas,28
+2025-08-10,Galletitas,21
+2025-08-11,Galletitas,15
+2025-08-12,Galletitas,14
+2025-08-13,Galletitas,20
+2025-08-14,Galletitas,28
+2025-08-15,Galletitas,22
+2025-08-16,Galletitas,32
+2025-08-17,Galletitas,18
+2025-08-18,Galletitas,17
+2025-08-19,Galletitas,30
+2025-08-20,Galletitas,25
+2025-08-21,Galletitas,22
+2025-08-22,Galletitas,30
+2025-08-23,Galletitas,36
+2025-08-24,Galletitas,16
+2025-08-25,Galletitas,22
+2025-08-26,Galletitas,20
+2025-08-27,Galletitas,17
+2025-08-28,Galletitas,16
+2025-08-29,Galletitas,12
+2025-08-30,Galletitas,27
+2025-08-31,Galletitas,14
+2025-09-01,Galletitas,32
+2025-09-02,Galletitas,21
+2025-09-03,Galletitas,19
+2025-09-04,Galletitas,36
+2025-09-05,Galletitas,21
+2025-09-06,Galletitas,26
+2025-09-07,Galletitas,19
+2025-09-08,Galletitas,18
+2025-09-09,Galletitas,14
+2025-09-10,Galletitas,26
+2025-09-11,Galletitas,25
+2025-09-12,Galletitas,26
+2025-09-13,Galletitas,28
+2025-09-14,Galletitas,21
+2025-09-15,Galletitas,20
+2025-09-16,Galletitas,20
+2025-09-17,Galletitas,22
+2025-09-18,Galletitas,24
+2025-09-19,Galletitas,17
+2025-09-20,Galletitas,33
+2025-09-21,Galletitas,19
+2025-09-22,Galletitas,16
+2025-09-23,Galletitas,19
+2025-09-24,Galletitas,25
+2025-09-25,Galletitas,21
+2025-09-26,Galletitas,18
+2025-09-27,Galletitas,32
+2025-09-28,Galletitas,14
+2025-09-29,Galletitas,15
+2025-09-30,Galletitas,10
+2025-10-01,Galletitas,24
+2025-10-02,Galletitas,25
+2025-10-03,Galletitas,30
+2025-10-04,Galletitas,37
+2025-10-05,Galletitas,26
+2025-10-06,Galletitas,17
+2025-10-07,Galletitas,21
+2025-10-08,Galletitas,16
+2025-10-09,Galletitas,28
+2025-10-10,Galletitas,19
+2025-10-11,Galletitas,23
+2025-10-12,Galletitas,24
+2025-10-13,Galletitas,21
+2025-10-14,Galletitas,21
+2025-10-15,Galletitas,14
+2025-10-16,Galletitas,27
+2025-10-17,Galletitas,25
+2025-10-18,Galletitas,31
+2025-10-19,Galletitas,15
+2025-10-20,Galletitas,10
+2025-10-21,Galletitas,23
+2025-10-22,Galletitas,23
+2025-10-23,Galletitas,18
+2025-10-24,Galletitas,24
+2025-10-25,Galletitas,23
+2025-10-26,Galletitas,14
+2025-10-27,Galletitas,12
+2025-10-28,Galletitas,15
+2025-10-29,Galletitas,24
+2025-10-30,Galletitas,11
+2025-10-31,Galletitas,22
+2025-11-01,Galletitas,35
+2025-11-02,Galletitas,27
+2025-11-03,Galletitas,34
+2025-11-04,Galletitas,17
+2025-11-05,Galletitas,22
+2025-11-06,Galletitas,14
+2025-11-07,Galletitas,25
+2025-11-08,Galletitas,26
+2025-11-09,Galletitas,17
+2025-11-10,Galletitas,14
+2025-11-11,Galletitas,20
+2025-11-12,Galletitas,25
+2025-11-13,Galletitas,20
+2025-11-14,Galletitas,21
+2025-11-15,Galletitas,33
+2025-11-16,Galletitas,17
+2025-11-17,Galletitas,16
+2025-11-18,Galletitas,22
+2025-11-19,Galletitas,24
+2025-11-20,Galletitas,26
+2025-11-21,Galletitas,33
+2025-11-22,Galletitas,13
+2025-11-23,Galletitas,17
+2025-11-24,Galletitas,15
+2025-11-25,Galletitas,18
+2025-11-26,Galletitas,22
+2025-11-27,Galletitas,30
+2025-11-28,Galletitas,32
+2025-11-29,Galletitas,31
+2025-11-30,Galletitas,21
+2025-12-01,Galletitas,22
+2025-12-02,Galletitas,19
+2025-12-03,Galletitas,20
+2025-12-04,Galletitas,31
+2025-12-05,Galletitas,24
+2025-12-06,Galletitas,29
+2025-12-07,Galletitas,16
+2025-12-08,Galletitas,21
+2025-12-09,Galletitas,21
+2025-12-10,Galletitas,20
+2025-12-11,Galletitas,16
+2025-12-12,Galletitas,27
+2025-12-13,Galletitas,28
+2025-12-14,Galletitas,20
+2025-12-15,Galletitas,14
+2025-12-16,Galletitas,20
+2025-12-17,Galletitas,22
+2025-12-18,Galletitas,15
+2025-12-19,Galletitas,21
+2025-12-20,Galletitas,30
+2025-12-21,Galletitas,21
+2025-12-22,Galletitas,26
+2025-12-23,Galletitas,24
+2025-12-24,Galletitas,17
+2025-12-25,Galletitas,18
+2025-12-26,Galletitas,22
+2025-12-27,Galletitas,21
+2025-12-28,Galletitas,22
+2025-12-29,Galletitas,22
+2025-12-30,Galletitas,19
+2025-12-31,Galletitas,22
+2024-01-01,Aceite 1.5L,7
+2024-01-02,Aceite 1.5L,5
+2024-01-03,Aceite 1.5L,12
+2024-01-04,Aceite 1.5L,8
+2024-01-05,Aceite 1.5L,4
+2024-01-06,Aceite 1.5L,2
+2024-01-07,Aceite 1.5L,6
+2024-01-08,Aceite 1.5L,8
+2024-01-09,Aceite 1.5L,8
+2024-01-10,Aceite 1.5L,6
+2024-01-11,Aceite 1.5L,9
+2024-01-12,Aceite 1.5L,8
+2024-01-13,Aceite 1.5L,11
+2024-01-14,Aceite 1.5L,5
+2024-01-15,Aceite 1.5L,4
+2024-01-16,Aceite 1.5L,7
+2024-01-17,Aceite 1.5L,9
+2024-01-18,Aceite 1.5L,9
+2024-01-19,Aceite 1.5L,8
+2024-01-20,Aceite 1.5L,8
+2024-01-21,Aceite 1.5L,7
+2024-01-22,Aceite 1.5L,13
+2024-01-23,Aceite 1.5L,4
+2024-01-24,Aceite 1.5L,6
+2024-01-25,Aceite 1.5L,2
+2024-01-26,Aceite 1.5L,9
+2024-01-27,Aceite 1.5L,6
+2024-01-28,Aceite 1.5L,6
+2024-01-29,Aceite 1.5L,8
+2024-01-30,Aceite 1.5L,9
+2024-01-31,Aceite 1.5L,3
+2024-02-01,Aceite 1.5L,7
+2024-02-02,Aceite 1.5L,14
+2024-02-03,Aceite 1.5L,9
+2024-02-04,Aceite 1.5L,12
+2024-02-05,Aceite 1.5L,7
+2024-02-06,Aceite 1.5L,5
+2024-02-07,Aceite 1.5L,6
+2024-02-08,Aceite 1.5L,4
+2024-02-09,Aceite 1.5L,9
+2024-02-10,Aceite 1.5L,8
+2024-02-11,Aceite 1.5L,5
+2024-02-12,Aceite 1.5L,5
+2024-02-13,Aceite 1.5L,5
+2024-02-14,Aceite 1.5L,1
+2024-02-15,Aceite 1.5L,12
+2024-02-16,Aceite 1.5L,6
+2024-02-17,Aceite 1.5L,6
+2024-02-18,Aceite 1.5L,2
+2024-02-19,Aceite 1.5L,6
+2024-02-20,Aceite 1.5L,7
+2024-02-21,Aceite 1.5L,6
+2024-02-22,Aceite 1.5L,5
+2024-02-23,Aceite 1.5L,4
+2024-02-24,Aceite 1.5L,9
+2024-02-25,Aceite 1.5L,4
+2024-02-26,Aceite 1.5L,7
+2024-02-27,Aceite 1.5L,7
+2024-02-28,Aceite 1.5L,5
+2024-02-29,Aceite 1.5L,10
+2024-03-01,Aceite 1.5L,11
+2024-03-02,Aceite 1.5L,12
+2024-03-03,Aceite 1.5L,5
+2024-03-04,Aceite 1.5L,9
+2024-03-05,Aceite 1.5L,6
+2024-03-06,Aceite 1.5L,5
+2024-03-07,Aceite 1.5L,9
+2024-03-08,Aceite 1.5L,2
+2024-03-09,Aceite 1.5L,5
+2024-03-10,Aceite 1.5L,6
+2024-03-11,Aceite 1.5L,5
+2024-03-12,Aceite 1.5L,9
+2024-03-13,Aceite 1.5L,7
+2024-03-14,Aceite 1.5L,10
+2024-03-15,Aceite 1.5L,7
+2024-03-16,Aceite 1.5L,3
+2024-03-17,Aceite 1.5L,7
+2024-03-18,Aceite 1.5L,8
+2024-03-19,Aceite 1.5L,7
+2024-03-20,Aceite 1.5L,5
+2024-03-21,Aceite 1.5L,11
+2024-03-22,Aceite 1.5L,10
+2024-03-23,Aceite 1.5L,6
+2024-03-24,Aceite 1.5L,5
+2024-03-25,Aceite 1.5L,12
+2024-03-26,Aceite 1.5L,5
+2024-03-27,Aceite 1.5L,9
+2024-03-28,Aceite 1.5L,5
+2024-03-29,Aceite 1.5L,11
+2024-03-30,Aceite 1.5L,4
+2024-03-31,Aceite 1.5L,4
+2024-04-01,Aceite 1.5L,7
+2024-04-02,Aceite 1.5L,8
+2024-04-03,Aceite 1.5L,8
+2024-04-04,Aceite 1.5L,8
+2024-04-05,Aceite 1.5L,9
+2024-04-06,Aceite 1.5L,8
+2024-04-07,Aceite 1.5L,4
+2024-04-08,Aceite 1.5L,1
+2024-04-09,Aceite 1.5L,6
+2024-04-10,Aceite 1.5L,9
+2024-04-11,Aceite 1.5L,8
+2024-04-12,Aceite 1.5L,5
+2024-04-13,Aceite 1.5L,7
+2024-04-14,Aceite 1.5L,6
+2024-04-15,Aceite 1.5L,5
+2024-04-16,Aceite 1.5L,9
+2024-04-17,Aceite 1.5L,4
+2024-04-18,Aceite 1.5L,5
+2024-04-19,Aceite 1.5L,6
+2024-04-20,Aceite 1.5L,8
+2024-04-21,Aceite 1.5L,4
+2024-04-22,Aceite 1.5L,5
+2024-04-23,Aceite 1.5L,9
+2024-04-24,Aceite 1.5L,9
+2024-04-25,Aceite 1.5L,3
+2024-04-26,Aceite 1.5L,9
+2024-04-27,Aceite 1.5L,6
+2024-04-28,Aceite 1.5L,4
+2024-04-29,Aceite 1.5L,1
+2024-04-30,Aceite 1.5L,10
+2024-05-01,Aceite 1.5L,1
+2024-05-02,Aceite 1.5L,7
+2024-05-03,Aceite 1.5L,16
+2024-05-04,Aceite 1.5L,12
+2024-05-05,Aceite 1.5L,7
+2024-05-06,Aceite 1.5L,11
+2024-05-07,Aceite 1.5L,7
+2024-05-08,Aceite 1.5L,5
+2024-05-09,Aceite 1.5L,2
+2024-05-10,Aceite 1.5L,7
+2024-05-11,Aceite 1.5L,6
+2024-05-12,Aceite 1.5L,2
+2024-05-13,Aceite 1.5L,6
+2024-05-14,Aceite 1.5L,4
+2024-05-15,Aceite 1.5L,8
+2024-05-16,Aceite 1.5L,11
+2024-05-17,Aceite 1.5L,8
+2024-05-18,Aceite 1.5L,8
+2024-05-19,Aceite 1.5L,4
+2024-05-20,Aceite 1.5L,4
+2024-05-21,Aceite 1.5L,4
+2024-05-22,Aceite 1.5L,10
+2024-05-23,Aceite 1.5L,6
+2024-05-24,Aceite 1.5L,8
+2024-05-25,Aceite 1.5L,4
+2024-05-26,Aceite 1.5L,8
+2024-05-27,Aceite 1.5L,7
+2024-05-28,Aceite 1.5L,4
+2024-05-29,Aceite 1.5L,9
+2024-05-30,Aceite 1.5L,3
+2024-05-31,Aceite 1.5L,9
+2024-06-01,Aceite 1.5L,5
+2024-06-02,Aceite 1.5L,7
+2024-06-03,Aceite 1.5L,7
+2024-06-04,Aceite 1.5L,10
+2024-06-05,Aceite 1.5L,9
+2024-06-06,Aceite 1.5L,5
+2024-06-07,Aceite 1.5L,4
+2024-06-08,Aceite 1.5L,9
+2024-06-09,Aceite 1.5L,2
+2024-06-10,Aceite 1.5L,1
+2024-06-11,Aceite 1.5L,5
+2024-06-12,Aceite 1.5L,6
+2024-06-13,Aceite 1.5L,5
+2024-06-14,Aceite 1.5L,8
+2024-06-15,Aceite 1.5L,8
+2024-06-16,Aceite 1.5L,5
+2024-06-17,Aceite 1.5L,3
+2024-06-18,Aceite 1.5L,5
+2024-06-19,Aceite 1.5L,7
+2024-06-20,Aceite 1.5L,2
+2024-06-21,Aceite 1.5L,5
+2024-06-22,Aceite 1.5L,10
+2024-06-23,Aceite 1.5L,8
+2024-06-24,Aceite 1.5L,12
+2024-06-25,Aceite 1.5L,6
+2024-06-26,Aceite 1.5L,10
+2024-06-27,Aceite 1.5L,4
+2024-06-28,Aceite 1.5L,14
+2024-06-29,Aceite 1.5L,11
+2024-06-30,Aceite 1.5L,11
+2024-07-01,Aceite 1.5L,9
+2024-07-02,Aceite 1.5L,5
+2024-07-03,Aceite 1.5L,6
+2024-07-04,Aceite 1.5L,11
+2024-07-05,Aceite 1.5L,10
+2024-07-06,Aceite 1.5L,15
+2024-07-07,Aceite 1.5L,12
+2024-07-08,Aceite 1.5L,8
+2024-07-09,Aceite 1.5L,4
+2024-07-10,Aceite 1.5L,10
+2024-07-11,Aceite 1.5L,7
+2024-07-12,Aceite 1.5L,9
+2024-07-13,Aceite 1.5L,10
+2024-07-14,Aceite 1.5L,5
+2024-07-15,Aceite 1.5L,3
+2024-07-16,Aceite 1.5L,5
+2024-07-17,Aceite 1.5L,4
+2024-07-18,Aceite 1.5L,8
+2024-07-19,Aceite 1.5L,8
+2024-07-20,Aceite 1.5L,12
+2024-07-21,Aceite 1.5L,6
+2024-07-22,Aceite 1.5L,4
+2024-07-23,Aceite 1.5L,4
+2024-07-24,Aceite 1.5L,5
+2024-07-25,Aceite 1.5L,6
+2024-07-26,Aceite 1.5L,5
+2024-07-27,Aceite 1.5L,11
+2024-07-28,Aceite 1.5L,3
+2024-07-29,Aceite 1.5L,6
+2024-07-30,Aceite 1.5L,3
+2024-07-31,Aceite 1.5L,6
+2024-08-01,Aceite 1.5L,6
+2024-08-02,Aceite 1.5L,8
+2024-08-03,Aceite 1.5L,17
+2024-08-04,Aceite 1.5L,10
+2024-08-05,Aceite 1.5L,5
+2024-08-06,Aceite 1.5L,8
+2024-08-07,Aceite 1.5L,4
+2024-08-08,Aceite 1.5L,9
+2024-08-09,Aceite 1.5L,9
+2024-08-10,Aceite 1.5L,7
+2024-08-11,Aceite 1.5L,8
+2024-08-12,Aceite 1.5L,5
+2024-08-13,Aceite 1.5L,10
+2024-08-14,Aceite 1.5L,8
+2024-08-15,Aceite 1.5L,7
+2024-08-16,Aceite 1.5L,8
+2024-08-17,Aceite 1.5L,5
+2024-08-18,Aceite 1.5L,12
+2024-08-19,Aceite 1.5L,6
+2024-08-20,Aceite 1.5L,8
+2024-08-21,Aceite 1.5L,10
+2024-08-22,Aceite 1.5L,10
+2024-08-23,Aceite 1.5L,7
+2024-08-24,Aceite 1.5L,7
+2024-08-25,Aceite 1.5L,4
+2024-08-26,Aceite 1.5L,4
+2024-08-27,Aceite 1.5L,6
+2024-08-28,Aceite 1.5L,3
+2024-08-29,Aceite 1.5L,4
+2024-08-30,Aceite 1.5L,7
+2024-08-31,Aceite 1.5L,12
+2024-09-01,Aceite 1.5L,12
+2024-09-02,Aceite 1.5L,5
+2024-09-03,Aceite 1.5L,7
+2024-09-04,Aceite 1.5L,15
+2024-09-05,Aceite 1.5L,4
+2024-09-06,Aceite 1.5L,12
+2024-09-07,Aceite 1.5L,11
+2024-09-08,Aceite 1.5L,5
+2024-09-09,Aceite 1.5L,10
+2024-09-10,Aceite 1.5L,12
+2024-09-11,Aceite 1.5L,10
+2024-09-12,Aceite 1.5L,10
+2024-09-13,Aceite 1.5L,7
+2024-09-14,Aceite 1.5L,9
+2024-09-15,Aceite 1.5L,6
+2024-09-16,Aceite 1.5L,2
+2024-09-17,Aceite 1.5L,6
+2024-09-18,Aceite 1.5L,8
+2024-09-19,Aceite 1.5L,3
+2024-09-20,Aceite 1.5L,12
+2024-09-21,Aceite 1.5L,7
+2024-09-22,Aceite 1.5L,7
+2024-09-23,Aceite 1.5L,4
+2024-09-24,Aceite 1.5L,8
+2024-09-25,Aceite 1.5L,5
+2024-09-26,Aceite 1.5L,11
+2024-09-27,Aceite 1.5L,10
+2024-09-28,Aceite 1.5L,10
+2024-09-29,Aceite 1.5L,3
+2024-09-30,Aceite 1.5L,10
+2024-10-01,Aceite 1.5L,5
+2024-10-02,Aceite 1.5L,9
+2024-10-03,Aceite 1.5L,13
+2024-10-04,Aceite 1.5L,9
+2024-10-05,Aceite 1.5L,7
+2024-10-06,Aceite 1.5L,6
+2024-10-07,Aceite 1.5L,4
+2024-10-08,Aceite 1.5L,4
+2024-10-09,Aceite 1.5L,5
+2024-10-10,Aceite 1.5L,4
+2024-10-11,Aceite 1.5L,6
+2024-10-12,Aceite 1.5L,7
+2024-10-13,Aceite 1.5L,6
+2024-10-14,Aceite 1.5L,11
+2024-10-15,Aceite 1.5L,4
+2024-10-16,Aceite 1.5L,6
+2024-10-17,Aceite 1.5L,5
+2024-10-18,Aceite 1.5L,9
+2024-10-19,Aceite 1.5L,7
+2024-10-20,Aceite 1.5L,2
+2024-10-21,Aceite 1.5L,8
+2024-10-22,Aceite 1.5L,9
+2024-10-23,Aceite 1.5L,8
+2024-10-24,Aceite 1.5L,6
+2024-10-25,Aceite 1.5L,11
+2024-10-26,Aceite 1.5L,8
+2024-10-27,Aceite 1.5L,5
+2024-10-28,Aceite 1.5L,3
+2024-10-29,Aceite 1.5L,5
+2024-10-30,Aceite 1.5L,7
+2024-10-31,Aceite 1.5L,1
+2024-11-01,Aceite 1.5L,5
+2024-11-02,Aceite 1.5L,11
+2024-11-03,Aceite 1.5L,5
+2024-11-04,Aceite 1.5L,8
+2024-11-05,Aceite 1.5L,5
+2024-11-06,Aceite 1.5L,9
+2024-11-07,Aceite 1.5L,6
+2024-11-08,Aceite 1.5L,10
+2024-11-09,Aceite 1.5L,11
+2024-11-10,Aceite 1.5L,4
+2024-11-11,Aceite 1.5L,3
+2024-11-12,Aceite 1.5L,11
+2024-11-13,Aceite 1.5L,3
+2024-11-14,Aceite 1.5L,13
+2024-11-15,Aceite 1.5L,5
+2024-11-16,Aceite 1.5L,5
+2024-11-17,Aceite 1.5L,5
+2024-11-18,Aceite 1.5L,6
+2024-11-19,Aceite 1.5L,4
+2024-11-20,Aceite 1.5L,6
+2024-11-21,Aceite 1.5L,6
+2024-11-22,Aceite 1.5L,8
+2024-11-23,Aceite 1.5L,9
+2024-11-24,Aceite 1.5L,9
+2024-11-25,Aceite 1.5L,7
+2024-11-26,Aceite 1.5L,6
+2024-11-27,Aceite 1.5L,7
+2024-11-28,Aceite 1.5L,5
+2024-11-29,Aceite 1.5L,14
+2024-11-30,Aceite 1.5L,7
+2024-12-01,Aceite 1.5L,3
+2024-12-02,Aceite 1.5L,7
+2024-12-03,Aceite 1.5L,8
+2024-12-04,Aceite 1.5L,6
+2024-12-05,Aceite 1.5L,7
+2024-12-06,Aceite 1.5L,4
+2024-12-07,Aceite 1.5L,9
+2024-12-08,Aceite 1.5L,7
+2024-12-09,Aceite 1.5L,4
+2024-12-10,Aceite 1.5L,6
+2024-12-11,Aceite 1.5L,9
+2024-12-12,Aceite 1.5L,9
+2024-12-13,Aceite 1.5L,10
+2024-12-14,Aceite 1.5L,3
+2024-12-15,Aceite 1.5L,3
+2024-12-16,Aceite 1.5L,12
+2024-12-17,Aceite 1.5L,9
+2024-12-18,Aceite 1.5L,10
+2024-12-19,Aceite 1.5L,3
+2024-12-20,Aceite 1.5L,12
+2024-12-21,Aceite 1.5L,10
+2024-12-22,Aceite 1.5L,6
+2024-12-23,Aceite 1.5L,12
+2024-12-24,Aceite 1.5L,6
+2024-12-25,Aceite 1.5L,6
+2024-12-26,Aceite 1.5L,8
+2024-12-27,Aceite 1.5L,11
+2024-12-28,Aceite 1.5L,7
+2024-12-29,Aceite 1.5L,4
+2024-12-30,Aceite 1.5L,9
+2024-12-31,Aceite 1.5L,10
+2025-01-01,Aceite 1.5L,18
+2025-01-02,Aceite 1.5L,5
+2025-01-03,Aceite 1.5L,7
+2025-01-04,Aceite 1.5L,12
+2025-01-05,Aceite 1.5L,7
+2025-01-06,Aceite 1.5L,2
+2025-01-07,Aceite 1.5L,2
+2025-01-08,Aceite 1.5L,9
+2025-01-09,Aceite 1.5L,8
+2025-01-10,Aceite 1.5L,6
+2025-01-11,Aceite 1.5L,3
+2025-01-12,Aceite 1.5L,1
+2025-01-13,Aceite 1.5L,2
+2025-01-14,Aceite 1.5L,6
+2025-01-15,Aceite 1.5L,7
+2025-01-16,Aceite 1.5L,11
+2025-01-17,Aceite 1.5L,7
+2025-01-18,Aceite 1.5L,6
+2025-01-19,Aceite 1.5L,2
+2025-01-20,Aceite 1.5L,7
+2025-01-21,Aceite 1.5L,6
+2025-01-22,Aceite 1.5L,3
+2025-01-23,Aceite 1.5L,6
+2025-01-24,Aceite 1.5L,7
+2025-01-25,Aceite 1.5L,8
+2025-01-26,Aceite 1.5L,7
+2025-01-27,Aceite 1.5L,2
+2025-01-28,Aceite 1.5L,7
+2025-01-29,Aceite 1.5L,6
+2025-01-30,Aceite 1.5L,16
+2025-01-31,Aceite 1.5L,3
+2025-02-01,Aceite 1.5L,8
+2025-02-02,Aceite 1.5L,3
+2025-02-03,Aceite 1.5L,9
+2025-02-04,Aceite 1.5L,10
+2025-02-05,Aceite 1.5L,8
+2025-02-06,Aceite 1.5L,11
+2025-02-07,Aceite 1.5L,9
+2025-02-08,Aceite 1.5L,9
+2025-02-09,Aceite 1.5L,9
+2025-02-10,Aceite 1.5L,3
+2025-02-11,Aceite 1.5L,2
+2025-02-12,Aceite 1.5L,7
+2025-02-13,Aceite 1.5L,9
+2025-02-14,Aceite 1.5L,10
+2025-02-15,Aceite 1.5L,11
+2025-02-16,Aceite 1.5L,1
+2025-02-17,Aceite 1.5L,3
+2025-02-18,Aceite 1.5L,6
+2025-02-19,Aceite 1.5L,6
+2025-02-20,Aceite 1.5L,6
+2025-02-21,Aceite 1.5L,10
+2025-02-22,Aceite 1.5L,8
+2025-02-23,Aceite 1.5L,3
+2025-02-24,Aceite 1.5L,10
+2025-02-25,Aceite 1.5L,11
+2025-02-26,Aceite 1.5L,4
+2025-02-27,Aceite 1.5L,5
+2025-02-28,Aceite 1.5L,8
+2025-03-01,Aceite 1.5L,5
+2025-03-02,Aceite 1.5L,10
+2025-03-03,Aceite 1.5L,11
+2025-03-04,Aceite 1.5L,6
+2025-03-05,Aceite 1.5L,13
+2025-03-06,Aceite 1.5L,9
+2025-03-07,Aceite 1.5L,7
+2025-03-08,Aceite 1.5L,13
+2025-03-09,Aceite 1.5L,4
+2025-03-10,Aceite 1.5L,8
+2025-03-11,Aceite 1.5L,7
+2025-03-12,Aceite 1.5L,4
+2025-03-13,Aceite 1.5L,10
+2025-03-14,Aceite 1.5L,6
+2025-03-15,Aceite 1.5L,10
+2025-03-16,Aceite 1.5L,8
+2025-03-17,Aceite 1.5L,5
+2025-03-18,Aceite 1.5L,15
+2025-03-19,Aceite 1.5L,6
+2025-03-20,Aceite 1.5L,7
+2025-03-21,Aceite 1.5L,13
+2025-03-22,Aceite 1.5L,4
+2025-03-23,Aceite 1.5L,4
+2025-03-24,Aceite 1.5L,5
+2025-03-25,Aceite 1.5L,8
+2025-03-26,Aceite 1.5L,6
+2025-03-27,Aceite 1.5L,3
+2025-03-28,Aceite 1.5L,9
+2025-03-29,Aceite 1.5L,10
+2025-03-30,Aceite 1.5L,3
+2025-03-31,Aceite 1.5L,5
+2025-04-01,Aceite 1.5L,8
+2025-04-02,Aceite 1.5L,4
+2025-04-03,Aceite 1.5L,8
+2025-04-04,Aceite 1.5L,13
+2025-04-05,Aceite 1.5L,13
+2025-04-06,Aceite 1.5L,2
+2025-04-07,Aceite 1.5L,8
+2025-04-08,Aceite 1.5L,3
+2025-04-09,Aceite 1.5L,3
+2025-04-10,Aceite 1.5L,5
+2025-04-11,Aceite 1.5L,7
+2025-04-12,Aceite 1.5L,15
+2025-04-13,Aceite 1.5L,8
+2025-04-14,Aceite 1.5L,7
+2025-04-15,Aceite 1.5L,10
+2025-04-16,Aceite 1.5L,10
+2025-04-17,Aceite 1.5L,8
+2025-04-18,Aceite 1.5L,4
+2025-04-19,Aceite 1.5L,7
+2025-04-20,Aceite 1.5L,9
+2025-04-21,Aceite 1.5L,4
+2025-04-22,Aceite 1.5L,5
+2025-04-23,Aceite 1.5L,11
+2025-04-24,Aceite 1.5L,11
+2025-04-25,Aceite 1.5L,6
+2025-04-26,Aceite 1.5L,8
+2025-04-27,Aceite 1.5L,3
+2025-04-28,Aceite 1.5L,0
+2025-04-29,Aceite 1.5L,7
+2025-04-30,Aceite 1.5L,2
+2025-05-01,Aceite 1.5L,9
+2025-05-02,Aceite 1.5L,15
+2025-05-03,Aceite 1.5L,10
+2025-05-04,Aceite 1.5L,5
+2025-05-05,Aceite 1.5L,4
+2025-05-06,Aceite 1.5L,8
+2025-05-07,Aceite 1.5L,4
+2025-05-08,Aceite 1.5L,2
+2025-05-09,Aceite 1.5L,16
+2025-05-10,Aceite 1.5L,21
+2025-05-11,Aceite 1.5L,8
+2025-05-12,Aceite 1.5L,7
+2025-05-13,Aceite 1.5L,8
+2025-05-14,Aceite 1.5L,6
+2025-05-15,Aceite 1.5L,9
+2025-05-16,Aceite 1.5L,12
+2025-05-17,Aceite 1.5L,10
+2025-05-18,Aceite 1.5L,6
+2025-05-19,Aceite 1.5L,9
+2025-05-20,Aceite 1.5L,4
+2025-05-21,Aceite 1.5L,12
+2025-05-22,Aceite 1.5L,13
+2025-05-23,Aceite 1.5L,11
+2025-05-24,Aceite 1.5L,14
+2025-05-25,Aceite 1.5L,3
+2025-05-26,Aceite 1.5L,9
+2025-05-27,Aceite 1.5L,8
+2025-05-28,Aceite 1.5L,8
+2025-05-29,Aceite 1.5L,5
+2025-05-30,Aceite 1.5L,3
+2025-05-31,Aceite 1.5L,10
+2025-06-01,Aceite 1.5L,8
+2025-06-02,Aceite 1.5L,9
+2025-06-03,Aceite 1.5L,6
+2025-06-04,Aceite 1.5L,9
+2025-06-05,Aceite 1.5L,7
+2025-06-06,Aceite 1.5L,13
+2025-06-07,Aceite 1.5L,11
+2025-06-08,Aceite 1.5L,10
+2025-06-09,Aceite 1.5L,4
+2025-06-10,Aceite 1.5L,8
+2025-06-11,Aceite 1.5L,10
+2025-06-12,Aceite 1.5L,9
+2025-06-13,Aceite 1.5L,14
+2025-06-14,Aceite 1.5L,5
+2025-06-15,Aceite 1.5L,7
+2025-06-16,Aceite 1.5L,9
+2025-06-17,Aceite 1.5L,2
+2025-06-18,Aceite 1.5L,6
+2025-06-19,Aceite 1.5L,9
+2025-06-20,Aceite 1.5L,13
+2025-06-21,Aceite 1.5L,10
+2025-06-22,Aceite 1.5L,4
+2025-06-23,Aceite 1.5L,6
+2025-06-24,Aceite 1.5L,8
+2025-06-25,Aceite 1.5L,5
+2025-06-26,Aceite 1.5L,5
+2025-06-27,Aceite 1.5L,4
+2025-06-28,Aceite 1.5L,15
+2025-06-29,Aceite 1.5L,4
+2025-06-30,Aceite 1.5L,8
+2025-07-01,Aceite 1.5L,3
+2025-07-02,Aceite 1.5L,6
+2025-07-03,Aceite 1.5L,10
+2025-07-04,Aceite 1.5L,12
+2025-07-05,Aceite 1.5L,13
+2025-07-06,Aceite 1.5L,7
+2025-07-07,Aceite 1.5L,4
+2025-07-08,Aceite 1.5L,8
+2025-07-09,Aceite 1.5L,8
+2025-07-10,Aceite 1.5L,6
+2025-07-11,Aceite 1.5L,12
+2025-07-12,Aceite 1.5L,9
+2025-07-13,Aceite 1.5L,7
+2025-07-14,Aceite 1.5L,6
+2025-07-15,Aceite 1.5L,10
+2025-07-16,Aceite 1.5L,10
+2025-07-17,Aceite 1.5L,3
+2025-07-18,Aceite 1.5L,11
+2025-07-19,Aceite 1.5L,7
+2025-07-20,Aceite 1.5L,9
+2025-07-21,Aceite 1.5L,6
+2025-07-22,Aceite 1.5L,8
+2025-07-23,Aceite 1.5L,17
+2025-07-24,Aceite 1.5L,8
+2025-07-25,Aceite 1.5L,10
+2025-07-26,Aceite 1.5L,4
+2025-07-27,Aceite 1.5L,11
+2025-07-28,Aceite 1.5L,9
+2025-07-29,Aceite 1.5L,4
+2025-07-30,Aceite 1.5L,3
+2025-07-31,Aceite 1.5L,11
+2025-08-01,Aceite 1.5L,11
+2025-08-02,Aceite 1.5L,13
+2025-08-03,Aceite 1.5L,9
+2025-08-04,Aceite 1.5L,9
+2025-08-05,Aceite 1.5L,6
+2025-08-06,Aceite 1.5L,14
+2025-08-07,Aceite 1.5L,5
+2025-08-08,Aceite 1.5L,10
+2025-08-09,Aceite 1.5L,5
+2025-08-10,Aceite 1.5L,2
+2025-08-11,Aceite 1.5L,7
+2025-08-12,Aceite 1.5L,8
+2025-08-13,Aceite 1.5L,6
+2025-08-14,Aceite 1.5L,12
+2025-08-15,Aceite 1.5L,5
+2025-08-16,Aceite 1.5L,5
+2025-08-17,Aceite 1.5L,5
+2025-08-18,Aceite 1.5L,5
+2025-08-19,Aceite 1.5L,6
+2025-08-20,Aceite 1.5L,11
+2025-08-21,Aceite 1.5L,4
+2025-08-22,Aceite 1.5L,8
+2025-08-23,Aceite 1.5L,7
+2025-08-24,Aceite 1.5L,5
+2025-08-25,Aceite 1.5L,6
+2025-08-26,Aceite 1.5L,7
+2025-08-27,Aceite 1.5L,2
+2025-08-28,Aceite 1.5L,2
+2025-08-29,Aceite 1.5L,15
+2025-08-30,Aceite 1.5L,12
+2025-08-31,Aceite 1.5L,10
+2025-09-01,Aceite 1.5L,7
+2025-09-02,Aceite 1.5L,12
+2025-09-03,Aceite 1.5L,12
+2025-09-04,Aceite 1.5L,18
+2025-09-05,Aceite 1.5L,8
+2025-09-06,Aceite 1.5L,10
+2025-09-07,Aceite 1.5L,7
+2025-09-08,Aceite 1.5L,4
+2025-09-09,Aceite 1.5L,8
+2025-09-10,Aceite 1.5L,6
+2025-09-11,Aceite 1.5L,11
+2025-09-12,Aceite 1.5L,8
+2025-09-13,Aceite 1.5L,13
+2025-09-14,Aceite 1.5L,4
+2025-09-15,Aceite 1.5L,3
+2025-09-16,Aceite 1.5L,6
+2025-09-17,Aceite 1.5L,5
+2025-09-18,Aceite 1.5L,10
+2025-09-19,Aceite 1.5L,12
+2025-09-20,Aceite 1.5L,11
+2025-09-21,Aceite 1.5L,7
+2025-09-22,Aceite 1.5L,8
+2025-09-23,Aceite 1.5L,6
+2025-09-24,Aceite 1.5L,5
+2025-09-25,Aceite 1.5L,5
+2025-09-26,Aceite 1.5L,9
+2025-09-27,Aceite 1.5L,7
+2025-09-28,Aceite 1.5L,7
+2025-09-29,Aceite 1.5L,9
+2025-09-30,Aceite 1.5L,9
+2025-10-01,Aceite 1.5L,8
+2025-10-02,Aceite 1.5L,4
+2025-10-03,Aceite 1.5L,6
+2025-10-04,Aceite 1.5L,10
+2025-10-05,Aceite 1.5L,8
+2025-10-06,Aceite 1.5L,7
+2025-10-07,Aceite 1.5L,16
+2025-10-08,Aceite 1.5L,8
+2025-10-09,Aceite 1.5L,10
+2025-10-10,Aceite 1.5L,6
+2025-10-11,Aceite 1.5L,13
+2025-10-12,Aceite 1.5L,10
+2025-10-13,Aceite 1.5L,10
+2025-10-14,Aceite 1.5L,5
+2025-10-15,Aceite 1.5L,8
+2025-10-16,Aceite 1.5L,12
+2025-10-17,Aceite 1.5L,6
+2025-10-18,Aceite 1.5L,12
+2025-10-19,Aceite 1.5L,4
+2025-10-20,Aceite 1.5L,6
+2025-10-21,Aceite 1.5L,8
+2025-10-22,Aceite 1.5L,9
+2025-10-23,Aceite 1.5L,13
+2025-10-24,Aceite 1.5L,5
+2025-10-25,Aceite 1.5L,9
+2025-10-26,Aceite 1.5L,7
+2025-10-27,Aceite 1.5L,7
+2025-10-28,Aceite 1.5L,13
+2025-10-29,Aceite 1.5L,6
+2025-10-30,Aceite 1.5L,5
+2025-10-31,Aceite 1.5L,7
+2025-11-01,Aceite 1.5L,12
+2025-11-02,Aceite 1.5L,9
+2025-11-03,Aceite 1.5L,5
+2025-11-04,Aceite 1.5L,10
+2025-11-05,Aceite 1.5L,11
+2025-11-06,Aceite 1.5L,7
+2025-11-07,Aceite 1.5L,8
+2025-11-08,Aceite 1.5L,11
+2025-11-09,Aceite 1.5L,4
+2025-11-10,Aceite 1.5L,6
+2025-11-11,Aceite 1.5L,6
+2025-11-12,Aceite 1.5L,7
+2025-11-13,Aceite 1.5L,5
+2025-11-14,Aceite 1.5L,3
+2025-11-15,Aceite 1.5L,6
+2025-11-16,Aceite 1.5L,11
+2025-11-17,Aceite 1.5L,9
+2025-11-18,Aceite 1.5L,6
+2025-11-19,Aceite 1.5L,13
+2025-11-20,Aceite 1.5L,4
+2025-11-21,Aceite 1.5L,5
+2025-11-22,Aceite 1.5L,11
+2025-11-23,Aceite 1.5L,6
+2025-11-24,Aceite 1.5L,4
+2025-11-25,Aceite 1.5L,6
+2025-11-26,Aceite 1.5L,6
+2025-11-27,Aceite 1.5L,10
+2025-11-28,Aceite 1.5L,11
+2025-11-29,Aceite 1.5L,14
+2025-11-30,Aceite 1.5L,5
+2025-12-01,Aceite 1.5L,4
+2025-12-02,Aceite 1.5L,8
+2025-12-03,Aceite 1.5L,11
+2025-12-04,Aceite 1.5L,6
+2025-12-05,Aceite 1.5L,9
+2025-12-06,Aceite 1.5L,7
+2025-12-07,Aceite 1.5L,6
+2025-12-08,Aceite 1.5L,5
+2025-12-09,Aceite 1.5L,6
+2025-12-10,Aceite 1.5L,9
+2025-12-11,Aceite 1.5L,9
+2025-12-12,Aceite 1.5L,9
+2025-12-13,Aceite 1.5L,12
+2025-12-14,Aceite 1.5L,7
+2025-12-15,Aceite 1.5L,9
+2025-12-16,Aceite 1.5L,7
+2025-12-17,Aceite 1.5L,7
+2025-12-18,Aceite 1.5L,5
+2025-12-19,Aceite 1.5L,11
+2025-12-20,Aceite 1.5L,4
+2025-12-21,Aceite 1.5L,12
+2025-12-22,Aceite 1.5L,6
+2025-12-23,Aceite 1.5L,4
+2025-12-24,Aceite 1.5L,9
+2025-12-25,Aceite 1.5L,6
+2025-12-26,Aceite 1.5L,10
+2025-12-27,Aceite 1.5L,11
+2025-12-28,Aceite 1.5L,10
+2025-12-29,Aceite 1.5L,4
+2025-12-30,Aceite 1.5L,4
+2025-12-31,Aceite 1.5L,7
