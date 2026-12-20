@@ -4,6 +4,10 @@ App web que predice cuánto va a vender un comercio en los próximos días y arm
 
 El comerciante sube un CSV con sus ventas (`fecha, producto, unidades`), carga el stock que tiene hoy y la app le dice cuánto comprar.
 
+### 🌐 [Probá la app acá](https://prediccion-demanda-lautaro.streamlit.app/)
+
+> Si la app estaba sin uso, puede mostrar un botón para "despertarla". Hacé clic y esperá unos segundos.
+
 ## Resultado
 
 Probado con los últimos 60 días de ventas, que el modelo no vio durante el entrenamiento:
