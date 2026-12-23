@@ -76,5 +76,5 @@ Python · Pandas · NumPy · scikit-learn · Streamlit · Plotly · Matplotlib
 
 ---
 
-Hecho por **Lautaro Viera**, estudiante de Ciencia de Datos (UCASAL), con ayuda de [Claude](https://claude.ai).
+Hecho por **Lautaro Viera**, estudiante de Ciencia de Datos (UCASAL).
 [LinkedIn](https://www.linkedin.com/in/lautaro-viera-dt) · [GitHub](https://github.com/lautivd)
